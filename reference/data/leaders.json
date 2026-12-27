@@ -1,0 +1,6165 @@
+[
+{
+"t": [
+"GBR"
+],
+"n": "Winston Churchill",
+"b": 1874,
+"d": 1965,
+"from": 1940,
+"to": 1955,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"war_hero",
+"hawk"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Clement Attlee",
+"b": 1883,
+"d": 1967,
+"from": 1935,
+"to": 1955,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious",
+"technocrat"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Anthony Eden",
+"b": 1897,
+"d": 1977,
+"from": 1955,
+"to": 1957,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"hawk"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Harold Macmillan",
+"b": 1894,
+"d": 1986,
+"from": 1957,
+"to": 1963,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Alec Douglas-Home",
+"b": 1903,
+"d": 1995,
+"from": 1963,
+"to": 1964,
+"i": [
+"conservative"
+],
+"c": "scottish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Harold Wilson",
+"b": 1916,
+"d": 1995,
+"from": 1963,
+"to": 1976,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Edward Heath",
+"b": 1916,
+"d": 2005,
+"from": 1965,
+"to": 1975,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "James Callaghan",
+"b": 1912,
+"d": 2005,
+"from": 1976,
+"to": 1980,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Margaret Thatcher",
+"b": 1925,
+"d": 2013,
+"from": 1975,
+"to": 1990,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": true,
+"tr": [
+"hardliner",
+"reformer",
+"ideologue"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Michael Foot",
+"b": 1913,
+"d": 2010,
+"from": 1980,
+"to": 1983,
+"i": [
+"democratic_socialist"
+],
+"c": "english",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"GBR"
+],
+"n": "Neil Kinnock",
+"b": 1942,
+"d": 2099,
+"from": 1983,
+"to": 1992,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Charles de Gaulle",
+"b": 1890,
+"d": 1970,
+"from": 1945,
+"to": 1946,
+"i": [
+"national_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"war_hero",
+"hardliner"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Charles de Gaulle",
+"b": 1890,
+"d": 1970,
+"from": 1958,
+"to": 1969,
+"i": [
+"national_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"war_hero",
+"hardliner"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Maurice Thorez",
+"b": 1900,
+"d": 1964,
+"from": 1945,
+"to": 1964,
+"i": [
+"marxist_leninist"
+],
+"c": "french",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Léon Blum",
+"b": 1872,
+"d": 1950,
+"from": 1945,
+"to": 1950,
+"i": [
+"social_democrat"
+],
+"c": "french",
+"r": "judaism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Guy Mollet",
+"b": 1905,
+"d": 1975,
+"from": 1946,
+"to": 1969,
+"i": [
+"social_democrat"
+],
+"c": "french",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Robert Schuman",
+"b": 1886,
+"d": 1963,
+"from": 1945,
+"to": 1960,
+"i": [
+"liberal_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Antoine Pinay",
+"b": 1891,
+"d": 1994,
+"from": 1950,
+"to": 1960,
+"i": [
+"conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Pierre Mendès France",
+"b": 1907,
+"d": 1982,
+"from": 1950,
+"to": 1958,
+"i": [
+"social_liberal"
+],
+"c": "french",
+"r": "judaism",
+"f": false,
+"tr": [
+"reformer",
+"technocrat"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Georges Pompidou",
+"b": 1911,
+"d": 1974,
+"from": 1963,
+"to": 1974,
+"i": [
+"national_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "François Mitterrand",
+"b": 1916,
+"d": 2099,
+"from": 1965,
+"to": 1995,
+"i": [
+"social_democrat"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Valéry Giscard d'Estaing",
+"b": 1926,
+"d": 2020,
+"from": 1969,
+"to": 1981,
+"i": [
+"liberal_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Jacques Chirac",
+"b": 1932,
+"d": 2019,
+"from": 1976,
+"to": 1995,
+"i": [
+"national_conservative"
+],
+"c": "french",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"FRA"
+],
+"n": "Georges Marchais",
+"b": 1920,
+"d": 1997,
+"from": 1972,
+"to": 1994,
+"i": [
+"marxist_leninist"
+],
+"c": "french",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Konrad Adenauer",
+"b": 1876,
+"d": 1967,
+"from": 1945,
+"to": 1963,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"charismatic",
+"diplomat"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Kurt Schumacher",
+"b": 1895,
+"d": 1952,
+"from": 1946,
+"to": 1952,
+"i": [
+"social_democrat"
+],
+"c": "german",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Ludwig Erhard",
+"b": 1897,
+"d": 1977,
+"from": 1957,
+"to": 1966,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Kurt Georg Kiesinger",
+"b": 1904,
+"d": 1988,
+"from": 1958,
+"to": 1969,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Willy Brandt",
+"b": 1913,
+"d": 1992,
+"from": 1957,
+"to": 1987,
+"i": [
+"social_democrat"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat",
+"reformer"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Helmut Schmidt",
+"b": 1918,
+"d": 2015,
+"from": 1965,
+"to": 1982,
+"i": [
+"social_democrat"
+],
+"c": "german",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"hawk"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Helmut Kohl",
+"b": 1930,
+"d": 2017,
+"from": 1976,
+"to": 1998,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"BRD"
+],
+"n": "Franz Josef Strauss",
+"b": 1915,
+"d": 1988,
+"from": 1953,
+"to": 1988,
+"i": [
+"conservative"
+],
+"c": "german",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hawk",
+"populist"
+]
+},
+{
+"t": [
+"DDR"
+],
+"n": "Walter Ulbricht",
+"b": 1893,
+"d": 1973,
+"from": 1946,
+"to": 1971,
+"i": [
+"marxist_leninist"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"DDR"
+],
+"n": "Erich Honecker",
+"b": 1912,
+"d": 1994,
+"from": 1971,
+"to": 1989,
+"i": [
+"marxist_leninist"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"DDR"
+],
+"n": "Wilhelm Pieck",
+"b": 1876,
+"d": 1960,
+"from": 1946,
+"to": 1960,
+"i": [
+"marxist_leninist"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"DDR"
+],
+"n": "Otto Grotewohl",
+"b": 1894,
+"d": 1964,
+"from": 1946,
+"to": 1964,
+"i": [
+"marxist_leninist"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Alcide De Gasperi",
+"b": 1881,
+"d": 1954,
+"from": 1945,
+"to": 1953,
+"i": [
+"liberal_conservative"
+],
+"c": "italian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Palmiro Togliatti",
+"b": 1893,
+"d": 1964,
+"from": 1945,
+"to": 1964,
+"i": [
+"marxist_leninist"
+],
+"c": "italian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Pietro Nenni",
+"b": 1891,
+"d": 1980,
+"from": 1945,
+"to": 1970,
+"i": [
+"democratic_socialist"
+],
+"c": "italian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Amintore Fanfani",
+"b": 1908,
+"d": 1999,
+"from": 1954,
+"to": 1987,
+"i": [
+"liberal_conservative"
+],
+"c": "italian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Aldo Moro",
+"b": 1916,
+"d": 1978,
+"from": 1959,
+"to": 1978,
+"i": [
+"liberal_conservative"
+],
+"c": "italian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Enrico Berlinguer",
+"b": 1922,
+"d": 1984,
+"from": 1972,
+"to": 1984,
+"i": [
+"marxist_leninist"
+],
+"c": "italian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Bettino Craxi",
+"b": 1934,
+"d": 2000,
+"from": 1976,
+"to": 1993,
+"i": [
+"social_democrat"
+],
+"c": "italian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"corrupt",
+"populist"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Giulio Andreotti",
+"b": 1919,
+"d": 2013,
+"from": 1954,
+"to": 1992,
+"i": [
+"liberal_conservative"
+],
+"c": "italian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"corrupt"
+]
+},
+{
+"t": [
+"ITA"
+],
+"n": "Antonio Segni",
+"b": 1891,
+"d": 1972,
+"from": 1950,
+"to": 1962,
+"i": [
+"liberal_conservative"
+],
+"c": "italian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ESP"
+],
+"n": "Francisco Franco",
+"b": 1892,
+"d": 1975,
+"from": 1936,
+"to": 1975,
+"i": [
+"nationalist",
+"fascist",
+"national_conservative"
+],
+"c": "spanish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner",
+"cautious",
+"war_hero"
+]
+},
+{
+"t": [
+"PRT"
+],
+"n": "António de Oliveira Salazar",
+"b": 1889,
+"d": 1970,
+"from": 1932,
+"to": 1968,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "portuguese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"hardliner"
+]
+},
+{
+"t": [
+"PRT"
+],
+"n": "Marcelo Caetano",
+"b": 1906,
+"d": 1980,
+"from": 1968,
+"to": 1974,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "portuguese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"PRT"
+],
+"n": "Mário Soares",
+"b": 1924,
+"d": 2017,
+"from": 1964,
+"to": 1986,
+"i": [
+"social_democrat"
+],
+"c": "portuguese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"diplomat",
+"reformer"
+]
+},
+{
+"t": [
+"PRT"
+],
+"n": "Álvaro Cunhal",
+"b": 1913,
+"d": 2005,
+"from": 1961,
+"to": 1992,
+"i": [
+"marxist_leninist"
+],
+"c": "portuguese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"GRC"
+],
+"n": "Georgios Papandreou",
+"b": 1888,
+"d": 1968,
+"from": 1944,
+"to": 1965,
+"i": [
+"social_liberal"
+],
+"c": "greek",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"GRC"
+],
+"n": "Alexandros Papagos",
+"b": 1883,
+"d": 1955,
+"from": 1951,
+"to": 1955,
+"i": [
+"national_conservative"
+],
+"c": "greek",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"war_hero",
+"militarist"
+]
+},
+{
+"t": [
+"GRC"
+],
+"n": "Konstantinos Karamanlis",
+"b": 1907,
+"d": 1998,
+"from": 1955,
+"to": 1980,
+"i": [
+"conservative"
+],
+"c": "greek",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"GRC"
+],
+"n": "Andreas Papandreou",
+"b": 1919,
+"d": 1996,
+"from": 1968,
+"to": 1996,
+"i": [
+"democratic_socialist"
+],
+"c": "greek",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"GRC"
+],
+"n": "Nikos Zachariadis",
+"b": 1903,
+"d": 1973,
+"from": 1945,
+"to": 1956,
+"i": [
+"marxist_leninist"
+],
+"c": "greek",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "İsmet İnönü",
+"b": 1884,
+"d": 1973,
+"from": 1938,
+"to": 1972,
+"i": [
+"nationalist",
+"social_liberal"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"war_hero"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "Adnan Menderes",
+"b": 1899,
+"d": 1961,
+"from": 1946,
+"to": 1960,
+"i": [
+"liberal_conservative",
+"conservative"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "Cemal Gürsel",
+"b": 1895,
+"d": 1966,
+"from": 1960,
+"to": 1961,
+"i": [
+"nationalist"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"war_hero"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "Süleyman Demirel",
+"b": 1924,
+"d": 2015,
+"from": 1964,
+"to": 1993,
+"i": [
+"conservative"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"populist"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "Bülent Ecevit",
+"b": 1925,
+"d": 2006,
+"from": 1966,
+"to": 2004,
+"i": [
+"social_democrat"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"reformer"
+]
+},
+{
+"t": [
+"TUR"
+],
+"n": "Alparslan Türkeş",
+"b": 1917,
+"d": 1997,
+"from": 1960,
+"to": 1997,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "turkish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Bolesław Bierut",
+"b": 1892,
+"d": 1956,
+"from": 1944,
+"to": 1956,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Władysław Gomułka",
+"b": 1905,
+"d": 1982,
+"from": 1945,
+"to": 1948,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Władysław Gomułka",
+"b": 1905,
+"d": 1982,
+"from": 1956,
+"to": 1970,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"cautious"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Józef Cyrankiewicz",
+"b": 1911,
+"d": 1989,
+"from": 1948,
+"to": 1970,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Edward Gierek",
+"b": 1913,
+"d": 2001,
+"from": 1970,
+"to": 1980,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Wojciech Jaruzelski",
+"b": 1923,
+"d": 2014,
+"from": 1968,
+"to": 1989,
+"i": [
+"marxist_leninist"
+],
+"c": "polish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Stanisław Mikołajczyk",
+"b": 1901,
+"d": 1966,
+"from": 1945,
+"to": 1947,
+"i": [
+"conservative",
+"liberal_conservative",
+"social_liberal"
+],
+"c": "polish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist",
+"diplomat"
+]
+},
+{
+"t": [
+"POL"
+],
+"n": "Lech Wałęsa",
+"b": 1943,
+"d": 2099,
+"from": 1980,
+"to": 1995,
+"i": [
+"social_democrat",
+"liberal_conservative",
+"democratic_socialist"
+],
+"c": "polish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"HUN"
+],
+"n": "Mátyás Rákosi",
+"b": 1892,
+"d": 1971,
+"from": 1945,
+"to": 1956,
+"i": [
+"marxist_leninist"
+],
+"c": "hungarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"HUN"
+],
+"n": "Imre Nagy",
+"b": 1896,
+"d": 1958,
+"from": 1953,
+"to": 1956,
+"i": [
+"marxist_leninist"
+],
+"c": "hungarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"HUN"
+],
+"n": "János Kádár",
+"b": 1912,
+"d": 1989,
+"from": 1956,
+"to": 1988,
+"i": [
+"marxist_leninist"
+],
+"c": "hungarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"HUN"
+],
+"n": "Ferenc Nagy",
+"b": 1903,
+"d": 1979,
+"from": 1945,
+"to": 1947,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "hungarian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"ROU"
+],
+"n": "Gheorghe Gheorghiu-Dej",
+"b": 1901,
+"d": 1965,
+"from": 1945,
+"to": 1965,
+"i": [
+"marxist_leninist"
+],
+"c": "romanian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"ROU"
+],
+"n": "Nicolae Ceaușescu",
+"b": 1918,
+"d": 1989,
+"from": 1965,
+"to": 1989,
+"i": [
+"marxist_leninist"
+],
+"c": "romanian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"populist",
+"corrupt"
+]
+},
+{
+"t": [
+"ROU"
+],
+"n": "Iuliu Maniu",
+"b": 1873,
+"d": 1953,
+"from": 1945,
+"to": 1947,
+"i": [
+"liberal_conservative",
+"conservative"
+],
+"c": "romanian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"BGR"
+],
+"n": "Georgi Dimitrov",
+"b": 1882,
+"d": 1949,
+"from": 1945,
+"to": 1949,
+"i": [
+"marxist_leninist"
+],
+"c": "bulgarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"BGR"
+],
+"n": "Vulko Chervenkov",
+"b": 1900,
+"d": 1980,
+"from": 1949,
+"to": 1956,
+"i": [
+"marxist_leninist"
+],
+"c": "bulgarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"BGR"
+],
+"n": "Todor Zhivkov",
+"b": 1911,
+"d": 1998,
+"from": 1954,
+"to": 1989,
+"i": [
+"marxist_leninist"
+],
+"c": "bulgarian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious",
+"corrupt"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Klement Gottwald",
+"b": 1896,
+"d": 1953,
+"from": 1945,
+"to": 1953,
+"i": [
+"marxist_leninist"
+],
+"c": "czech",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Edvard Beneš",
+"b": 1884,
+"d": 1948,
+"from": 1945,
+"to": 1948,
+"i": [
+"social_liberal",
+"social_democrat"
+],
+"c": "czech",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Antonín Novotný",
+"b": 1904,
+"d": 1975,
+"from": 1953,
+"to": 1968,
+"i": [
+"marxist_leninist"
+],
+"c": "czech",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Alexander Dubček",
+"b": 1921,
+"d": 1992,
+"from": 1963,
+"to": 1969,
+"i": [
+"marxist_leninist"
+],
+"c": "slovak",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"dove",
+"charismatic"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Gustáv Husák",
+"b": 1913,
+"d": 1991,
+"from": 1969,
+"to": 1989,
+"i": [
+"marxist_leninist"
+],
+"c": "slovak",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"cautious"
+]
+},
+{
+"t": [
+"CSK"
+],
+"n": "Václav Havel",
+"b": 1936,
+"d": 2011,
+"from": 1977,
+"to": 1992,
+"i": [
+"social_liberal",
+"social_democrat"
+],
+"c": "czech",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"YUG"
+],
+"n": "Josip Broz Tito",
+"b": 1892,
+"d": 1980,
+"from": 1945,
+"to": 1980,
+"i": [
+"marxist_leninist"
+],
+"c": "croatian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat",
+"war_hero"
+]
+},
+{
+"t": [
+"YUG"
+],
+"n": "Milovan Đilas",
+"b": 1911,
+"d": 1995,
+"from": 1945,
+"to": 1954,
+"i": [
+"marxist_leninist"
+],
+"c": "serbian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"ideologue"
+]
+},
+{
+"t": [
+"YUG"
+],
+"n": "Edvard Kardelj",
+"b": 1910,
+"d": 1979,
+"from": 1945,
+"to": 1979,
+"i": [
+"marxist_leninist"
+],
+"c": "slovene",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue",
+"technocrat"
+]
+},
+{
+"t": [
+"ALB"
+],
+"n": "Enver Hoxha",
+"b": 1908,
+"d": 1985,
+"from": 1945,
+"to": 1985,
+"i": [
+"marxist_leninist"
+],
+"c": "albanian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"ALB"
+],
+"n": "Mehmet Shehu",
+"b": 1913,
+"d": 1981,
+"from": 1954,
+"to": 1981,
+"i": [
+"marxist_leninist"
+],
+"c": "albanian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"FIN"
+],
+"n": "J. K. Paasikivi",
+"b": 1870,
+"d": 1956,
+"from": 1944,
+"to": 1956,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "finnish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"FIN"
+],
+"n": "Urho Kekkonen",
+"b": 1900,
+"d": 1986,
+"from": 1950,
+"to": 1982,
+"i": [
+"social_liberal",
+"conservative"
+],
+"c": "finnish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"charismatic"
+]
+},
+{
+"t": [
+"FIN"
+],
+"n": "Karl-August Fagerholm",
+"b": 1901,
+"d": 1984,
+"from": 1945,
+"to": 1965,
+"i": [
+"social_democrat"
+],
+"c": "finnish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"FIN"
+],
+"n": "Mauno Koivisto",
+"b": 1923,
+"d": 2017,
+"from": 1966,
+"to": 1994,
+"i": [
+"social_democrat"
+],
+"c": "finnish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"SWE"
+],
+"n": "Tage Erlander",
+"b": 1901,
+"d": 1985,
+"from": 1946,
+"to": 1969,
+"i": [
+"social_democrat"
+],
+"c": "swedish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"technocrat"
+]
+},
+{
+"t": [
+"SWE"
+],
+"n": "Olof Palme",
+"b": 1927,
+"d": 1986,
+"from": 1969,
+"to": 1986,
+"i": [
+"social_democrat"
+],
+"c": "swedish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"dove",
+"diplomat"
+]
+},
+{
+"t": [
+"SWE"
+],
+"n": "Thorbjörn Fälldin",
+"b": 1926,
+"d": 2022,
+"from": 1971,
+"to": 1985,
+"i": [
+"conservative",
+"social_liberal"
+],
+"c": "swedish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NOR"
+],
+"n": "Einar Gerhardsen",
+"b": 1897,
+"d": 1987,
+"from": 1945,
+"to": 1965,
+"i": [
+"social_democrat"
+],
+"c": "norwegian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"technocrat"
+]
+},
+{
+"t": [
+"NOR"
+],
+"n": "Per Borten",
+"b": 1913,
+"d": 2005,
+"from": 1965,
+"to": 1971,
+"i": [
+"conservative",
+"social_liberal"
+],
+"c": "norwegian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NOR"
+],
+"n": "Gro Harlem Brundtland",
+"b": 1939,
+"d": 2099,
+"from": 1981,
+"to": 1996,
+"i": [
+"social_democrat"
+],
+"c": "norwegian",
+"r": "protestantism",
+"f": true,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"DNK"
+],
+"n": "Hans Hedtoft",
+"b": 1903,
+"d": 1955,
+"from": 1945,
+"to": 1955,
+"i": [
+"social_democrat"
+],
+"c": "danish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"DNK"
+],
+"n": "H. C. Hansen",
+"b": 1906,
+"d": 1960,
+"from": 1955,
+"to": 1960,
+"i": [
+"social_democrat"
+],
+"c": "danish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"DNK"
+],
+"n": "Jens Otto Krag",
+"b": 1914,
+"d": 1978,
+"from": 1960,
+"to": 1972,
+"i": [
+"social_democrat"
+],
+"c": "danish",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"NLD"
+],
+"n": "Willem Drees",
+"b": 1886,
+"d": 1988,
+"from": 1945,
+"to": 1958,
+"i": [
+"social_democrat"
+],
+"c": "dutch",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"technocrat"
+]
+},
+{
+"t": [
+"NLD"
+],
+"n": "Louis Beel",
+"b": 1902,
+"d": 1977,
+"from": 1946,
+"to": 1960,
+"i": [
+"liberal_conservative"
+],
+"c": "dutch",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NLD"
+],
+"n": "Joop den Uyl",
+"b": 1919,
+"d": 1987,
+"from": 1966,
+"to": 1987,
+"i": [
+"social_democrat"
+],
+"c": "dutch",
+"r": "protestantism",
+"f": false,
+"tr": [
+"reformer"
+]
+},
+{
+"t": [
+"NLD"
+],
+"n": "Ruud Lubbers",
+"b": 1939,
+"d": 2018,
+"from": 1973,
+"to": 1994,
+"i": [
+"liberal_conservative"
+],
+"c": "dutch",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"BEL"
+],
+"n": "Paul-Henri Spaak",
+"b": 1899,
+"d": 1972,
+"from": 1944,
+"to": 1966,
+"i": [
+"social_democrat"
+],
+"c": "walloon",
+"r": "irreligion",
+"f": false,
+"tr": [
+"diplomat",
+"charismatic"
+]
+},
+{
+"t": [
+"BEL"
+],
+"n": "Gaston Eyskens",
+"b": 1905,
+"d": 1988,
+"from": 1945,
+"to": 1973,
+"i": [
+"liberal_conservative"
+],
+"c": "flemish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"BEL"
+],
+"n": "Achille Van Acker",
+"b": 1898,
+"d": 1975,
+"from": 1945,
+"to": 1960,
+"i": [
+"social_democrat"
+],
+"c": "flemish",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"BEL"
+],
+"n": "Leo Tindemans",
+"b": 1922,
+"d": 2014,
+"from": 1970,
+"to": 1992,
+"i": [
+"liberal_conservative"
+],
+"c": "flemish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"AUT"
+],
+"n": "Leopold Figl",
+"b": 1902,
+"d": 1965,
+"from": 1945,
+"to": 1953,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"AUT"
+],
+"n": "Karl Renner",
+"b": 1870,
+"d": 1950,
+"from": 1945,
+"to": 1950,
+"i": [
+"social_democrat"
+],
+"c": "german",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"AUT"
+],
+"n": "Julius Raab",
+"b": 1891,
+"d": 1964,
+"from": 1953,
+"to": 1961,
+"i": [
+"liberal_conservative"
+],
+"c": "german",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"AUT"
+],
+"n": "Bruno Kreisky",
+"b": 1911,
+"d": 1990,
+"from": 1959,
+"to": 1983,
+"i": [
+"social_democrat"
+],
+"c": "german",
+"r": "judaism",
+"f": false,
+"tr": [
+"diplomat",
+"charismatic"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "Éamon de Valera",
+"b": 1882,
+"d": 1975,
+"from": 1926,
+"to": 1959,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"ideologue"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "John A. Costello",
+"b": 1891,
+"d": 1976,
+"from": 1948,
+"to": 1957,
+"i": [
+"liberal_conservative",
+"conservative"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "Seán Lemass",
+"b": 1899,
+"d": 1971,
+"from": 1959,
+"to": 1966,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "Jack Lynch",
+"b": 1917,
+"d": 1999,
+"from": 1966,
+"to": 1979,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "Garret FitzGerald",
+"b": 1926,
+"d": 2011,
+"from": 1977,
+"to": 1987,
+"i": [
+"liberal_conservative",
+"social_democrat"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"IRL"
+],
+"n": "Charles Haughey",
+"b": 1925,
+"d": 2006,
+"from": 1979,
+"to": 1992,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "irish",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt",
+"populist"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "Mackenzie King",
+"b": 1874,
+"d": 1950,
+"from": 1919,
+"to": 1948,
+"i": [
+"social_liberal"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "Louis St. Laurent",
+"b": 1882,
+"d": 1973,
+"from": 1948,
+"to": 1958,
+"i": [
+"social_liberal"
+],
+"c": "french_canadian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "John Diefenbaker",
+"b": 1895,
+"d": 1979,
+"from": 1956,
+"to": 1967,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "Lester Pearson",
+"b": 1897,
+"d": 1972,
+"from": 1958,
+"to": 1968,
+"i": [
+"social_liberal"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"dove"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "Pierre Trudeau",
+"b": 1919,
+"d": 2000,
+"from": 1968,
+"to": 1984,
+"i": [
+"social_liberal"
+],
+"c": "french_canadian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"CAN"
+],
+"n": "Brian Mulroney",
+"b": 1939,
+"d": 2099,
+"from": 1983,
+"to": 1993,
+"i": [
+"conservative"
+],
+"c": "french_canadian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"AUS"
+],
+"n": "Ben Chifley",
+"b": 1885,
+"d": 1951,
+"from": 1945,
+"to": 1951,
+"i": [
+"social_democrat"
+],
+"c": "anglo_australian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"AUS"
+],
+"n": "Robert Menzies",
+"b": 1894,
+"d": 1978,
+"from": 1943,
+"to": 1966,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "anglo_australian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"hawk"
+]
+},
+{
+"t": [
+"AUS"
+],
+"n": "Gough Whitlam",
+"b": 1916,
+"d": 2014,
+"from": 1967,
+"to": 1975,
+"i": [
+"social_democrat"
+],
+"c": "anglo_australian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"charismatic"
+]
+},
+{
+"t": [
+"AUS"
+],
+"n": "Malcolm Fraser",
+"b": 1930,
+"d": 2015,
+"from": 1975,
+"to": 1983,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "anglo_australian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"AUS"
+],
+"n": "Bob Hawke",
+"b": 1929,
+"d": 2019,
+"from": 1983,
+"to": 1991,
+"i": [
+"social_democrat"
+],
+"c": "anglo_australian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"technocrat"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "Peter Fraser",
+"b": 1884,
+"d": 1950,
+"from": 1940,
+"to": 1949,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "Sidney Holland",
+"b": 1893,
+"d": 1961,
+"from": 1949,
+"to": 1957,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "Walter Nash",
+"b": 1882,
+"d": 1968,
+"from": 1951,
+"to": 1960,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "Keith Holyoake",
+"b": 1904,
+"d": 1983,
+"from": 1957,
+"to": 1972,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "Robert Muldoon",
+"b": 1921,
+"d": 1992,
+"from": 1974,
+"to": 1984,
+"i": [
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"populist",
+"hardliner"
+]
+},
+{
+"t": [
+"NZL"
+],
+"n": "David Lange",
+"b": 1942,
+"d": 2005,
+"from": 1983,
+"to": 1989,
+"i": [
+"social_democrat"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Yoshida Shigeru",
+"b": 1878,
+"d": 1967,
+"from": 1946,
+"to": 1954,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Hatoyama Ichirō",
+"b": 1883,
+"d": 1959,
+"from": 1954,
+"to": 1956,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Kishi Nobusuke",
+"b": 1896,
+"d": 1987,
+"from": 1957,
+"to": 1960,
+"i": [
+"national_conservative",
+"conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"hawk",
+"technocrat"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Ikeda Hayato",
+"b": 1899,
+"d": 1965,
+"from": 1960,
+"to": 1964,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Satō Eisaku",
+"b": 1901,
+"d": 1975,
+"from": 1964,
+"to": 1972,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Tanaka Kakuei",
+"b": 1918,
+"d": 1993,
+"from": 1972,
+"to": 1974,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"corrupt",
+"populist"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Nosaka Sanzō",
+"b": 1892,
+"d": 1993,
+"from": 1946,
+"to": 1958,
+"i": [
+"marxist_leninist"
+],
+"c": "japanese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Katayama Tetsu",
+"b": 1887,
+"d": 1978,
+"from": 1945,
+"to": 1950,
+"i": [
+"social_democrat"
+],
+"c": "japanese",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"JPN"
+],
+"n": "Nakasone Yasuhiro",
+"b": 1918,
+"d": 2019,
+"from": 1982,
+"to": 1987,
+"i": [
+"national_conservative",
+"conservative"
+],
+"c": "japanese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"hawk",
+"charismatic"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Syngman Rhee",
+"b": 1875,
+"d": 1965,
+"from": 1945,
+"to": 1960,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "korean",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"hawk"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Kim Gu",
+"b": 1876,
+"d": 1949,
+"from": 1945,
+"to": 1949,
+"i": [
+"nationalist"
+],
+"c": "korean",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Yun Posun",
+"b": 1897,
+"d": 1990,
+"from": 1960,
+"to": 1962,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "korean",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Park Chung-hee",
+"b": 1917,
+"d": 1979,
+"from": 1961,
+"to": 1979,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "korean",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist",
+"technocrat",
+"hardliner"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Chun Doo-hwan",
+"b": 1931,
+"d": 2021,
+"from": 1979,
+"to": 1988,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "korean",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"SKR"
+],
+"n": "Kim Dae-jung",
+"b": 1924,
+"d": 2009,
+"from": 1971,
+"to": 1998,
+"i": [
+"social_liberal",
+"social_democrat"
+],
+"c": "korean",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"NKR"
+],
+"n": "Kim Il Sung",
+"b": 1912,
+"d": 1994,
+"from": 1945,
+"to": 1994,
+"i": [
+"marxist_leninist"
+],
+"c": "korean",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"NKR"
+],
+"n": "Choe Yong-gon",
+"b": 1900,
+"d": 1976,
+"from": 1948,
+"to": 1972,
+"i": [
+"marxist_leninist"
+],
+"c": "korean",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"NKR"
+],
+"n": "Kim Jong Il",
+"b": 1941,
+"d": 2011,
+"from": 1980,
+"to": 1994,
+"i": [
+"marxist_leninist"
+],
+"c": "korean",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"ZHG",
+"TWN"
+],
+"n": "Chiang Kai-shek",
+"b": 1887,
+"d": 1975,
+"from": 1927,
+"to": 1975,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "han",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"war_hero",
+"corrupt"
+]
+},
+{
+"t": [
+"ZHG",
+"TWN"
+],
+"n": "Chiang Ching-kuo",
+"b": 1910,
+"d": 1988,
+"from": 1965,
+"to": 1988,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "han",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"ZHG",
+"TWN"
+],
+"n": "Li Zongren",
+"b": 1891,
+"d": 1969,
+"from": 1945,
+"to": 1949,
+"i": [
+"nationalist",
+"social_liberal"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"war_hero"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Mao Zedong",
+"b": 1893,
+"d": 1976,
+"from": 1935,
+"to": 1976,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Zhou Enlai",
+"b": 1898,
+"d": 1976,
+"from": 1945,
+"to": 1976,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"diplomat",
+"technocrat"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Liu Shaoqi",
+"b": 1898,
+"d": 1969,
+"from": 1945,
+"to": 1966,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"technocrat",
+"ideologue"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Zhu De",
+"b": 1886,
+"d": 1976,
+"from": 1945,
+"to": 1976,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"war_hero",
+"militarist"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Lin Biao",
+"b": 1907,
+"d": 1971,
+"from": 1950,
+"to": 1971,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist",
+"war_hero"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Deng Xiaoping",
+"b": 1904,
+"d": 1997,
+"from": 1956,
+"to": 1992,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Hua Guofeng",
+"b": 1921,
+"d": 2008,
+"from": 1976,
+"to": 1981,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ZHG"
+],
+"n": "Hu Yaobang",
+"b": 1915,
+"d": 1989,
+"from": 1980,
+"to": 1987,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"TWN"
+],
+"n": "Yen Chia-kan",
+"b": 1905,
+"d": 1993,
+"from": 1966,
+"to": 1978,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "han",
+"r": "buddhism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"NVN",
+"VIE"
+],
+"n": "Hồ Chí Minh",
+"b": 1890,
+"d": 1969,
+"from": 1945,
+"to": 1969,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"diplomat"
+]
+},
+{
+"t": [
+"NVN",
+"VIE"
+],
+"n": "Võ Nguyên Giáp",
+"b": 1911,
+"d": 2013,
+"from": 1945,
+"to": 1991,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist",
+"war_hero"
+]
+},
+{
+"t": [
+"NVN",
+"VIE"
+],
+"n": "Lê Duẩn",
+"b": 1907,
+"d": 1986,
+"from": 1957,
+"to": 1986,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"hawk"
+]
+},
+{
+"t": [
+"NVN",
+"VIE"
+],
+"n": "Phạm Văn Đồng",
+"b": 1906,
+"d": 2000,
+"from": 1955,
+"to": 1987,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"VIE",
+"SVN"
+],
+"n": "Bảo Đại",
+"b": 1913,
+"d": 1997,
+"from": 1945,
+"to": 1955,
+"i": [
+"absolutist",
+"nationalist"
+],
+"c": "vietnamese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt"
+]
+},
+{
+"t": [
+"VIE",
+"SVN"
+],
+"n": "Ngô Đình Diệm",
+"b": 1901,
+"d": 1963,
+"from": 1954,
+"to": 1963,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "vietnamese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"VIE",
+"SVN"
+],
+"n": "Nguyễn Văn Thiệu",
+"b": 1923,
+"d": 2001,
+"from": 1965,
+"to": 1975,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "vietnamese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"corrupt"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Jawaharlal Nehru",
+"b": 1889,
+"d": 1964,
+"from": 1945,
+"to": 1964,
+"i": [
+"social_liberal",
+"democratic_socialist",
+"social_democrat"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat",
+"dove"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Vallabhbhai Patel",
+"b": 1875,
+"d": 1950,
+"from": 1945,
+"to": 1950,
+"i": [
+"conservative",
+"national_conservative",
+"social_liberal"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Lal Bahadur Shastri",
+"b": 1904,
+"d": 1966,
+"from": 1964,
+"to": 1966,
+"i": [
+"social_liberal",
+"democratic_socialist"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Indira Gandhi",
+"b": 1917,
+"d": 1984,
+"from": 1966,
+"to": 1984,
+"i": [
+"democratic_socialist",
+"social_liberal"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": true,
+"tr": [
+"charismatic",
+"hardliner",
+"populist"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Rajiv Gandhi",
+"b": 1944,
+"d": 1991,
+"from": 1984,
+"to": 1989,
+"i": [
+"social_liberal",
+"democratic_socialist"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"IND"
+],
+"n": "Morarji Desai",
+"b": 1896,
+"d": 1995,
+"from": 1977,
+"to": 1979,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "hindustani",
+"r": "hinduism",
+"f": false,
+"tr": [
+"cautious",
+"ideologue"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Muhammad Ali Jinnah",
+"b": 1876,
+"d": 1948,
+"from": 1945,
+"to": 1948,
+"i": [
+"nationalist"
+],
+"c": "punjabi",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Liaquat Ali Khan",
+"b": 1895,
+"d": 1951,
+"from": 1947,
+"to": 1951,
+"i": [
+"nationalist"
+],
+"c": "hindustani",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Ayub Khan",
+"b": 1907,
+"d": 1974,
+"from": 1958,
+"to": 1969,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "pashtun",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"technocrat"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Yahya Khan",
+"b": 1917,
+"d": 1980,
+"from": 1966,
+"to": 1971,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "punjabi",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"corrupt"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Zulfikar Ali Bhutto",
+"b": 1928,
+"d": 1979,
+"from": 1967,
+"to": 1979,
+"i": [
+"democratic_socialist",
+"social_democrat"
+],
+"c": "punjabi",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"PAK"
+],
+"n": "Zia-ul-Haq",
+"b": 1924,
+"d": 1988,
+"from": 1977,
+"to": 1988,
+"i": [
+"islamist",
+"national_conservative",
+"nationalist"
+],
+"c": "punjabi",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"IDN",
+"IDN"
+],
+"n": "Sukarno",
+"b": 1901,
+"d": 1970,
+"from": 1945,
+"to": 1967,
+"i": [
+"nationalist"
+],
+"c": "javanese",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"populist",
+"ideologue"
+]
+},
+{
+"t": [
+"IDN"
+],
+"n": "Mohammad Hatta",
+"b": 1902,
+"d": 1980,
+"from": 1945,
+"to": 1956,
+"i": [
+"social_liberal",
+"social_democrat",
+"nationalist"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"diplomat"
+]
+},
+{
+"t": [
+"IDN"
+],
+"n": "Sutan Sjahrir",
+"b": 1909,
+"d": 1966,
+"from": 1945,
+"to": 1960,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"diplomat",
+"reformer"
+]
+},
+{
+"t": [
+"IDN"
+],
+"n": "D. N. Aidit",
+"b": 1923,
+"d": 1965,
+"from": 1951,
+"to": 1965,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "malay",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"IDN"
+],
+"n": "Suharto",
+"b": 1921,
+"d": 2008,
+"from": 1965,
+"to": 1998,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "javanese",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"technocrat",
+"corrupt"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Manuel Roxas",
+"b": 1892,
+"d": 1948,
+"from": 1945,
+"to": 1948,
+"i": [
+"liberal_conservative",
+"conservative",
+"social_liberal"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Elpidio Quirino",
+"b": 1890,
+"d": 1956,
+"from": 1948,
+"to": 1953,
+"i": [
+"liberal_conservative",
+"conservative",
+"social_liberal"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Ramon Magsaysay",
+"b": 1907,
+"d": 1957,
+"from": 1950,
+"to": 1957,
+"i": [
+"conservative",
+"liberal_conservative",
+"social_liberal"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Diosdado Macapagal",
+"b": 1910,
+"d": 1997,
+"from": 1957,
+"to": 1965,
+"i": [
+"liberal_conservative",
+"social_liberal"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Ferdinand Marcos",
+"b": 1917,
+"d": 1989,
+"from": 1949,
+"to": 1986,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt",
+"hardliner",
+"charismatic"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Benigno Aquino Jr.",
+"b": 1932,
+"d": 1983,
+"from": 1967,
+"to": 1983,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"PHL"
+],
+"n": "Corazon Aquino",
+"b": 1933,
+"d": 2009,
+"from": 1983,
+"to": 1992,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "filipino",
+"r": "catholicism",
+"f": true,
+"tr": [
+"charismatic",
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"THA"
+],
+"n": "Plaek Phibunsongkhram",
+"b": 1897,
+"d": 1964,
+"from": 1938,
+"to": 1957,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "thai",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"THA"
+],
+"n": "Sarit Thanarat",
+"b": 1908,
+"d": 1963,
+"from": 1957,
+"to": 1963,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "thai",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist",
+"corrupt"
+]
+},
+{
+"t": [
+"THA"
+],
+"n": "Pridi Banomyong",
+"b": 1900,
+"d": 1983,
+"from": 1932,
+"to": 1947,
+"i": [
+"social_democrat",
+"social_liberal",
+"democratic_socialist"
+],
+"c": "thai",
+"r": "buddhism",
+"f": false,
+"tr": [
+"ideologue",
+"reformer"
+]
+},
+{
+"t": [
+"THA"
+],
+"n": "Thanom Kittikachorn",
+"b": 1911,
+"d": 2004,
+"from": 1958,
+"to": 1973,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "thai",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Gamal Abdel Nasser",
+"b": 1918,
+"d": 1970,
+"from": 1952,
+"to": 1970,
+"i": [
+"arab_socialist",
+"nationalist"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"populist",
+"hawk"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Mohamed Naguib",
+"b": 1901,
+"d": 1984,
+"from": 1952,
+"to": 1954,
+"i": [
+"nationalist",
+"arab_socialist"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Anwar Sadat",
+"b": 1918,
+"d": 1981,
+"from": 1970,
+"to": 1981,
+"i": [
+"arab_socialist",
+"nationalist",
+"national_conservative"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Hosni Mubarak",
+"b": 1928,
+"d": 2020,
+"from": 1975,
+"to": 2011,
+"i": [
+"national_conservative",
+"nationalist",
+"arab_socialist"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"corrupt"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Hassan al-Banna",
+"b": 1906,
+"d": 1949,
+"from": 1945,
+"to": 1949,
+"i": [
+"islamist"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"EGY"
+],
+"n": "Sayyid Qutb",
+"b": 1906,
+"d": 1966,
+"from": 1950,
+"to": 1966,
+"i": [
+"islamist"
+],
+"c": "egyptian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"IRQ"
+],
+"n": "Nuri al-Said",
+"b": 1888,
+"d": 1958,
+"from": 1930,
+"to": 1958,
+"i": [
+"conservative",
+"national_conservative",
+"absolutist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"IRQ"
+],
+"n": "Abd al-Karim Qasim",
+"b": 1914,
+"d": 1963,
+"from": 1958,
+"to": 1963,
+"i": [
+"arab_socialist",
+"nationalist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"populist"
+]
+},
+{
+"t": [
+"IRQ"
+],
+"n": "Saddam Hussein",
+"b": 1937,
+"d": 2006,
+"from": 1968,
+"to": 2003,
+"i": [
+"arab_socialist",
+"nationalist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"hardliner",
+"hawk",
+"corrupt"
+]
+},
+{
+"t": [
+"IRN"
+],
+"n": "Mohammad Mossadegh",
+"b": 1882,
+"d": 1967,
+"from": 1944,
+"to": 1953,
+"i": [
+"social_liberal",
+"nationalist"
+],
+"c": "persian",
+"r": "shiism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"IRN"
+],
+"n": "Fazlollah Zahedi",
+"b": 1897,
+"d": 1963,
+"from": 1953,
+"to": 1955,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "persian",
+"r": "shiism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"IRN"
+],
+"n": "Ruhollah Khomeini",
+"b": 1902,
+"d": 1989,
+"from": 1963,
+"to": 1989,
+"i": [
+"islamist"
+],
+"c": "persian",
+"r": "shiism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"IRN"
+],
+"n": "Noureddin Kianouri",
+"b": 1915,
+"d": 1999,
+"from": 1945,
+"to": 1983,
+"i": [
+"marxist_leninist"
+],
+"c": "persian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"SYR"
+],
+"n": "Shukri al-Quwatli",
+"b": 1891,
+"d": 1967,
+"from": 1943,
+"to": 1958,
+"i": [
+"nationalist",
+"arab_socialist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"SYR"
+],
+"n": "Adib Shishakli",
+"b": 1909,
+"d": 1964,
+"from": 1949,
+"to": 1954,
+"i": [
+"nationalist",
+"arab_socialist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"SYR"
+],
+"n": "Michel Aflaq",
+"b": 1910,
+"d": 1989,
+"from": 1947,
+"to": 1966,
+"i": [
+"arab_socialist"
+],
+"c": "arab",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"SYR"
+],
+"n": "Hafez al-Assad",
+"b": 1930,
+"d": 2000,
+"from": 1966,
+"to": 2000,
+"i": [
+"arab_socialist"
+],
+"c": "arab",
+"r": "shiism",
+"f": false,
+"tr": [
+"hardliner",
+"militarist",
+"cautious"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "David Ben-Gurion",
+"b": 1886,
+"d": 1973,
+"from": 1948,
+"to": 1970,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"charismatic",
+"hawk",
+"ideologue"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Moshe Sharett",
+"b": 1894,
+"d": 1965,
+"from": 1948,
+"to": 1965,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"diplomat",
+"dove"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Levi Eshkol",
+"b": 1895,
+"d": 1969,
+"from": 1963,
+"to": 1969,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Golda Meir",
+"b": 1898,
+"d": 1978,
+"from": 1966,
+"to": 1974,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": true,
+"tr": [
+"hardliner",
+"charismatic"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Moshe Dayan",
+"b": 1915,
+"d": 1981,
+"from": 1959,
+"to": 1981,
+"i": [
+"social_democrat",
+"national_conservative"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"war_hero",
+"hawk"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Yitzhak Rabin",
+"b": 1922,
+"d": 1995,
+"from": 1968,
+"to": 1995,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"war_hero",
+"cautious"
+]
+},
+{
+"t": [
+"ISR"
+],
+"n": "Menachem Begin",
+"b": 1913,
+"d": 1992,
+"from": 1948,
+"to": 1983,
+"i": [
+"national_conservative",
+"nationalist",
+"conservative"
+],
+"c": "hebrew",
+"r": "judaism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue",
+"charismatic"
+]
+},
+{
+"t": [
+"CUB"
+],
+"n": "Fulgencio Batista",
+"b": 1901,
+"d": 1973,
+"from": 1933,
+"to": 1959,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt",
+"militarist"
+]
+},
+{
+"t": [
+"CUB"
+],
+"n": "Fidel Castro",
+"b": 1926,
+"d": 2016,
+"from": 1953,
+"to": 2008,
+"i": [
+"marxist_leninist"
+],
+"c": "latin",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"CUB"
+],
+"n": "Che Guevara",
+"b": 1928,
+"d": 1967,
+"from": 1957,
+"to": 1967,
+"i": [
+"marxist_leninist"
+],
+"c": "latin",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue",
+"hawk"
+]
+},
+{
+"t": [
+"CUB"
+],
+"n": "Ramón Grau",
+"b": 1881,
+"d": 1969,
+"from": 1944,
+"to": 1952,
+"i": [
+"social_liberal",
+"social_democrat"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt",
+"populist"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Juan Perón",
+"b": 1895,
+"d": 1974,
+"from": 1943,
+"to": 1974,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"populist",
+"militarist"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Eva Perón",
+"b": 1919,
+"d": 1952,
+"from": 1945,
+"to": 1952,
+"i": [
+"nationalist"
+],
+"c": "latin",
+"r": "catholicism",
+"f": true,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Pedro Eugenio Aramburu",
+"b": 1903,
+"d": 1970,
+"from": 1955,
+"to": 1958,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Arturo Frondizi",
+"b": 1908,
+"d": 1995,
+"from": 1957,
+"to": 1962,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Jorge Rafael Videla",
+"b": 1925,
+"d": 2013,
+"from": 1976,
+"to": 1981,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"ARG"
+],
+"n": "Raúl Alfonsín",
+"b": 1927,
+"d": 2009,
+"from": 1983,
+"to": 1989,
+"i": [
+"social_liberal",
+"social_democrat"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"reformer",
+"dove"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Getúlio Vargas",
+"b": 1882,
+"d": 1954,
+"from": 1930,
+"to": 1954,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "brazilian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist",
+"charismatic"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Juscelino Kubitschek",
+"b": 1902,
+"d": 1976,
+"from": 1955,
+"to": 1961,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "brazilian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"charismatic"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "João Goulart",
+"b": 1918,
+"d": 1976,
+"from": 1961,
+"to": 1964,
+"i": [
+"democratic_socialist",
+"social_democrat"
+],
+"c": "brazilian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Humberto Castelo Branco",
+"b": 1897,
+"d": 1967,
+"from": 1964,
+"to": 1967,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "brazilian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Luís Carlos Prestes",
+"b": 1898,
+"d": 1990,
+"from": 1945,
+"to": 1980,
+"i": [
+"marxist_leninist"
+],
+"c": "brazilian",
+"r": "irreligion",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Ernesto Geisel",
+"b": 1907,
+"d": 1996,
+"from": 1974,
+"to": 1979,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "brazilian",
+"r": "protestantism",
+"f": false,
+"tr": [
+"militarist",
+"technocrat"
+]
+},
+{
+"t": [
+"BRA"
+],
+"n": "Tancredo Neves",
+"b": 1910,
+"d": 1985,
+"from": 1950,
+"to": 1985,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "brazilian",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "Lázaro Cárdenas",
+"b": 1895,
+"d": 1970,
+"from": 1934,
+"to": 1970,
+"i": [
+"democratic_socialist",
+"nationalist",
+"social_democrat"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "Miguel Alemán Valdés",
+"b": 1900,
+"d": 1983,
+"from": 1946,
+"to": 1952,
+"i": [
+"nationalist",
+"conservative"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "Adolfo López Mateos",
+"b": 1909,
+"d": 1969,
+"from": 1958,
+"to": 1964,
+"i": [
+"nationalist",
+"social_democrat"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "Gustavo Díaz Ordaz",
+"b": 1911,
+"d": 1979,
+"from": 1964,
+"to": 1970,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "Luis Echeverría",
+"b": 1922,
+"d": 2022,
+"from": 1970,
+"to": 1976,
+"i": [
+"nationalist",
+"social_democrat"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"MEX"
+],
+"n": "José López Portillo",
+"b": 1920,
+"d": 2004,
+"from": 1976,
+"to": 1982,
+"i": [
+"nationalist",
+"conservative"
+],
+"c": "mexican",
+"r": "catholicism",
+"f": false,
+"tr": [
+"corrupt"
+]
+},
+{
+"t": [
+"CHL"
+],
+"n": "Gabriel González Videla",
+"b": 1898,
+"d": 1980,
+"from": 1946,
+"to": 1952,
+"i": [
+"social_liberal",
+"liberal_conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"CHL"
+],
+"n": "Eduardo Frei Montalva",
+"b": 1911,
+"d": 1982,
+"from": 1957,
+"to": 1970,
+"i": [
+"liberal_conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"reformer"
+]
+},
+{
+"t": [
+"CHL"
+],
+"n": "Jorge Alessandri",
+"b": 1896,
+"d": 1986,
+"from": 1958,
+"to": 1964,
+"i": [
+"conservative"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat"
+]
+},
+{
+"t": [
+"CHL"
+],
+"n": "Salvador Allende",
+"b": 1908,
+"d": 1973,
+"from": 1952,
+"to": 1973,
+"i": [
+"democratic_socialist",
+"marxist_leninist",
+"social_democrat"
+],
+"c": "latin",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"reformer"
+]
+},
+{
+"t": [
+"CHL"
+],
+"n": "Augusto Pinochet",
+"b": 1915,
+"d": 2006,
+"from": 1973,
+"to": 1990,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "latin",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner",
+"corrupt"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "Jan Smuts",
+"b": 1870,
+"d": 1950,
+"from": 1919,
+"to": 1950,
+"i": [
+"liberal_conservative",
+"conservative",
+"social_liberal"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"war_hero"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "D. F. Malan",
+"b": 1874,
+"d": 1959,
+"from": 1948,
+"to": 1954,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "afrikaner",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "Hendrik Verwoerd",
+"b": 1901,
+"d": 1966,
+"from": 1958,
+"to": 1966,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "afrikaner",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "B. J. Vorster",
+"b": 1915,
+"d": 1983,
+"from": 1966,
+"to": 1978,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "afrikaner",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "P. W. Botha",
+"b": 1916,
+"d": 2006,
+"from": 1978,
+"to": 1989,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "afrikaner",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"militarist"
+]
+},
+{
+"t": [
+"ZAF"
+],
+"n": "Nelson Mandela",
+"b": 1918,
+"d": 2013,
+"from": 1944,
+"to": 1999,
+"i": [
+"social_liberal",
+"social_democrat",
+"democratic_socialist"
+],
+"c": "zulu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat",
+"dove",
+"reformer"
+]
+},
+{
+"t": [
+"RHO"
+],
+"n": "Ian Smith",
+"b": 1919,
+"d": 2007,
+"from": 1953,
+"to": 1979,
+"i": [
+"nationalist",
+"national_conservative",
+"conservative"
+],
+"c": "english",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"RHO",
+"ZAF"
+],
+"n": "Joshua Nkomo",
+"b": 1917,
+"d": 1999,
+"from": 1960,
+"to": 1987,
+"i": [
+"social_democrat",
+"democratic_socialist",
+"nationalist"
+],
+"c": "shona",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic"
+]
+},
+{
+"t": [
+"RHO"
+],
+"n": "Robert Mugabe",
+"b": 1924,
+"d": 2019,
+"from": 1975,
+"to": 1999,
+"i": [
+"marxist_leninist",
+"nationalist"
+],
+"c": "shona",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"GHA"
+],
+"n": "Kwame Nkrumah",
+"b": 1909,
+"d": 1972,
+"from": 1947,
+"to": 1966,
+"i": [
+"democratic_socialist",
+"nationalist"
+],
+"c": "akan",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"populist"
+]
+},
+{
+"t": [
+"GHA"
+],
+"n": "Kofi Abrefa Busia",
+"b": 1913,
+"d": 1978,
+"from": 1969,
+"to": 1972,
+"i": [
+"conservative",
+"liberal_conservative"
+],
+"c": "akan",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"GHA"
+],
+"n": "Jerry Rawlings",
+"b": 1947,
+"d": 2020,
+"from": 1979,
+"to": 2001,
+"i": [
+"nationalist",
+"democratic_socialist"
+],
+"c": "ewe",
+"r": "protestantism",
+"f": false,
+"tr": [
+"militarist",
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"NGR"
+],
+"n": "Nnamdi Azikiwe",
+"b": 1904,
+"d": 1996,
+"from": 1944,
+"to": 1966,
+"i": [
+"social_liberal",
+"nationalist"
+],
+"c": "igbo",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"NGR"
+],
+"n": "Obafemi Awolowo",
+"b": 1909,
+"d": 1987,
+"from": 1951,
+"to": 1987,
+"i": [
+"social_democrat",
+"democratic_socialist"
+],
+"c": "yoruba",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"ideologue"
+]
+},
+{
+"t": [
+"NGR"
+],
+"n": "Abubakar Tafawa Balewa",
+"b": 1912,
+"d": 1966,
+"from": 1957,
+"to": 1966,
+"i": [
+"conservative",
+"nationalist"
+],
+"c": "hausa",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"NGR"
+],
+"n": "Yakubu Gowon",
+"b": 1934,
+"d": 2099,
+"from": 1966,
+"to": 1975,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "hausa",
+"r": "protestantism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"NGR"
+],
+"n": "Odumegwu Ojukwu",
+"b": 1933,
+"d": 2011,
+"from": 1966,
+"to": 1970,
+"i": [
+"nationalist"
+],
+"c": "igbo",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"charismatic"
+]
+},
+{
+"t": [
+"COT"
+],
+"n": "Félix Houphouët-Boigny",
+"b": 1905,
+"d": 1993,
+"from": 1945,
+"to": 1993,
+"i": [
+"conservative",
+"liberal_conservative",
+"nationalist"
+],
+"c": "akan",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"SEN"
+],
+"n": "Léopold Sédar Senghor",
+"b": 1906,
+"d": 2001,
+"from": 1945,
+"to": 1980,
+"i": [
+"social_democrat",
+"democratic_socialist",
+"nationalist"
+],
+"c": "wolof",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat",
+"reformer"
+]
+},
+{
+"t": [
+"GUI"
+],
+"n": "Ahmed Sékou Touré",
+"b": 1922,
+"d": 1984,
+"from": 1946,
+"to": 1984,
+"i": [
+"marxist_leninist",
+"democratic_socialist",
+"nationalist"
+],
+"c": "mande",
+"r": "sunnism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"ETH"
+],
+"n": "Haile Selassie",
+"b": 1892,
+"d": 1975,
+"from": 1930,
+"to": 1974,
+"i": [
+"absolutist"
+],
+"c": "amhara",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"cautious",
+"diplomat",
+"charismatic"
+]
+},
+{
+"t": [
+"ETH"
+],
+"n": "Mengistu Haile Mariam",
+"b": 1937,
+"d": 2099,
+"from": 1974,
+"to": 1991,
+"i": [
+"marxist_leninist"
+],
+"c": "amhara",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"KEN"
+],
+"n": "Jomo Kenyatta",
+"b": 1897,
+"d": 1978,
+"from": 1947,
+"to": 1978,
+"i": [
+"nationalist",
+"conservative"
+],
+"c": "kikuyu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"cautious"
+]
+},
+{
+"t": [
+"KEN"
+],
+"n": "Oginga Odinga",
+"b": 1911,
+"d": 1994,
+"from": 1960,
+"to": 1994,
+"i": [
+"democratic_socialist",
+"marxist_leninist"
+],
+"c": "nilotic",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"KEN"
+],
+"n": "Daniel arap Moi",
+"b": 1924,
+"d": 2020,
+"from": 1967,
+"to": 2002,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "nilotic",
+"r": "protestantism",
+"f": false,
+"tr": [
+"corrupt",
+"hardliner"
+]
+},
+{
+"t": [
+"CON"
+],
+"n": "Patrice Lumumba",
+"b": 1925,
+"d": 1961,
+"from": 1958,
+"to": 1961,
+"i": [
+"nationalist",
+"democratic_socialist"
+],
+"c": "bantu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"CON"
+],
+"n": "Joseph Kasa-Vubu",
+"b": 1910,
+"d": 1969,
+"from": 1958,
+"to": 1965,
+"i": [
+"nationalist"
+],
+"c": "bantu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"CON"
+],
+"n": "Moïse Tshombe",
+"b": 1919,
+"d": 1969,
+"from": 1959,
+"to": 1965,
+"i": [
+"conservative",
+"nationalist",
+"national_conservative"
+],
+"c": "bantu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"corrupt"
+]
+},
+{
+"t": [
+"CON"
+],
+"n": "Mobutu Sese Seko",
+"b": 1930,
+"d": 1997,
+"from": 1960,
+"to": 1997,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "bantu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"corrupt",
+"hardliner"
+]
+},
+{
+"t": [
+"ALG"
+],
+"n": "Ahmed Ben Bella",
+"b": 1916,
+"d": 2012,
+"from": 1954,
+"to": 1965,
+"i": [
+"arab_socialist",
+"nationalist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"ALG"
+],
+"n": "Houari Boumédiène",
+"b": 1932,
+"d": 1978,
+"from": 1965,
+"to": 1978,
+"i": [
+"arab_socialist",
+"nationalist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"ALG"
+],
+"n": "Messali Hadj",
+"b": 1898,
+"d": 1974,
+"from": 1945,
+"to": 1962,
+"i": [
+"nationalist",
+"arab_socialist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"TUN"
+],
+"n": "Habib Bourguiba",
+"b": 1903,
+"d": 2000,
+"from": 1934,
+"to": 1987,
+"i": [
+"nationalist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer",
+"hardliner"
+]
+},
+{
+"t": [
+"MOR"
+],
+"n": "Allal al-Fassi",
+"b": 1910,
+"d": 1974,
+"from": 1944,
+"to": 1974,
+"i": [
+"nationalist",
+"conservative"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"LIB"
+],
+"n": "Muammar Gaddafi",
+"b": 1942,
+"d": 2011,
+"from": 1969,
+"to": 2011,
+"i": [
+"arab_socialist",
+"islamist"
+],
+"c": "arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"hawk"
+]
+},
+{
+"t": [
+"LAO"
+],
+"n": "Souphanouvong",
+"b": 1909,
+"d": 1995,
+"from": 1950,
+"to": 1991,
+"i": [
+"marxist_leninist"
+],
+"c": "lao",
+"r": "buddhism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"LAO"
+],
+"n": "Souvanna Phouma",
+"b": 1901,
+"d": 1984,
+"from": 1951,
+"to": 1975,
+"i": [
+"social_liberal",
+"conservative",
+"nationalist"
+],
+"c": "lao",
+"r": "buddhism",
+"f": false,
+"tr": [
+"dove",
+"diplomat"
+]
+},
+{
+"t": [
+"CMB"
+],
+"n": "Norodom Sihanouk",
+"b": 1922,
+"d": 2012,
+"from": 1941,
+"to": 1991,
+"i": [
+"nationalist",
+"absolutist"
+],
+"c": "khmer",
+"r": "buddhism",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat",
+"populist"
+]
+},
+{
+"t": [
+"CMB"
+],
+"n": "Pol Pot",
+"b": 1925,
+"d": 1998,
+"from": 1963,
+"to": 1998,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "khmer",
+"r": "buddhism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"CMB"
+],
+"n": "Lon Nol",
+"b": 1913,
+"d": 1985,
+"from": 1970,
+"to": 1975,
+"i": [
+"national_conservative",
+"nationalist"
+],
+"c": "khmer",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist"
+]
+},
+{
+"t": [
+"BMR"
+],
+"n": "Aung San",
+"b": 1915,
+"d": 1947,
+"from": 1945,
+"to": 1947,
+"i": [
+"nationalist",
+"social_democrat"
+],
+"c": "burmese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"charismatic"
+]
+},
+{
+"t": [
+"BMR"
+],
+"n": "U Nu",
+"b": 1907,
+"d": 1995,
+"from": 1947,
+"to": 1962,
+"i": [
+"social_democrat",
+"social_liberal",
+"nationalist"
+],
+"c": "burmese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"dove"
+]
+},
+{
+"t": [
+"BMR"
+],
+"n": "Ne Win",
+"b": 1910,
+"d": 2002,
+"from": 1958,
+"to": 1988,
+"i": [
+"nationalist",
+"national_conservative"
+],
+"c": "burmese",
+"r": "buddhism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"MNG"
+],
+"n": "Khorloogiin Choibalsan",
+"b": 1895,
+"d": 1952,
+"from": 1939,
+"to": 1952,
+"i": [
+"marxist_leninist"
+],
+"c": "mongol",
+"r": "buddhism",
+"f": false,
+"tr": [
+"hardliner"
+]
+},
+{
+"t": [
+"MNG"
+],
+"n": "Yumjaagiin Tsedenbal",
+"b": 1916,
+"d": 1991,
+"from": 1952,
+"to": 1984,
+"i": [
+"marxist_leninist"
+],
+"c": "mongol",
+"r": "buddhism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"MLY"
+],
+"n": "Tunku Abdul Rahman",
+"b": 1903,
+"d": 1990,
+"from": 1951,
+"to": 1970,
+"i": [
+"conservative",
+"nationalist"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"diplomat"
+]
+},
+{
+"t": [
+"MLY"
+],
+"n": "Chin Peng",
+"b": 1924,
+"d": 2013,
+"from": 1945,
+"to": 1989,
+"i": [
+"marxist_leninist",
+"maoist"
+],
+"c": "han",
+"r": "irreligion",
+"f": false,
+"tr": [
+"militarist",
+"ideologue"
+]
+}
+]

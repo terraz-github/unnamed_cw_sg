@@ -1,0 +1,831 @@
+{
+ "by_culture": {
+  "kurdish": {
+   "tag": "KRD",
+   "name": "Kurdistan",
+   "color": "#2e9e5b"
+  },
+  "zaza": {
+   "tag": "KRD",
+   "name": "Kurdistan",
+   "color": "#2e9e5b"
+  },
+  "basque": {
+   "tag": "EUS",
+   "name": "Euskadi",
+   "color": "#2f8f4e"
+  },
+  "catalan": {
+   "tag": "CAT",
+   "name": "Catalonia",
+   "color": "#d9b43a"
+  },
+  "galician": {
+   "tag": "GAL",
+   "name": "Galicia",
+   "color": "#4a7fc4"
+  },
+  "andalusian": {
+   "tag": "AND2",
+   "name": "Andalusia",
+   "color": "#3b8f3b"
+  },
+  "welsh": {
+   "tag": "WLS",
+   "name": "Wales",
+   "color": "#c0392b"
+  },
+  "scottish": {
+   "tag": "SCO",
+   "name": "Scotland",
+   "color": "#2c5aa0"
+  },
+  "cornish": {
+   "tag": "CRN",
+   "name": "Cornwall",
+   "color": "#222222"
+  },
+  "breton": {
+   "tag": "BRE",
+   "name": "Brittany",
+   "color": "#e8e8e8"
+  },
+  "alsatian": {
+   "tag": "ALS",
+   "name": "Alsace",
+   "color": "#c0392b"
+  },
+  "corsican": {
+   "tag": "COR",
+   "name": "Corsica",
+   "color": "#e8e8e8"
+  },
+  "sardinian": {
+   "tag": "SAR",
+   "name": "Sardinia",
+   "color": "#c0392b"
+  },
+  "south_tyrolean": {
+   "tag": "STY",
+   "name": "South Tyrol",
+   "color": "#e8e8e8"
+  },
+  "sicilian": {
+   "tag": "SIC",
+   "name": "Sicily",
+   "color": "#e0b030"
+  },
+  "flemish": {
+   "tag": "FLA",
+   "name": "Flanders",
+   "color": "#e0b030"
+  },
+  "frisian": {
+   "tag": "FRI",
+   "name": "Friesland",
+   "color": "#2c5aa0"
+  },
+  "faroese": {
+   "tag": "FAR",
+   "name": "Faroe Islands",
+   "color": "#2c5aa0"
+  },
+  "greenlandic": {
+   "tag": "GRL",
+   "name": "Greenland",
+   "color": "#c0392b"
+  },
+  "slovene": {
+   "tag": "SVN",
+   "name": "Slovenia",
+   "color": "#2c8a5a"
+  },
+  "croatian": {
+   "tag": "HRV",
+   "name": "Croatia",
+   "color": "#c0392b"
+  },
+  "bosniak": {
+   "tag": "BIH",
+   "name": "Bosnia",
+   "color": "#2c5aa0"
+  },
+  "montenegrin": {
+   "tag": "MNE",
+   "name": "Montenegro",
+   "color": "#a03030"
+  },
+  "kosovar": {
+   "tag": "KOS",
+   "name": "Kosovo",
+   "color": "#2c5aa0"
+  },
+  "macedonian": {
+   "tag": "MKD",
+   "name": "Macedonia",
+   "color": "#d9b43a"
+  },
+  "slovak": {
+   "tag": "SVK",
+   "name": "Slovakia",
+   "color": "#2c5aa0"
+  },
+  "czech": {
+   "tag": "CZE",
+   "name": "Czechia",
+   "color": "#c0392b"
+  },
+  "transylvanian_hungarian": {
+   "tag": "HUN",
+   "name": "Hungary",
+   "color": "#3a8a4a"
+  },
+  "hungarian": {
+   "tag": "HUN",
+   "name": "Hungary",
+   "color": "#3a8a4a"
+  },
+  "rusyn": {
+   "tag": "RUT",
+   "name": "Carpatho-Ukraine",
+   "color": "#2c5aa0"
+  },
+  "silesian": {
+   "tag": "SIL",
+   "name": "Silesia",
+   "color": "#e0b030"
+  },
+  "kashubian": {
+   "tag": "KAS",
+   "name": "Kashubia",
+   "color": "#2c5aa0"
+  },
+  "karelian": {
+   "tag": "KAR2",
+   "name": "Karelia",
+   "color": "#2c5aa0"
+  },
+  "sami": {
+   "tag": "SAM",
+   "name": "Sapmi",
+   "color": "#c0392b"
+  },
+  "ukrainian": {
+   "tag": "UKR",
+   "name": "Ukraine",
+   "color": "#d0b040"
+  },
+  "belarusian": {
+   "tag": "BLR",
+   "name": "Belarus",
+   "color": "#70a070"
+  },
+  "estonian": {
+   "tag": "EST",
+   "name": "Estonia",
+   "color": "#6080b0"
+  },
+  "latvian": {
+   "tag": "LAT",
+   "name": "Latvia",
+   "color": "#a06060"
+  },
+  "lithuanian": {
+   "tag": "LIT",
+   "name": "Lithuania",
+   "color": "#a0a060"
+  },
+  "moldovan": {
+   "tag": "MOL",
+   "name": "Moldova",
+   "color": "#c0a050"
+  },
+  "georgian": {
+   "tag": "GEO",
+   "name": "Georgia",
+   "color": "#c07080"
+  },
+  "armenian": {
+   "tag": "ARM",
+   "name": "Armenia",
+   "color": "#c08040"
+  },
+  "azeri": {
+   "tag": "AZE",
+   "name": "Azerbaijan",
+   "color": "#60b060"
+  },
+  "azeri_iranian": {
+   "tag": "AZE",
+   "name": "Azerbaijan",
+   "color": "#60b060"
+  },
+  "uzbek": {
+   "tag": "UZB",
+   "name": "Uzbekistan",
+   "color": "#50a0c0"
+  },
+  "kazakh": {
+   "tag": "KAZ",
+   "name": "Kazakhstan",
+   "color": "#80b0a0"
+  },
+  "turkmen": {
+   "tag": "TKM",
+   "name": "Turkmenistan",
+   "color": "#70a080"
+  },
+  "tajik": {
+   "tag": "TJK",
+   "name": "Tajikistan",
+   "color": "#90a0b0"
+  },
+  "kyrgyz": {
+   "tag": "KGZ",
+   "name": "Kyrgyzstan",
+   "color": "#a090c0"
+  },
+  "ossetian": {
+   "tag": "OSS",
+   "name": "South Ossetia",
+   "color": "#c0392b"
+  },
+  "chechen": {
+   "tag": "CHC",
+   "name": "Chechnya",
+   "color": "#2c8a5a"
+  },
+  "tatar": {
+   "tag": "TTR",
+   "name": "Tatarstan",
+   "color": "#2c8a5a"
+  },
+  "yakut": {
+   "tag": "SAK",
+   "name": "Sakha",
+   "color": "#2c5aa0"
+  },
+  "tibetan": {
+   "tag": "TIB",
+   "name": "Tibet",
+   "color": "#c0392b"
+  },
+  "kham": {
+   "tag": "TIB",
+   "name": "Tibet",
+   "color": "#c0392b"
+  },
+  "uyghur": {
+   "tag": "ETR",
+   "name": "East Turkestan",
+   "color": "#2c9ac4"
+  },
+  "inner_mongol": {
+   "tag": "MNG",
+   "name": "Mongolia",
+   "color": "#2c5aa0"
+  },
+  "manchu": {
+   "tag": "MCH",
+   "name": "Manchukuo",
+   "color": "#e0b030"
+  },
+  "taiwanese": {
+   "tag": "TWN",
+   "name": "Taiwan",
+   "color": "#3b6fb6"
+  },
+  "okinawan": {
+   "tag": "RYU",
+   "name": "Ryukyu",
+   "color": "#2c5aa0"
+  },
+  "ainu": {
+   "tag": "AIN",
+   "name": "Ainu Moshir",
+   "color": "#8a6a4a"
+  },
+  "sinhalese": {
+   "tag": "CEY",
+   "name": "Ceylon",
+   "color": "#a03030"
+  },
+  "kashmiri": {
+   "tag": "KSH",
+   "name": "Kashmir",
+   "color": "#2c9ac4"
+  },
+  "sindhi": {
+   "tag": "SND",
+   "name": "Sindh",
+   "color": "#2c8a5a"
+  },
+  "baluch": {
+   "tag": "BAL",
+   "name": "Balochistan",
+   "color": "#c0392b"
+  },
+  "punjabi": {
+   "tag": "PNJ",
+   "name": "Punjab",
+   "color": "#e0a030"
+  },
+  "bengali_muslim": {
+   "tag": "BGD",
+   "name": "Bangladesh",
+   "color": "#1f7a4d"
+  },
+  "tamil": {
+   "tag": "TML",
+   "name": "Tamil Nadu",
+   "color": "#c0392b"
+  },
+  "sri_lankan_tamil": {
+   "tag": "TML",
+   "name": "Tamil Eelam",
+   "color": "#c0392b"
+  },
+  "assamese": {
+   "tag": "ASM",
+   "name": "Assam",
+   "color": "#2c8a5a"
+  },
+  "naga": {
+   "tag": "NGL",
+   "name": "Nagaland",
+   "color": "#c0392b"
+  },
+  "shan": {
+   "tag": "SHN",
+   "name": "Shan State",
+   "color": "#e0b030"
+  },
+  "karen": {
+   "tag": "KRN",
+   "name": "Karen State",
+   "color": "#c0392b"
+  },
+  "kachin": {
+   "tag": "KCN",
+   "name": "Kachin State",
+   "color": "#2c5aa0"
+  },
+  "mon": {
+   "tag": "MNS",
+   "name": "Mon State",
+   "color": "#e0b030"
+  },
+  "rakhine": {
+   "tag": "RKH",
+   "name": "Arakan",
+   "color": "#2c5aa0"
+  },
+  "tigrinya": {
+   "tag": "ERI",
+   "name": "Eritrea",
+   "color": "#2c9ac4"
+  },
+  "tigrayan": {
+   "tag": "TGY",
+   "name": "Tigray",
+   "color": "#2c5aa0"
+  },
+  "oromo": {
+   "tag": "ORM",
+   "name": "Oromia",
+   "color": "#2c8a5a"
+  },
+  "ogaden": {
+   "tag": "SOM",
+   "name": "Somalia",
+   "color": "#4a9ae0"
+  },
+  "somali": {
+   "tag": "SOM",
+   "name": "Somalia",
+   "color": "#4a9ae0"
+  },
+  "afar": {
+   "tag": "AFR",
+   "name": "Afar",
+   "color": "#2c9ac4"
+  },
+  "kabyle": {
+   "tag": "KBL",
+   "name": "Kabylia",
+   "color": "#2c5aa0"
+  },
+  "chaoui": {
+   "tag": "KBL",
+   "name": "Kabylia",
+   "color": "#2c5aa0"
+  },
+  "sahrawi": {
+   "tag": "SAH",
+   "name": "Sahrawi Republic",
+   "color": "#2c8a5a"
+  },
+  "riffian": {
+   "tag": "RIF",
+   "name": "Rif",
+   "color": "#c0392b"
+  },
+  "tuareg": {
+   "tag": "AZW",
+   "name": "Azawad",
+   "color": "#2c5aa0"
+  },
+  "fur": {
+   "tag": "DRF",
+   "name": "Darfur",
+   "color": "#2c8a5a"
+  },
+  "dinka": {
+   "tag": "SSD",
+   "name": "South Sudan",
+   "color": "#2c5aa0"
+  },
+  "nuer": {
+   "tag": "SSD",
+   "name": "South Sudan",
+   "color": "#2c5aa0"
+  },
+  "azande": {
+   "tag": "SSD",
+   "name": "South Sudan",
+   "color": "#2c5aa0"
+  },
+  "beja": {
+   "tag": "BJA",
+   "name": "Beja",
+   "color": "#a0522d"
+  },
+  "buganda": {
+   "tag": "BGA",
+   "name": "Buganda",
+   "color": "#c0392b"
+  },
+  "kongo": {
+   "tag": "KNG",
+   "name": "Kongo",
+   "color": "#2c5aa0"
+  },
+  "lunda": {
+   "tag": "KTG",
+   "name": "Katanga",
+   "color": "#2c8a5a"
+  },
+  "luba": {
+   "tag": "KSI",
+   "name": "South Kasai",
+   "color": "#c0392b"
+  },
+  "ovimbundu": {
+   "tag": "UNI",
+   "name": "Ovimbundu",
+   "color": "#c0392b"
+  },
+  "ovambo": {
+   "tag": "NAM",
+   "name": "Namibia",
+   "color": "#2c5aa0"
+  },
+  "herero": {
+   "tag": "NAM",
+   "name": "Namibia",
+   "color": "#2c5aa0"
+  },
+  "igbo": {
+   "tag": "BFR",
+   "name": "Biafra",
+   "color": "#2c8a5a"
+  },
+  "ijaw": {
+   "tag": "NDL",
+   "name": "Niger Delta",
+   "color": "#2c5aa0"
+  },
+  "ambazonian": {
+   "tag": "AMB",
+   "name": "Ambazonia",
+   "color": "#2c9ac4"
+  },
+  "bamileke": {
+   "tag": "BML",
+   "name": "Bamileke",
+   "color": "#c0392b"
+  },
+  "zulu": {
+   "tag": "ZUL",
+   "name": "KwaZulu",
+   "color": "#c0392b"
+  },
+  "xhosa": {
+   "tag": "XHO",
+   "name": "Xhosaland",
+   "color": "#2c5aa0"
+  },
+  "maya": {
+   "tag": "MYB",
+   "name": "Mayab",
+   "color": "#2c8a5a"
+  },
+  "puerto_rican": {
+   "tag": "PRI",
+   "name": "Puerto Rico",
+   "color": "#2c5aa0"
+  },
+  "hawaiian": {
+   "tag": "HAW",
+   "name": "Hawaii",
+   "color": "#2c5aa0"
+  },
+  "inuit": {
+   "tag": "NUN",
+   "name": "Nunavut",
+   "color": "#2c5aa0"
+  },
+  "french_canadian": {
+   "tag": "QUE",
+   "name": "Quebec",
+   "color": "#2c5aa0"
+  },
+  "mapuche": {
+   "tag": "ARC",
+   "name": "Araucania",
+   "color": "#2c5aa0"
+  },
+  "aymara": {
+   "tag": "AYM",
+   "name": "Aymara Nation",
+   "color": "#e0b030"
+  },
+  "cambas": {
+   "tag": "SCZ",
+   "name": "Santa Cruz",
+   "color": "#2c8a5a"
+  },
+  "miskito": {
+   "tag": "MSK",
+   "name": "Miskito Coast",
+   "color": "#2c5aa0"
+  },
+  "kanak": {
+   "tag": "KAN",
+   "name": "Kanaky",
+   "color": "#c0392b"
+  },
+  "papuan": {
+   "tag": "WPA",
+   "name": "West Papua",
+   "color": "#2c5aa0"
+  },
+  "timorese": {
+   "tag": "EAS",
+   "name": "East Timor",
+   "color": "#c0392b"
+  },
+  "acehnese": {
+   "tag": "ACH",
+   "name": "Aceh",
+   "color": "#2c8a5a"
+  },
+  "moro": {
+   "tag": "BNG",
+   "name": "Bangsamoro",
+   "color": "#2c8a5a"
+  },
+  "dayak": {
+   "tag": "BRN",
+   "name": "Borneo",
+   "color": "#2c5aa0"
+  },
+  "iban": {
+   "tag": "SBH",
+   "name": "North Borneo",
+   "color": "#2c5aa0"
+  },
+  "turkish_cypriot": {
+   "tag": "NCY",
+   "name": "North Cyprus",
+   "color": "#c0392b"
+  },
+  "greek_cypriot": {
+   "tag": "CYP",
+   "name": "Cyprus",
+   "color": "#2c5aa0"
+  },
+  "palestinian": {
+   "tag": "PAL",
+   "name": "Palestine",
+   "color": "#3a7d44"
+  },
+  "druze": {
+   "tag": "DRZ",
+   "name": "Jabal Druze",
+   "color": "#2c8a5a"
+  },
+  "alawite": {
+   "tag": "ALW",
+   "name": "Alawite State",
+   "color": "#c0392b"
+  },
+  "assyrian": {
+   "tag": "ASY",
+   "name": "Assyria",
+   "color": "#2c5aa0"
+  },
+  "hazara": {
+   "tag": "HZR",
+   "name": "Hazarajat",
+   "color": "#2c5aa0"
+  },
+  "yazidi": {
+   "tag": "YZD",
+   "name": "Yazidistan",
+   "color": "#c0392b"
+  }
+ },
+ "extra_cores": {
+  "IRL": [
+   36
+  ],
+  "GRC": [
+   147,
+   154
+  ],
+  "HUN": [
+   90,
+   426,
+   103,
+   78
+  ],
+  "ROU": [
+   88,
+   425
+  ],
+  "BGR": [
+   130
+  ],
+  "SOM": [
+   419,
+   276
+  ],
+  "ZHG": [
+   223,
+   462,
+   172,
+   79,
+   47,
+   48,
+   229,
+   356
+  ],
+  "IND": [
+   166,
+   436,
+   282
+  ],
+  "PAK": [
+   166,
+   434
+  ],
+  "AFG": [
+   351,
+   206
+  ],
+  "MAR": [
+   215,
+   456,
+   353
+  ],
+  "ARG": [
+   341
+  ],
+  "SPA": [
+   175
+  ],
+  "ESP": [
+   175
+  ],
+  "GER": [
+   35,
+   57
+  ],
+  "BRD": [
+   51,
+   40,
+   45,
+   58,
+   61
+  ],
+  "DDR": [
+   52,
+   53,
+   70,
+   74
+  ],
+  "POL": [
+   35
+  ],
+  "FIN": [
+   14
+  ],
+  "JPN": [
+   211,
+   107
+  ],
+  "EGY": [
+   202
+  ],
+  "SYR": [
+   189,
+   174
+  ],
+  "ISR": [
+   189,
+   196,
+   201
+  ],
+  "IRQ": [
+   162,
+   433,
+   187,
+   207
+  ],
+  "KUW": [
+   207
+  ],
+  "VEN": [
+   286
+  ],
+  "GTM": [
+   243
+  ],
+  "BOL": [
+   518
+  ],
+  "PER": [
+   518
+  ],
+  "ECU": [
+   505,
+   367
+  ],
+  "NKR": [
+   160,
+   386,
+   387,
+   389,
+   390
+  ],
+  "SKR": [
+   384,
+   385,
+   123
+  ],
+  "CHN": [],
+  "MNG": [
+   47
+  ],
+  "THA": [
+   257
+  ],
+  "CMB": [
+   411
+  ],
+  "VIE": [
+   411
+  ],
+  "ALB": [
+   121
+  ],
+  "SRB": [
+   121
+  ],
+  "TUR": [
+   179,
+   180,
+   147
+  ],
+  "ETH": [
+   246
+  ],
+  "KEN": [
+   419
+  ],
+  "MLY": [
+   307
+  ],
+  "IDN": [
+   370,
+   311,
+   301,
+   288
+  ],
+  "PHL": [
+   493,
+   288
+  ]
+ }
+}

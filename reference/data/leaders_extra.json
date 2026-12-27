@@ -1,0 +1,1742 @@
+[
+{
+"t": [
+"NGR"
+],
+"n": "Aminu Kano",
+"b": 1920,
+"d": 1983,
+"from": 1950,
+"to": 1983,
+"i": [
+"democratic_socialist"
+],
+"c": "hausa",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue",
+"populist"
+]
+},
+{
+"t": [
+"GHA"
+],
+"n": "J. B. Danquah",
+"b": 1895,
+"d": 1965,
+"from": 1947,
+"to": 1964,
+"i": [
+"liberal_conservative"
+],
+"c": "akan",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"COT"
+],
+"n": "Felix Houphouet-Boigny",
+"b": 1905,
+"d": 1993,
+"from": 1946,
+"to": 1993,
+"i": [
+"liberal_conservative",
+"conservative"
+],
+"c": "baoule",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat",
+"charismatic"
+]
+},
+{
+"t": [
+"GUI"
+],
+"n": "Sekou Toure",
+"b": 1922,
+"d": 1984,
+"from": 1952,
+"to": 1984,
+"i": [
+"democratic_socialist"
+],
+"c": "mande",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"SEN"
+],
+"n": "Leopold Senghor",
+"b": 1906,
+"d": 2001,
+"from": 1946,
+"to": 1980,
+"i": [
+"social_democrat"
+],
+"c": "serer",
+"r": "catholicism",
+"f": false,
+"tr": [
+"diplomat",
+"technocrat"
+]
+},
+{
+"t": [
+"SEN"
+],
+"n": "Lamine Gueye",
+"b": 1891,
+"d": 1968,
+"from": 1945,
+"to": 1968,
+"i": [
+"social_liberal"
+],
+"c": "wolof",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"MAL"
+],
+"n": "Modibo Keita",
+"b": 1915,
+"d": 1977,
+"from": 1946,
+"to": 1968,
+"i": [
+"democratic_socialist"
+],
+"c": "bambara",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue",
+"reformer"
+]
+},
+{
+"t": [
+"MAU"
+],
+"n": "Moktar Ould Daddah",
+"b": 1924,
+"d": 2003,
+"from": 1957,
+"to": 1978,
+"i": [
+"conservative"
+],
+"c": "moorish",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"UPV"
+],
+"n": "Maurice Yameogo",
+"b": 1921,
+"d": 1993,
+"from": 1958,
+"to": 1966,
+"i": [
+"social_democrat"
+],
+"c": "mossi",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist"
+]
+},
+{
+"t": [
+"TOG"
+],
+"n": "Sylvanus Olympio",
+"b": 1902,
+"d": 1963,
+"from": 1946,
+"to": 1963,
+"i": [
+"nationalist"
+],
+"c": "ewe",
+"r": "catholicism",
+"f": false,
+"tr": [
+"technocrat",
+"charismatic"
+]
+},
+{
+"t": [
+"TOG"
+],
+"n": "Gnassingbe Eyadema",
+"b": 1935,
+"d": 2005,
+"from": 1963,
+"to": 2001,
+"i": [
+"nationalist"
+],
+"c": "kabye",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"BEN"
+],
+"n": "Hubert Maga",
+"b": 1916,
+"d": 2000,
+"from": 1951,
+"to": 1972,
+"i": [
+"conservative"
+],
+"c": "fon",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"NIG"
+],
+"n": "Hamani Diori",
+"b": 1916,
+"d": 1989,
+"from": 1946,
+"to": 1974,
+"i": [
+"conservative"
+],
+"c": "songhai",
+"r": "sunnism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"NIG"
+],
+"n": "Djibo Bakary",
+"b": 1922,
+"d": 1998,
+"from": 1946,
+"to": 1960,
+"i": [
+"democratic_socialist"
+],
+"c": "songhai",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue",
+"charismatic"
+]
+},
+{
+"t": [
+"CHA"
+],
+"n": "Francois Tombalbaye",
+"b": 1918,
+"d": 1975,
+"from": 1959,
+"to": 1975,
+"i": [
+"social_democrat"
+],
+"c": "sara",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"CAM"
+],
+"n": "Ahmadou Ahidjo",
+"b": 1924,
+"d": 1989,
+"from": 1957,
+"to": 1982,
+"i": [
+"national_conservative"
+],
+"c": "fulbe_cameroon",
+"r": "sunnism",
+"f": false,
+"tr": [
+"hardliner",
+"cautious"
+]
+},
+{
+"t": [
+"CAM"
+],
+"n": "Ruben Um Nyobe",
+"b": 1913,
+"d": 1958,
+"from": 1948,
+"to": 1958,
+"i": [
+"democratic_socialist"
+],
+"c": "bamileke",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ideologue",
+"charismatic"
+]
+},
+{
+"t": [
+"CAR"
+],
+"n": "Barthelemy Boganda",
+"b": 1910,
+"d": 1959,
+"from": 1946,
+"to": 1959,
+"i": [
+"democratic_socialist"
+],
+"c": "banda",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"populist"
+]
+},
+{
+"t": [
+"GAB"
+],
+"n": "Leon M'ba",
+"b": 1902,
+"d": 1967,
+"from": 1946,
+"to": 1967,
+"i": [
+"conservative"
+],
+"c": "fang",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"CGB"
+],
+"n": "Fulbert Youlou",
+"b": 1917,
+"d": 1972,
+"from": 1956,
+"to": 1963,
+"i": [
+"conservative"
+],
+"c": "kongo",
+"r": "catholicism",
+"f": false,
+"tr": [
+"populist",
+"corrupt"
+]
+},
+{
+"t": [
+"CON"
+],
+"n": "Moise Tshombe",
+"b": 1919,
+"d": 1969,
+"from": 1958,
+"to": 1965,
+"i": [
+"conservative"
+],
+"c": "lunda",
+"r": "catholicism",
+"f": false,
+"tr": [
+"ambitious",
+"militarist"
+]
+},
+{
+"t": [
+"RWA"
+],
+"n": "Gregoire Kayibanda",
+"b": 1924,
+"d": 1976,
+"from": 1957,
+"to": 1973,
+"i": [
+"nationalist"
+],
+"c": "hutu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner",
+"cautious"
+]
+},
+{
+"t": [
+"RWA"
+],
+"n": "Juvenal Habyarimana",
+"b": 1937,
+"d": 1994,
+"from": 1973,
+"to": 1994,
+"i": [
+"nationalist"
+],
+"c": "hutu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"BUR"
+],
+"n": "Louis Rwagasore",
+"b": 1932,
+"d": 1961,
+"from": 1958,
+"to": 1961,
+"i": [
+"nationalist"
+],
+"c": "tutsi",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"SUD"
+],
+"n": "Ismail al-Azhari",
+"b": 1900,
+"d": 1969,
+"from": 1952,
+"to": 1969,
+"i": [
+"nationalist"
+],
+"c": "sudanese_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"SUD"
+],
+"n": "Abdallah Khalil",
+"b": 1892,
+"d": 1970,
+"from": 1948,
+"to": 1958,
+"i": [
+"nationalist"
+],
+"c": "sudanese_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"SUD"
+],
+"n": "Sadiq al-Mahdi",
+"b": 1935,
+"d": 2020,
+"from": 1964,
+"to": 1989,
+"i": [
+"islamist"
+],
+"c": "sudanese_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"diplomat"
+]
+},
+{
+"t": [
+"SUD"
+],
+"n": "Jaafar Nimeiry",
+"b": 1930,
+"d": 2009,
+"from": 1969,
+"to": 1985,
+"i": [
+"nationalist",
+"arab_socialist"
+],
+"c": "sudanese_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"ambitious"
+]
+},
+{
+"t": [
+"LIB"
+],
+"n": "Idris al-Sanusi",
+"b": 1889,
+"d": 1983,
+"from": 1945,
+"to": 1969,
+"i": [
+"absolutist"
+],
+"c": "libyan",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"ALG"
+],
+"n": "Houari Boumediene",
+"b": 1932,
+"d": 1978,
+"from": 1960,
+"to": 1978,
+"i": [
+"arab_socialist"
+],
+"c": "algerian_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"ALG"
+],
+"n": "Ferhat Abbas",
+"b": 1899,
+"d": 1985,
+"from": 1945,
+"to": 1962,
+"i": [
+"social_liberal"
+],
+"c": "algerian_arab",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"MOR"
+],
+"n": "Mehdi Ben Barka",
+"b": 1920,
+"d": 1965,
+"from": 1950,
+"to": 1965,
+"i": [
+"democratic_socialist"
+],
+"c": "moroccan",
+"r": "sunnism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"TAN"
+],
+"n": "Julius Nyerere",
+"b": 1922,
+"d": 1999,
+"from": 1954,
+"to": 1985,
+"i": [
+"democratic_socialist"
+],
+"c": "bantu",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"reformer"
+]
+},
+{
+"t": [
+"ZAN"
+],
+"n": "Abeid Karume",
+"b": 1905,
+"d": 1972,
+"from": 1957,
+"to": 1972,
+"i": [
+"democratic_socialist"
+],
+"c": "zanzibari",
+"r": "sunnism",
+"f": false,
+"tr": [
+"hardliner",
+"populist"
+]
+},
+{
+"t": [
+"SOM"
+],
+"n": "Aden Abdullah Osman",
+"b": 1908,
+"d": 2007,
+"from": 1956,
+"to": 1967,
+"i": [
+"nationalist"
+],
+"c": "somali",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"SOM"
+],
+"n": "Siad Barre",
+"b": 1919,
+"d": 1995,
+"from": 1969,
+"to": 1991,
+"i": [
+"arab_socialist"
+],
+"c": "somali",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"UGA"
+],
+"n": "Milton Obote",
+"b": 1925,
+"d": 2005,
+"from": 1960,
+"to": 1985,
+"i": [
+"social_democrat"
+],
+"c": "nilotic",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ambitious",
+"populist"
+]
+},
+{
+"t": [
+"UGA"
+],
+"n": "Idi Amin",
+"b": 1925,
+"d": 2003,
+"from": 1971,
+"to": 1979,
+"i": [
+"nationalist"
+],
+"c": "nilotic",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner",
+"populist"
+]
+},
+{
+"t": [
+"UGA"
+],
+"n": "Benedicto Kiwanuka",
+"b": 1922,
+"d": 1972,
+"from": 1956,
+"to": 1972,
+"i": [
+"conservative"
+],
+"c": "buganda",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ZAM"
+],
+"n": "Kenneth Kaunda",
+"b": 1924,
+"d": 2021,
+"from": 1958,
+"to": 1991,
+"i": [
+"social_democrat"
+],
+"c": "bemba",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"reformer"
+]
+},
+{
+"t": [
+"ZAM"
+],
+"n": "Harry Nkumbula",
+"b": 1916,
+"d": 1983,
+"from": 1951,
+"to": 1976,
+"i": [
+"nationalist"
+],
+"c": "tonga",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"MLW"
+],
+"n": "Hastings Banda",
+"b": 1898,
+"d": 1997,
+"from": 1958,
+"to": 1994,
+"i": [
+"nationalist"
+],
+"c": "chewa",
+"r": "protestantism",
+"f": false,
+"tr": [
+"hardliner",
+"cautious",
+"corrupt"
+]
+},
+{
+"t": [
+"BOT"
+],
+"n": "Seretse Khama",
+"b": 1921,
+"d": 1980,
+"from": 1962,
+"to": 1980,
+"i": [
+"conservative"
+],
+"c": "tswana",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"SWA"
+],
+"n": "Sobhuza II",
+"b": 1899,
+"d": 1982,
+"from": 1945,
+"to": 1982,
+"i": [
+"absolutist"
+],
+"c": "swazi",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"LES"
+],
+"n": "Leabua Jonathan",
+"b": 1914,
+"d": 1987,
+"from": 1959,
+"to": 1986,
+"i": [
+"conservative"
+],
+"c": "sotho",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner",
+"ambitious"
+]
+},
+{
+"t": [
+"MAD"
+],
+"n": "Philibert Tsiranana",
+"b": 1912,
+"d": 1978,
+"from": 1956,
+"to": 1972,
+"i": [
+"social_democrat"
+],
+"c": "coastal_malagasy",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"MAD"
+],
+"n": "Didier Ratsiraka",
+"b": 1936,
+"d": 2021,
+"from": 1970,
+"to": 2001,
+"i": [
+"arab_socialist",
+"democratic_socialist"
+],
+"c": "coastal_malagasy",
+"r": "catholicism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"SIE"
+],
+"n": "Milton Margai",
+"b": 1895,
+"d": 1964,
+"from": 1951,
+"to": 1964,
+"i": [
+"social_liberal"
+],
+"c": "mende",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"SIE"
+],
+"n": "Siaka Stevens",
+"b": 1905,
+"d": 1988,
+"from": 1957,
+"to": 1985,
+"i": [
+"democratic_socialist"
+],
+"c": "other_african",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ambitious",
+"corrupt"
+]
+},
+{
+"t": [
+"TGM"
+],
+"n": "Dawda Jawara",
+"b": 1924,
+"d": 2009,
+"from": 1960,
+"to": 1994,
+"i": [
+"social_liberal"
+],
+"c": "mandinka",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"GBS"
+],
+"n": "Amilcar Cabral",
+"b": 1924,
+"d": 1973,
+"from": 1956,
+"to": 1973,
+"i": [
+"marxist_leninist"
+],
+"c": "cape_verdean",
+"r": "catholicism",
+"f": false,
+"tr": [
+"ideologue",
+"charismatic",
+"technocrat"
+]
+},
+{
+"t": [
+"ANG"
+],
+"n": "Agostinho Neto",
+"b": 1922,
+"d": 1979,
+"from": 1960,
+"to": 1979,
+"i": [
+"marxist_leninist"
+],
+"c": "mbundu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"ideologue",
+"charismatic"
+]
+},
+{
+"t": [
+"ANG"
+],
+"n": "Holden Roberto",
+"b": 1923,
+"d": 2007,
+"from": 1954,
+"to": 1999,
+"i": [
+"nationalist"
+],
+"c": "kongo",
+"r": "protestantism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"ANG"
+],
+"n": "Jonas Savimbi",
+"b": 1934,
+"d": 2002,
+"from": 1966,
+"to": 2002,
+"i": [
+"maoist"
+],
+"c": "ovimbundu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"ambitious",
+"militarist"
+]
+},
+{
+"t": [
+"MOZ"
+],
+"n": "Eduardo Mondlane",
+"b": 1920,
+"d": 1969,
+"from": 1962,
+"to": 1969,
+"i": [
+"marxist_leninist"
+],
+"c": "makua",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"technocrat"
+]
+},
+{
+"t": [
+"MOZ"
+],
+"n": "Samora Machel",
+"b": 1933,
+"d": 1986,
+"from": 1966,
+"to": 1986,
+"i": [
+"marxist_leninist"
+],
+"c": "makua",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"militarist"
+]
+},
+{
+"t": [
+"MLY"
+],
+"n": "Tun Abdul Razak",
+"b": 1922,
+"d": 1976,
+"from": 1951,
+"to": 1976,
+"i": [
+"national_conservative"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"reformer"
+]
+},
+{
+"t": [
+"MLY"
+],
+"n": "Mahathir Mohamad",
+"b": 1925,
+"d": 2100,
+"from": 1964,
+"to": 2003,
+"i": [
+"national_conservative"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ambitious",
+"technocrat",
+"hardliner"
+]
+},
+{
+"t": [
+"VIE"
+],
+"n": "Ho Chi Minh",
+"b": 1890,
+"d": 1969,
+"from": 1945,
+"to": 1969,
+"i": [
+"marxist_leninist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"diplomat"
+]
+},
+{
+"t": [
+"VIE"
+],
+"n": "Ngo Dinh Diem",
+"b": 1901,
+"d": 1963,
+"from": 1954,
+"to": 1963,
+"i": [
+"national_conservative"
+],
+"c": "vietnamese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"VIE"
+],
+"n": "Nguyen Van Thieu",
+"b": 1923,
+"d": 2001,
+"from": 1965,
+"to": 1975,
+"i": [
+"national_conservative"
+],
+"c": "vietnamese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"cautious"
+]
+},
+{
+"t": [
+"VIE"
+],
+"n": "Le Duan",
+"b": 1907,
+"d": 1986,
+"from": 1957,
+"to": 1986,
+"i": [
+"marxist_leninist"
+],
+"c": "vietnamese",
+"r": "irreligion",
+"f": false,
+"tr": [
+"hardliner",
+"ideologue"
+]
+},
+{
+"t": [
+"LAO"
+],
+"n": "Kaysone Phomvihane",
+"b": 1920,
+"d": 1992,
+"from": 1955,
+"to": 1992,
+"i": [
+"marxist_leninist"
+],
+"c": "lao",
+"r": "buddhism",
+"f": false,
+"tr": [
+"ideologue",
+"cautious"
+]
+},
+{
+"t": [
+"MAN"
+],
+"n": "Amin al-Husayni",
+"b": 1897,
+"d": 1974,
+"from": 1945,
+"to": 1948,
+"i": [
+"nationalist"
+],
+"c": "palestinian",
+"r": "sunnism",
+"f": false,
+"tr": [
+"hardliner",
+"charismatic"
+]
+},
+{
+"t": [
+"CYP"
+],
+"n": "Makarios III",
+"b": 1913,
+"d": 1977,
+"from": 1950,
+"to": 1977,
+"i": [
+"national_conservative"
+],
+"c": "greek_cypriot",
+"r": "orthodoxy",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat"
+]
+},
+{
+"t": [
+"CYP"
+],
+"n": "Fazil Kucuk",
+"b": 1906,
+"d": 1984,
+"from": 1950,
+"to": 1973,
+"i": [
+"national_conservative"
+],
+"c": "turkish_cypriot",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"JAM"
+],
+"n": "Alexander Bustamante",
+"b": 1884,
+"d": 1977,
+"from": 1943,
+"to": 1967,
+"i": [
+"conservative"
+],
+"c": "creole",
+"r": "protestantism",
+"f": false,
+"tr": [
+"populist",
+"charismatic"
+]
+},
+{
+"t": [
+"JAM"
+],
+"n": "Norman Manley",
+"b": 1893,
+"d": 1969,
+"from": 1938,
+"to": 1969,
+"i": [
+"social_democrat"
+],
+"c": "creole",
+"r": "protestantism",
+"f": false,
+"tr": [
+"technocrat",
+"diplomat"
+]
+},
+{
+"t": [
+"JAM"
+],
+"n": "Michael Manley",
+"b": 1924,
+"d": 1997,
+"from": 1969,
+"to": 1992,
+"i": [
+"democratic_socialist"
+],
+"c": "creole",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"populist"
+]
+},
+{
+"t": [
+"BAH"
+],
+"n": "Lynden Pindling",
+"b": 1930,
+"d": 2000,
+"from": 1956,
+"to": 1992,
+"i": [
+"social_liberal"
+],
+"c": "creole",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"corrupt"
+]
+},
+{
+"t": [
+"DJI"
+],
+"n": "Hassan Gouled Aptidon",
+"b": 1916,
+"d": 2006,
+"from": 1960,
+"to": 1999,
+"i": [
+"nationalist"
+],
+"c": "somali",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious",
+"hardliner"
+]
+},
+{
+"t": [
+"EAS"
+],
+"n": "Francisco Xavier do Amaral",
+"b": 1937,
+"d": 2012,
+"from": 1974,
+"to": 1978,
+"i": [
+"marxist_leninist"
+],
+"c": "timorese",
+"r": "catholicism",
+"f": false,
+"tr": [
+"ideologue"
+]
+},
+{
+"t": [
+"SYE"
+],
+"n": "Abdul Fattah Ismail",
+"b": 1939,
+"d": 1986,
+"from": 1963,
+"to": 1986,
+"i": [
+"marxist_leninist"
+],
+"c": "yemeni",
+"r": "sunnism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"SAO"
+],
+"n": "Manuel Pinto da Costa",
+"b": 1937,
+"d": 2100,
+"from": 1960,
+"to": 1991,
+"i": [
+"democratic_socialist"
+],
+"c": "santomean",
+"r": "catholicism",
+"f": false,
+"tr": [
+"ideologue",
+"hardliner"
+]
+},
+{
+"t": [
+"CAB"
+],
+"n": "Aristides Pereira",
+"b": 1923,
+"d": 2011,
+"from": 1956,
+"to": 1991,
+"i": [
+"social_democrat"
+],
+"c": "cape_verdean",
+"r": "catholicism",
+"f": false,
+"tr": [
+"cautious",
+"diplomat"
+]
+},
+{
+"t": [
+"NEW"
+],
+"n": "Michael Somare",
+"b": 1936,
+"d": 2021,
+"from": 1965,
+"to": 2002,
+"i": [
+"social_democrat"
+],
+"c": "papuan",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"diplomat"
+]
+},
+{
+"t": [
+"VAN"
+],
+"n": "Walter Lini",
+"b": 1942,
+"d": 1999,
+"from": 1971,
+"to": 1999,
+"i": [
+"social_democrat"
+],
+"c": "ni_vanuatu",
+"r": "protestantism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue"
+]
+},
+{
+"t": [
+"SOL"
+],
+"n": "Peter Kenilorea",
+"b": 1943,
+"d": 2016,
+"from": 1965,
+"to": 1996,
+"i": [
+"social_liberal"
+],
+"c": "solomon_islander",
+"r": "protestantism",
+"f": false,
+"tr": [
+"diplomat",
+"cautious"
+]
+},
+{
+"t": [
+"BRU"
+],
+"n": "Omar Ali Saifuddien III",
+"b": 1914,
+"d": 1986,
+"from": 1945,
+"to": 1967,
+"i": [
+"absolutist"
+],
+"c": "malay",
+"r": "sunnism",
+"f": false,
+"tr": [
+"cautious"
+]
+},
+{
+"t": [
+"CGB"
+],
+"n": "Marien Ngouabi",
+"b": 1938,
+"d": 1977,
+"from": 1968,
+"to": 1977,
+"i": [
+"marxist_leninist"
+],
+"c": "kongo",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"ideologue"
+]
+},
+{
+"t": [
+"BEN"
+],
+"n": "Mathieu Kerekou",
+"b": 1933,
+"d": 2015,
+"from": 1972,
+"to": 2001,
+"i": [
+"marxist_leninist"
+],
+"c": "fon",
+"r": "catholicism",
+"f": false,
+"tr": [
+"militarist",
+"ideologue"
+]
+},
+{
+"t": [
+"UPV"
+],
+"n": "Thomas Sankara",
+"b": 1949,
+"d": 1987,
+"from": 1980,
+"to": 1987,
+"i": [
+"marxist_leninist"
+],
+"c": "mossi",
+"r": "catholicism",
+"f": false,
+"tr": [
+"charismatic",
+"ideologue",
+"reformer"
+]
+},
+{
+"t": [
+"MAL"
+],
+"n": "Moussa Traore",
+"b": 1936,
+"d": 2020,
+"from": 1968,
+"to": 1991,
+"i": [
+"nationalist"
+],
+"c": "bambara",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+},
+{
+"t": [
+"GAB"
+],
+"n": "Omar Bongo",
+"b": 1935,
+"d": 2009,
+"from": 1965,
+"to": 2001,
+"i": [
+"conservative"
+],
+"c": "other_african",
+"r": "sunnism",
+"f": false,
+"tr": [
+"corrupt",
+"diplomat"
+]
+},
+{
+"t": [
+"SEN"
+],
+"n": "Abdou Diouf",
+"b": 1935,
+"d": 2100,
+"from": 1960,
+"to": 2000,
+"i": [
+"social_democrat"
+],
+"c": "wolof",
+"r": "sunnism",
+"f": false,
+"tr": [
+"technocrat",
+"cautious"
+]
+},
+{
+"t": [
+"SEN"
+],
+"n": "Abdoulaye Wade",
+"b": 1926,
+"d": 2100,
+"from": 1974,
+"to": 2012,
+"i": [
+"social_liberal"
+],
+"c": "wolof",
+"r": "sunnism",
+"f": false,
+"tr": [
+"populist",
+"ambitious"
+]
+},
+{
+"t": [
+"CHA"
+],
+"n": "Hissene Habre",
+"b": 1942,
+"d": 2021,
+"from": 1982,
+"to": 1990,
+"i": [
+"national_conservative"
+],
+"c": "toubou",
+"r": "sunnism",
+"f": false,
+"tr": [
+"militarist",
+"hardliner"
+]
+}
+]

@@ -1,0 +1,1421 @@
+{
+ "NGR": {
+  "parties": [
+   {
+    "name": "Northern People's Congress",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "National Council of Nigeria and the Cameroons",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Action Group",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "Northern Elements Progressive Union",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "GHA": {
+  "parties": [
+   {
+    "name": "Convention People's Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "United Gold Coast Convention",
+    "ideology": "liberal_conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "National Liberation Movement",
+    "ideology": "conservative",
+    "radicalism": 25,
+    "culture": "akan"
+   },
+   {
+    "name": "Northern People's Party",
+    "ideology": "conservative",
+    "radicalism": 15
+   }
+  ]
+ },
+ "COT": {
+  "parties": [
+   {
+    "name": "Democratic Party of Ivory Coast",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "African Democratic Rally",
+    "ideology": "social_liberal",
+    "radicalism": 25
+   },
+   {
+    "name": "Ivorian Progressive Party",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   }
+  ]
+ },
+ "GUI": {
+  "parties": [
+   {
+    "name": "Democratic Party of Guinea",
+    "ideology": "democratic_socialist",
+    "radicalism": 40
+   },
+   {
+    "name": "Guinean Democratic Block",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "African Socialist Movement",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   }
+  ]
+ },
+ "SEN": {
+  "parties": [
+   {
+    "name": "Senegalese Progressive Union",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   },
+   {
+    "name": "Senegalese Democratic Bloc",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "African Independence Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   }
+  ]
+ },
+ "MAL": {
+  "parties": [
+   {
+    "name": "Sudanese Union",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "Sudanese Progressive Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Malian Popular Bloc",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   }
+  ]
+ },
+ "MAU": {
+  "parties": [
+   {
+    "name": "Mauritanian Regroupment Party",
+    "ideology": "conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "Entente Mauritanienne",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "National Democratic Union",
+    "ideology": "nationalist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "UPV": {
+  "parties": [
+   {
+    "name": "Voltaic Democratic Union",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "Voltaic Progressive Union",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Voltaic Mossi Party",
+    "ideology": "national_conservative",
+    "radicalism": 25
+   }
+  ]
+ },
+ "TOG": {
+  "parties": [
+   {
+    "name": "Committee of Togolese Unity",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "Togolese Progress Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Juvento",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "BEN": {
+  "parties": [
+   {
+    "name": "Dahomeyan Democratic Union",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "Dahomeyan Progressive Union",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Dahomeyan Democratic Rally",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   }
+  ]
+ },
+ "NIG": {
+  "parties": [
+   {
+    "name": "Nigerien Progressive Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Sawaba",
+    "ideology": "democratic_socialist",
+    "radicalism": 45
+   },
+   {
+    "name": "Union of Nigerien Independents",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   }
+  ]
+ },
+ "CHA": {
+  "parties": [
+   {
+    "name": "Chadian Progressive Party",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "Chadian Democratic Union",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Chadian Social Action Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "CAM": {
+  "parties": [
+   {
+    "name": "Cameroonian Union",
+    "ideology": "national_conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Union of the Peoples of Cameroon",
+    "ideology": "democratic_socialist",
+    "radicalism": 55
+   },
+   {
+    "name": "Cameroon National Democratic Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "CAR": {
+  "parties": [
+   {
+    "name": "Social Evolution Movement of Black Africa",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "Democratic Rally",
+    "ideology": "liberal_conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Union of Ubangi Peoples",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   }
+  ]
+ },
+ "GAB": {
+  "parties": [
+   {
+    "name": "Gabonese Democratic Bloc",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Gabonese Democratic and Social Union",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "National Union",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "CGB": {
+  "parties": [
+   {
+    "name": "Democratic Union for Defense of African Interests",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "African Socialist Movement",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Congolese Workers' Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   }
+  ]
+ },
+ "CON": {
+  "parties": [
+   {
+    "name": "Congolese National Movement",
+    "ideology": "nationalist",
+    "radicalism": 40,
+    "culture": "luba"
+   },
+   {
+    "name": "Alliance of Bakongo",
+    "ideology": "separatist",
+    "radicalism": 40,
+    "culture": "kongo"
+   },
+   {
+    "name": "Abako Federalists",
+    "ideology": "national_conservative",
+    "radicalism": 30
+   },
+   {
+    "name": "Union of Katanga Peoples",
+    "ideology": "conservative",
+    "radicalism": 25,
+    "culture": "lunda"
+   }
+  ]
+ },
+ "RWA": {
+  "parties": [
+   {
+    "name": "Party of the Hutu Emancipation Movement",
+    "ideology": "nationalist",
+    "radicalism": 45,
+    "culture": "hutu"
+   },
+   {
+    "name": "Rwandese National Union",
+    "ideology": "absolutist",
+    "radicalism": 35,
+    "culture": "tutsi"
+   },
+   {
+    "name": "Rwandese Democratic Rally",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   }
+  ]
+ },
+ "BUR": {
+  "parties": [
+   {
+    "name": "Union for National Progress",
+    "ideology": "nationalist",
+    "radicalism": 35,
+    "culture": "tutsi"
+   },
+   {
+    "name": "Party of the People",
+    "ideology": "democratic_socialist",
+    "radicalism": 35,
+    "culture": "hutu"
+   },
+   {
+    "name": "Christian Democratic Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "SUD": {
+  "parties": [
+   {
+    "name": "National Unionist Party",
+    "ideology": "nationalist",
+    "radicalism": 25
+   },
+   {
+    "name": "Umma Party",
+    "ideology": "islamist",
+    "radicalism": 25
+   },
+   {
+    "name": "Sudanese Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "Southern Liberal Party",
+    "ideology": "separatist",
+    "radicalism": 40,
+    "culture": "dinka"
+   }
+  ]
+ },
+ "LIB": {
+  "parties": [
+   {
+    "name": "National Congress Party",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "Libyan Free Officers",
+    "ideology": "arab_socialist",
+    "radicalism": 45
+   },
+   {
+    "name": "Muslim Brotherhood of Libya",
+    "ideology": "islamist",
+    "radicalism": 40
+   }
+  ]
+ },
+ "ALG": {
+  "parties": [
+   {
+    "name": "National Liberation Front",
+    "ideology": "arab_socialist",
+    "radicalism": 55
+   },
+   {
+    "name": "Algerian People's Party",
+    "ideology": "nationalist",
+    "radicalism": 40
+   },
+   {
+    "name": "Union of the Algerian Manifesto",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "Algerian Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "French Algeria Rally",
+    "ideology": "national_conservative",
+    "radicalism": 40,
+    "culture": "french"
+   }
+  ]
+ },
+ "TUN": {
+  "parties": [
+   {
+    "name": "Neo Destour",
+    "ideology": "nationalist",
+    "radicalism": 35
+   },
+   {
+    "name": "Old Destour",
+    "ideology": "conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Tunisian Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 40
+   }
+  ]
+ },
+ "MOR": {
+  "parties": [
+   {
+    "name": "Istiqlal Party",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "Democratic Independence Party",
+    "ideology": "conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Popular Movement",
+    "ideology": "national_conservative",
+    "radicalism": 25,
+    "culture": "berber"
+   },
+   {
+    "name": "Union of Popular Forces",
+    "ideology": "democratic_socialist",
+    "radicalism": 40
+   }
+  ]
+ },
+ "TAN": {
+  "parties": [
+   {
+    "name": "Tanganyika African National Union",
+    "ideology": "democratic_socialist",
+    "radicalism": 30
+   },
+   {
+    "name": "African National Congress of Tanganyika",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "United Tanganyika Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 15
+   }
+  ]
+ },
+ "ZAN": {
+  "parties": [
+   {
+    "name": "Afro-Shirazi Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 45
+   },
+   {
+    "name": "Zanzibar Nationalist Party",
+    "ideology": "conservative",
+    "radicalism": 30,
+    "culture": "arab"
+   },
+   {
+    "name": "Umma Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 55
+   }
+  ]
+ },
+ "KEN": {
+  "parties": [
+   {
+    "name": "Kenya African National Union",
+    "ideology": "social_democrat",
+    "radicalism": 25,
+    "culture": "kikuyu"
+   },
+   {
+    "name": "Kenya African Democratic Union",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Kenya People's Union",
+    "ideology": "democratic_socialist",
+    "radicalism": 40,
+    "culture": "luo"
+   }
+  ]
+ },
+ "SOM": {
+  "parties": [
+   {
+    "name": "Somali Youth League",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "Somali National League",
+    "ideology": "social_liberal",
+    "radicalism": 25
+   },
+   {
+    "name": "Greater Somalia League",
+    "ideology": "national_conservative",
+    "radicalism": 35
+   }
+  ]
+ },
+ "UGA": {
+  "parties": [
+   {
+    "name": "Uganda People's Congress",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "Democratic Party",
+    "ideology": "conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Kabaka Yekka",
+    "ideology": "absolutist",
+    "radicalism": 25,
+    "culture": "buganda"
+   }
+  ]
+ },
+ "ZAM": {
+  "parties": [
+   {
+    "name": "United National Independence Party",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "African National Congress of Northern Rhodesia",
+    "ideology": "nationalist",
+    "radicalism": 30
+   },
+   {
+    "name": "United Federal Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 15,
+    "culture": "english"
+   }
+  ]
+ },
+ "MLW": {
+  "parties": [
+   {
+    "name": "Malawi Congress Party",
+    "ideology": "nationalist",
+    "radicalism": 35
+   },
+   {
+    "name": "United Federal Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "Christian Liberation Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "RHO": {
+  "parties": [
+   {
+    "name": "Rhodesian Front",
+    "ideology": "national_conservative",
+    "radicalism": 45,
+    "culture": "english"
+   },
+   {
+    "name": "United Federal Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20,
+    "culture": "english"
+   },
+   {
+    "name": "Zimbabwe African People's Union",
+    "ideology": "democratic_socialist",
+    "radicalism": 45,
+    "culture": "ndebele"
+   },
+   {
+    "name": "Zimbabwe African National Union",
+    "ideology": "maoist",
+    "radicalism": 55,
+    "culture": "shona"
+   }
+  ]
+ },
+ "BOT": {
+  "parties": [
+   {
+    "name": "Bechuanaland Democratic Party",
+    "ideology": "conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "Bechuanaland People's Party",
+    "ideology": "nationalist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "SWA": {
+  "parties": [
+   {
+    "name": "Imbokodvo National Movement",
+    "ideology": "absolutist",
+    "radicalism": 15
+   },
+   {
+    "name": "Swaziland Progressive Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 30
+   }
+  ]
+ },
+ "LES": {
+  "parties": [
+   {
+    "name": "Basutoland National Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Basutoland Congress Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "Marematlou Freedom Party",
+    "ideology": "absolutist",
+    "radicalism": 20
+   }
+  ]
+ },
+ "MAD": {
+  "parties": [
+   {
+    "name": "Social Democratic Party",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   },
+   {
+    "name": "Party of the Disinherited of Madagascar",
+    "ideology": "nationalist",
+    "radicalism": 40,
+    "culture": "merina"
+   },
+   {
+    "name": "Congress Party for Madagascar's Independence",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   }
+  ]
+ },
+ "SIE": {
+  "parties": [
+   {
+    "name": "Sierra Leone People's Party",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "All People's Congress",
+    "ideology": "democratic_socialist",
+    "radicalism": 30
+   },
+   {
+    "name": "National Council of Sierra Leone",
+    "ideology": "nationalist",
+    "radicalism": 25
+   }
+  ]
+ },
+ "TGM": {
+  "parties": [
+   {
+    "name": "People's Progressive Party",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "United Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "National Convention Party",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   }
+  ]
+ },
+ "GBS": {
+  "parties": [
+   {
+    "name": "African Party for the Independence of Guinea and Cape Verde",
+    "ideology": "marxist_leninist",
+    "radicalism": 55
+   },
+   {
+    "name": "National Union for the Independence of Guinea-Bissau",
+    "ideology": "nationalist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "CAB": {
+  "parties": [
+   {
+    "name": "African Party for the Independence of Cape Verde",
+    "ideology": "social_democrat",
+    "radicalism": 40
+   },
+   {
+    "name": "Democratic Union of Cape Verde",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "ANG": {
+  "parties": [
+   {
+    "name": "Popular Movement for the Liberation of Angola",
+    "ideology": "marxist_leninist",
+    "radicalism": 55,
+    "culture": "mbundu"
+   },
+   {
+    "name": "National Front for the Liberation of Angola",
+    "ideology": "nationalist",
+    "radicalism": 50,
+    "culture": "kongo"
+   },
+   {
+    "name": "National Union for the Total Independence of Angola",
+    "ideology": "maoist",
+    "radicalism": 55,
+    "culture": "ovimbundu"
+   }
+  ]
+ },
+ "MOZ": {
+  "parties": [
+   {
+    "name": "Liberation Front of Mozambique",
+    "ideology": "marxist_leninist",
+    "radicalism": 55
+   },
+   {
+    "name": "Mozambican National Resistance",
+    "ideology": "nationalist",
+    "radicalism": 45
+   },
+   {
+    "name": "Mozambique United Group",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "IDN": {
+  "parties": [
+   {
+    "name": "Indonesian Nationalist Party",
+    "ideology": "nationalist",
+    "radicalism": 35,
+    "culture": "javanese"
+   },
+   {
+    "name": "Masyumi",
+    "ideology": "islamist",
+    "radicalism": 35
+   },
+   {
+    "name": "Nahdlatul Ulama",
+    "ideology": "islamist",
+    "radicalism": 25
+   },
+   {
+    "name": "Indonesian Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   },
+   {
+    "name": "Indonesian Socialist Party",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Dutch-Indonesian Union",
+    "ideology": "liberal_conservative",
+    "radicalism": 15,
+    "culture": "dutch"
+   }
+  ]
+ },
+ "MLY": {
+  "parties": [
+   {
+    "name": "United Malays National Organisation",
+    "ideology": "national_conservative",
+    "radicalism": 25,
+    "culture": "malay"
+   },
+   {
+    "name": "Malayan Chinese Association",
+    "ideology": "liberal_conservative",
+    "radicalism": 15,
+    "culture": "chinese_malaysian"
+   },
+   {
+    "name": "Malayan Indian Congress",
+    "ideology": "social_liberal",
+    "radicalism": 15,
+    "culture": "indian_malaysian"
+   },
+   {
+    "name": "Malayan Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 60
+   },
+   {
+    "name": "Pan-Malayan Islamic Party",
+    "ideology": "islamist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "BRU": {
+  "parties": [
+   {
+    "name": "Brunei People's Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 40
+   },
+   {
+    "name": "Sultan's Court",
+    "ideology": "absolutist",
+    "radicalism": 10
+   }
+  ]
+ },
+ "CMB": {
+  "parties": [
+   {
+    "name": "Democratic Party",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Sangkum Reastr Niyum",
+    "ideology": "nationalist",
+    "radicalism": 25
+   },
+   {
+    "name": "Khmer Issarak",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   }
+  ]
+ },
+ "VIE": {
+  "parties": [
+   {
+    "name": "Viet Minh",
+    "ideology": "marxist_leninist",
+    "radicalism": 60
+   },
+   {
+    "name": "Vietnamese Nationalist Party",
+    "ideology": "nationalist",
+    "radicalism": 45
+   },
+   {
+    "name": "State of Vietnam Loyalists",
+    "ideology": "national_conservative",
+    "radicalism": 25
+   },
+   {
+    "name": "Dai Viet",
+    "ideology": "national_conservative",
+    "radicalism": 35
+   }
+  ]
+ },
+ "LAO": {
+  "parties": [
+   {
+    "name": "Lao Issara",
+    "ideology": "nationalist",
+    "radicalism": 35
+   },
+   {
+    "name": "Neo Lao Hak Xat",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   },
+   {
+    "name": "Lao Nation Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "MAN": {
+  "parties": [
+   {
+    "name": "Palestinian Arab Party",
+    "ideology": "nationalist",
+    "radicalism": 35,
+    "culture": "palestinian"
+   },
+   {
+    "name": "Mapai",
+    "ideology": "social_democrat",
+    "radicalism": 25,
+    "culture": "jewish_diaspora"
+   },
+   {
+    "name": "Revisionist Zionists",
+    "ideology": "national_conservative",
+    "radicalism": 40,
+    "culture": "jewish_diaspora"
+   },
+   {
+    "name": "Palestine Communist Party",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   }
+  ]
+ },
+ "CYP": {
+  "parties": [
+   {
+    "name": "Progressive Party of Working People",
+    "ideology": "marxist_leninist",
+    "radicalism": 35,
+    "culture": "greek_cypriot"
+   },
+   {
+    "name": "Enosis Party",
+    "ideology": "national_conservative",
+    "radicalism": 35,
+    "culture": "greek_cypriot"
+   },
+   {
+    "name": "Turkish Cypriot Community Party",
+    "ideology": "national_conservative",
+    "radicalism": 30,
+    "culture": "turkish_cypriot"
+   }
+  ]
+ },
+ "BAH": {
+  "parties": [
+   {
+    "name": "Progressive Liberal Party",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "United Bahamian Party",
+    "ideology": "conservative",
+    "radicalism": 15
+   }
+  ]
+ },
+ "JAM": {
+  "parties": [
+   {
+    "name": "Jamaica Labour Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "People's National Party",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   }
+  ]
+ },
+ "IND": {
+  "parties": [
+   {
+    "name": "Indian National Congress",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "Communist Party of India",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "Hindu Mahasabha",
+    "ideology": "national_conservative",
+    "radicalism": 40
+   },
+   {
+    "name": "Socialist Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "BMR": {
+  "parties": [
+   {
+    "name": "Anti-Fascist People's Freedom League",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Communist Party of Burma",
+    "ideology": "marxist_leninist",
+    "radicalism": 55
+   },
+   {
+    "name": "Karen National Union",
+    "ideology": "separatist",
+    "radicalism": 45,
+    "culture": "karen"
+   },
+   {
+    "name": "Burmese Socialist Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   }
+  ]
+ },
+ "SOL": {
+  "parties": [
+   {
+    "name": "Solomon Islands Democratic Party",
+    "ideology": "social_liberal",
+    "radicalism": 15
+   },
+   {
+    "name": "People's Progressive Party",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   }
+  ]
+ },
+ "SYE": {
+  "parties": [
+   {
+    "name": "National Liberation Front",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   },
+   {
+    "name": "Front for the Liberation of Occupied South Yemen",
+    "ideology": "arab_socialist",
+    "radicalism": 40
+   },
+   {
+    "name": "South Arabian League",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "VAN": {
+  "parties": [
+   {
+    "name": "Vanua'aku Pati",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Union of Moderate Parties",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "DJI": {
+  "parties": [
+   {
+    "name": "African People's League",
+    "ideology": "nationalist",
+    "radicalism": 30,
+    "culture": "somali"
+   },
+   {
+    "name": "Democratic Union of Djibouti",
+    "ideology": "conservative",
+    "radicalism": 20,
+    "culture": "afar"
+   }
+  ]
+ },
+ "EAS": {
+  "parties": [
+   {
+    "name": "Fretilin",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "Timorese Democratic Union",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Apodeti",
+    "ideology": "national_conservative",
+    "radicalism": 25
+   }
+  ]
+ },
+ "SAO": {
+  "parties": [
+   {
+    "name": "Committee for the Liberation of Sao Tome and Principe",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "National Salvation Front",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "NEW": {
+  "parties": [
+   {
+    "name": "Papua Besena",
+    "ideology": "separatist",
+    "radicalism": 35
+   },
+   {
+    "name": "Pangu Pati",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "People's Progress Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "PAK": {
+  "parties": [
+   {
+    "name": "Muslim League",
+    "ideology": "national_conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Republican Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Awami League",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "National Awami Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 35
+   },
+   {
+    "name": "Jamaat-e-Islami",
+    "ideology": "islamist",
+    "radicalism": 40
+   },
+   {
+    "name": "Communist Party of Pakistan",
+    "ideology": "marxist_leninist",
+    "radicalism": 50
+   }
+  ]
+ },
+ "CEY": {
+  "parties": [
+   {
+    "name": "United National Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "Sri Lanka Freedom Party",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "Lanka Sama Samaja Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 40
+   },
+   {
+    "name": "Communist Party of Ceylon",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "Sinhala Maha Sabha",
+    "ideology": "nationalist",
+    "radicalism": 35
+   },
+   {
+    "name": "Federal Party",
+    "ideology": "separatist",
+    "radicalism": 35,
+    "culture": "sri_lankan_tamil"
+   }
+  ]
+ },
+ "SGP": {
+  "parties": [
+   {
+    "name": "People's Action Party",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   },
+   {
+    "name": "Labour Front",
+    "ideology": "social_liberal",
+    "radicalism": 20
+   },
+   {
+    "name": "Progressive Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 15
+   },
+   {
+    "name": "Barisan Sosialis",
+    "ideology": "democratic_socialist",
+    "radicalism": 40
+   },
+   {
+    "name": "Singapore Alliance",
+    "ideology": "national_conservative",
+    "radicalism": 25
+   }
+  ]
+ },
+ "NVN": {
+  "parties": [
+   {
+    "name": "Workers' Party of Vietnam",
+    "ideology": "marxist_leninist",
+    "radicalism": 40
+   },
+   {
+    "name": "Democratic Party",
+    "ideology": "democratic_socialist",
+    "radicalism": 20
+   },
+   {
+    "name": "Socialist Party",
+    "ideology": "social_democrat",
+    "radicalism": 20
+   }
+  ]
+ },
+ "TIB": {
+  "parties": [
+   {
+    "name": "Ganden Phodrang",
+    "ideology": "absolutist",
+    "radicalism": 10
+   },
+   {
+    "name": "Tibet Improvement Party",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   }
+  ]
+ },
+ "QAT": {
+  "parties": [
+   {
+    "name": "House of Thani",
+    "ideology": "absolutist",
+    "radicalism": 10
+   }
+  ]
+ },
+ "BHR": {
+  "parties": [
+   {
+    "name": "House of Khalifa",
+    "ideology": "absolutist",
+    "radicalism": 10
+   },
+   {
+    "name": "National Union Committee",
+    "ideology": "social_democrat",
+    "radicalism": 35
+   }
+  ]
+ },
+ "MLT": {
+  "parties": [
+   {
+    "name": "Nationalist Party",
+    "ideology": "conservative",
+    "radicalism": 20
+   },
+   {
+    "name": "Malta Labour Party",
+    "ideology": "social_democrat",
+    "radicalism": 30
+   },
+   {
+    "name": "Democratic Nationalist Party",
+    "ideology": "liberal_conservative",
+    "radicalism": 20
+   }
+  ]
+ },
+ "TRA": {
+  "parties": [
+   {
+    "name": "Renewal",
+    "ideology": "national_conservative",
+    "radicalism": 30
+   },
+   {
+    "name": "Communist Party of Transnistria",
+    "ideology": "marxist_leninist",
+    "radicalism": 45
+   },
+   {
+    "name": "Union of Patriots",
+    "ideology": "social_democrat",
+    "radicalism": 25
+   }
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "_note": "Applied when the world loads, on top of world.json, so a fresh export from the editor keeps these fixes. Ids are the editor's ids.",
+ "rename_province": {
+  "469": "Red Sea",
+  "233": "Khartoum",
+  "267": "Medellín",
+  "490": "Bogota",
+  "470": "Yucatán",
+  "512": "Katanga",
+  "577": "Pennsylvania",
+  "587": "Kansas",
+  "538": "St. Petersburg"
+ },
+ "province_country": {
+  "480": "OMA",
+  "320": "CON",
+  "234": "MEX",
+  "337": "SWA",
+  "338": "LES",
+  "592": "USA",
+  "604": "PRY",
+  "527": "SOV"
+ },
+ "city_province": {
+  "757": 211,
+  "612": 108,
+  "621": 233,
+  "622": 233,
+  "99": 338
+ },
+ "capitals": {
+  "SUD": {
+   "city": 621,
+   "province": 233
+  },
+  "SAU": {
+   "city": 408,
+   "province": 398
+  },
+  "ZHG": {
+   "city": 468,
+   "province": 347
+  },
+  "IRQ": {
+   "city": 278,
+   "province": 438
+  },
+  "COL": {
+   "city": 262,
+   "province": 490
+  },
+  "CHL": {
+   "city": 555,
+   "province": 523
+  },
+  "CGB": {
+   "city": 168,
+   "province": 508
+  },
+  "ALG": {
+   "city": 205,
+   "province": 435
+  },
+  "SIK": {
+   "city": 569,
+   "province": 213
+  },
+  "EAS": {
+   "province": 370
+  },
+  "LES": {
+   "city": 99,
+   "province": 338
+  },
+  "SWA": {
+   "city": 71,
+   "province": 337
+  },
+  "IND": {
+   "city": 524,
+   "province": 190
+  },
+  "USA": {
+   "city": 327,
+   "province": 592
+  }
+ },
+ "merge_country": [
+  {
+   "from": "NKR",
+   "into": "SKR",
+   "name": "People's Republic of Korea"
+  }
+ ],
+ "overlord": {
+  "CYP": "GBR",
+  "BAH": "GBR",
+  "JAM": "GBR",
+  "NEW": "AUS"
+ },
+ "province_pop": {
+  "135": 5180000,
+  "204": 1430000,
+  "559": 1300000,
+  "579": 80000,
+  "595": 370000,
+  "11": 50000
+ }
+}

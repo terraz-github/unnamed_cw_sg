@@ -1,0 +1,2082 @@
+{
+ "2": [
+  "greenlandic",
+  "protestantism"
+ ],
+ "4": [
+  "inuit",
+  "indigenous"
+ ],
+ "5": [
+  "russian",
+  "orthodoxy"
+ ],
+ "6": [
+  "norwegian",
+  "protestantism"
+ ],
+ "7": [
+  "russian",
+  "orthodoxy"
+ ],
+ "8": [
+  "russian",
+  "orthodoxy"
+ ],
+ "9": [
+  "yakut",
+  "indigenous"
+ ],
+ "11": [
+  "anglo_american",
+  "protestantism"
+ ],
+ "12": [
+  "norwegian",
+  "protestantism"
+ ],
+ "13": [
+  "finnish",
+  "protestantism"
+ ],
+ "14": [
+  "russian",
+  "orthodoxy"
+ ],
+ "15": [
+  "swedish",
+  "protestantism"
+ ],
+ "16": [
+  "icelandic",
+  "protestantism"
+ ],
+ "17": [
+  "norwegian",
+  "protestantism"
+ ],
+ "18": [
+  "swedish",
+  "protestantism"
+ ],
+ "19": [
+  "french_canadian",
+  "catholicism"
+ ],
+ "20": [
+  "faroese",
+  "protestantism"
+ ],
+ "21": [
+  "anglo_canadian",
+  "protestantism"
+ ],
+ "343": [
+  "russian",
+  "orthodoxy"
+ ],
+ "22": [
+  "scottish",
+  "protestantism"
+ ],
+ "23": [
+  "anglo_canadian",
+  "protestantism"
+ ],
+ "24": [
+  "estonian",
+  "protestantism"
+ ],
+ "25": [
+  "russian",
+  "orthodoxy"
+ ],
+ "26": [
+  "latvian",
+  "protestantism"
+ ],
+ "27": [
+  "danish",
+  "protestantism"
+ ],
+ "28": [
+  "anglo_canadian",
+  "protestantism"
+ ],
+ "29": [
+  "lithuanian",
+  "catholicism"
+ ],
+ "30": [
+  "danish",
+  "protestantism"
+ ],
+ "31": [
+  "belarusian",
+  "orthodoxy"
+ ],
+ "32": [
+  "english",
+  "protestantism"
+ ],
+ "33": [
+  "kazakh",
+  "sunnism"
+ ],
+ "34": [
+  "irish",
+  "catholicism"
+ ],
+ "35": [
+  "russian",
+  "orthodoxy"
+ ],
+ "36": [
+  "ulster_scots",
+  "protestantism"
+ ],
+ "37": [
+  "german",
+  "protestantism"
+ ],
+ "38": [
+  "kashubian",
+  "catholicism"
+ ],
+ "344": [
+  "polish",
+  "catholicism"
+ ],
+ "40": [
+  "german",
+  "protestantism"
+ ],
+ "41": [
+  "han",
+  "buddhism"
+ ],
+ "39": [
+  "mazurian",
+  "protestantism"
+ ],
+ "42": [
+  "polish",
+  "catholicism"
+ ],
+ "43": [
+  "polish",
+  "catholicism"
+ ],
+ "44": [
+  "frisian",
+  "protestantism"
+ ],
+ "345": [
+  "manchu",
+  "buddhism"
+ ],
+ "45": [
+  "german",
+  "protestantism"
+ ],
+ "46": [
+  "welsh",
+  "protestantism"
+ ],
+ "47": [
+  "inner_mongol",
+  "buddhism"
+ ],
+ "48": [
+  "mongol",
+  "buddhism"
+ ],
+ "49": [
+  "dutch",
+  "protestantism"
+ ],
+ "72": [
+  "russian",
+  "orthodoxy"
+ ],
+ "50": [
+  "english",
+  "protestantism"
+ ],
+ "51": [
+  "german",
+  "protestantism"
+ ],
+ "52": [
+  "german",
+  "protestantism"
+ ],
+ "53": [
+  "german",
+  "protestantism"
+ ],
+ "54": [
+  "ukrainian",
+  "orthodoxy"
+ ],
+ "57": [
+  "silesian",
+  "catholicism"
+ ],
+ "55": [
+  "polish",
+  "catholicism"
+ ],
+ "56": [
+  "ukrainian",
+  "orthodoxy"
+ ],
+ "58": [
+  "german",
+  "protestantism"
+ ],
+ "59": [
+  "ukrainian",
+  "orthodoxy"
+ ],
+ "60": [
+  "dutch",
+  "catholicism"
+ ],
+ "61": [
+  "german",
+  "protestantism"
+ ],
+ "62": [
+  "flemish",
+  "catholicism"
+ ],
+ "424": [
+  "cornish",
+  "protestantism"
+ ],
+ "63": [
+  "french",
+  "catholicism"
+ ],
+ "64": [
+  "czech",
+  "catholicism"
+ ],
+ "65": [
+  "uzbek",
+  "sunnism"
+ ],
+ "66": [
+  "brussels_french",
+  "catholicism"
+ ],
+ "67": [
+  "walloon",
+  "catholicism"
+ ],
+ "68": [
+  "german",
+  "protestantism"
+ ],
+ "69": [
+  "polish",
+  "catholicism"
+ ],
+ "70": [
+  "german",
+  "protestantism"
+ ],
+ "71": [
+  "czech",
+  "catholicism"
+ ],
+ "73": [
+  "luxembourgish",
+  "catholicism"
+ ],
+ "74": [
+  "german",
+  "protestantism"
+ ],
+ "75": [
+  "french",
+  "catholicism"
+ ],
+ "76": [
+  "german",
+  "catholicism"
+ ],
+ "77": [
+  "alsatian",
+  "catholicism"
+ ],
+ "78": [
+  "slovak",
+  "catholicism"
+ ],
+ "79": [
+  "uyghur",
+  "sunnism"
+ ],
+ "80": [
+  "french",
+  "catholicism"
+ ],
+ "81": [
+  "midwestern",
+  "protestantism"
+ ],
+ "82": [
+  "german",
+  "catholicism"
+ ],
+ "83": [
+  "rusyn",
+  "catholicism"
+ ],
+ "84": [
+  "anglo_american",
+  "protestantism"
+ ],
+ "85": [
+  "midwestern",
+  "protestantism"
+ ],
+ "379": [
+  "breton",
+  "catholicism"
+ ],
+ "86": [
+  "german",
+  "catholicism"
+ ],
+ "87": [
+  "hungarian",
+  "catholicism"
+ ],
+ "88": [
+  "moldovan",
+  "orthodoxy"
+ ],
+ "89": [
+  "romanian",
+  "orthodoxy"
+ ],
+ "425": [
+  "russian",
+  "orthodoxy"
+ ],
+ "426": [
+  "transylvanian_hungarian",
+  "protestantism"
+ ],
+ "91": [
+  "hungarian",
+  "catholicism"
+ ],
+ "90": [
+  "transylvanian_hungarian",
+  "protestantism"
+ ],
+ "92": [
+  "bavarian",
+  "catholicism"
+ ],
+ "93": [
+  "swiss_german",
+  "protestantism"
+ ],
+ "94": [
+  "midwestern",
+  "protestantism"
+ ],
+ "95": [
+  "yankee",
+  "protestantism"
+ ],
+ "96": [
+  "italian",
+  "catholicism"
+ ],
+ "97": [
+  "occitan",
+  "catholicism"
+ ],
+ "98": [
+  "french",
+  "catholicism"
+ ],
+ "99": [
+  "slovene",
+  "catholicism"
+ ],
+ "100": [
+  "italian",
+  "catholicism"
+ ],
+ "101": [
+  "croatian",
+  "catholicism"
+ ],
+ "102": [
+  "russian",
+  "orthodoxy"
+ ],
+ "103": [
+  "serbian",
+  "orthodoxy"
+ ],
+ "104": [
+  "italian",
+  "catholicism"
+ ],
+ "380": [
+  "croatian",
+  "catholicism"
+ ],
+ "381": [
+  "romanian",
+  "orthodoxy"
+ ],
+ "107": [
+  "japanese",
+  "buddhism"
+ ],
+ "106": [
+  "romanian",
+  "orthodoxy"
+ ],
+ "423": [
+  "serbian",
+  "orthodoxy"
+ ],
+ "109": [
+  "serbian",
+  "orthodoxy"
+ ],
+ "110": [
+  "italian",
+  "catholicism"
+ ],
+ "108": [
+  "bosniak",
+  "sunnism"
+ ],
+ "105": [
+  "croatian",
+  "catholicism"
+ ],
+ "111": [
+  "bulgarian",
+  "orthodoxy"
+ ],
+ "112": [
+  "bulgarian",
+  "orthodoxy"
+ ],
+ "114": [
+  "italian",
+  "catholicism"
+ ],
+ "113": [
+  "bosniak",
+  "sunnism"
+ ],
+ "115": [
+  "galician",
+  "catholicism"
+ ],
+ "116": [
+  "spanish",
+  "catholicism"
+ ],
+ "526": [
+  "ossetian",
+  "orthodoxy"
+ ],
+ "118": [
+  "montenegrin",
+  "orthodoxy"
+ ],
+ "119": [
+  "basque",
+  "catholicism"
+ ],
+ "117": [
+  "georgian",
+  "orthodoxy"
+ ],
+ "120": [
+  "kyrgyz",
+  "sunnism"
+ ],
+ "121": [
+  "kosovar",
+  "sunnism"
+ ],
+ "383": [
+  "bulgarian",
+  "orthodoxy"
+ ],
+ "122": [
+  "corsican",
+  "catholicism"
+ ],
+ "384": [
+  "korean",
+  "buddhism"
+ ],
+ "124": [
+  "spanish",
+  "catholicism"
+ ],
+ "125": [
+  "catalan",
+  "catholicism"
+ ],
+ "126": [
+  "turkmen",
+  "sunnism"
+ ],
+ "346": [
+  "hui",
+  "sunnism"
+ ],
+ "127": [
+  "spanish",
+  "catholicism"
+ ],
+ "128": [
+  "catalan",
+  "catholicism"
+ ],
+ "129": [
+  "albanian",
+  "sunnism"
+ ],
+ "347": [
+  "han",
+  "buddhism"
+ ],
+ "130": [
+  "macedonian",
+  "orthodoxy"
+ ],
+ "131": [
+  "portuguese",
+  "catholicism"
+ ],
+ "138": [
+  "turkish",
+  "sunnism"
+ ],
+ "133": [
+  "italian",
+  "catholicism"
+ ],
+ "134": [
+  "turkish",
+  "sunnism"
+ ],
+ "135": [
+  "californian",
+  "protestantism"
+ ],
+ "136": [
+  "chicano",
+  "catholicism"
+ ],
+ "137": [
+  "azeri",
+  "shiism"
+ ],
+ "385": [
+  "korean",
+  "buddhism"
+ ],
+ "139": [
+  "greek",
+  "orthodoxy"
+ ],
+ "132": [
+  "turkish",
+  "sunnism"
+ ],
+ "140": [
+  "kurdish",
+  "sunnism"
+ ],
+ "141": [
+  "turkish",
+  "sunnism"
+ ],
+ "142": [
+  "armenian",
+  "orthodoxy"
+ ],
+ "143": [
+  "sardinian",
+  "catholicism"
+ ],
+ "144": [
+  "greek",
+  "orthodoxy"
+ ],
+ "145": [
+  "catalan",
+  "catholicism"
+ ],
+ "146": [
+  "tajik",
+  "sunnism"
+ ],
+ "428": [
+  "han",
+  "buddhism"
+ ],
+ "147": [
+  "greek",
+  "orthodoxy"
+ ],
+ "429": [
+  "turkish",
+  "sunnism"
+ ],
+ "148": [
+  "andalusian",
+  "catholicism"
+ ],
+ "149": [
+  "armenian",
+  "orthodoxy"
+ ],
+ "150": [
+  "portuguese",
+  "catholicism"
+ ],
+ "151": [
+  "andalusian",
+  "catholicism"
+ ],
+ "152": [
+  "catalan",
+  "catholicism"
+ ],
+ "153": [
+  "kurdish",
+  "sunnism"
+ ],
+ "342": [
+  "kurdish",
+  "sunnism"
+ ],
+ "156": [
+  "azeri_iranian",
+  "shiism"
+ ],
+ "430": [
+  "han",
+  "buddhism"
+ ],
+ "157": [
+  "portuguese",
+  "catholicism"
+ ],
+ "158": [
+  "southern_american",
+  "protestantism"
+ ],
+ "159": [
+  "persian",
+  "shiism"
+ ],
+ "123": [
+  "korean",
+  "buddhism"
+ ],
+ "154": [
+  "greek",
+  "orthodoxy"
+ ],
+ "382": [
+  "sicilian",
+  "catholicism"
+ ],
+ "386": [
+  "korean",
+  "buddhism"
+ ],
+ "161": [
+  "japanese",
+  "buddhism"
+ ],
+ "348": [
+  "uzbek_afghan",
+  "sunnism"
+ ],
+ "160": [
+  "korean",
+  "buddhism"
+ ],
+ "431": [
+  "greek",
+  "orthodoxy"
+ ],
+ "349": [
+  "persian",
+  "shiism"
+ ],
+ "387": [
+  "korean",
+  "buddhism"
+ ],
+ "432": [
+  "han",
+  "buddhism"
+ ],
+ "162": [
+  "iraqi_arab",
+  "shiism"
+ ],
+ "163": [
+  "tunisian",
+  "sunnism"
+ ],
+ "433": [
+  "kurdish",
+  "sunnism"
+ ],
+ "155": [
+  "tajik",
+  "sunnism"
+ ],
+ "164": [
+  "levantine",
+  "sunnism"
+ ],
+ "388": [
+  "tajik",
+  "sunnism"
+ ],
+ "389": [
+  "korean",
+  "buddhism"
+ ],
+ "165": [
+  "chaoui",
+  "sunnism"
+ ],
+ "434": [
+  "kashmiri",
+  "sunnism"
+ ],
+ "390": [
+  "korean",
+  "buddhism"
+ ],
+ "167": [
+  "texan",
+  "protestantism"
+ ],
+ "168": [
+  "iraqi_arab",
+  "shiism"
+ ],
+ "435": [
+  "algerian_arab",
+  "sunnism"
+ ],
+ "427": [
+  "punjabi",
+  "sunnism"
+ ],
+ "174": [
+  "levantine",
+  "sunnism"
+ ],
+ "170": [
+  "african_american",
+  "protestantism"
+ ],
+ "171": [
+  "algerian_arab",
+  "sunnism"
+ ],
+ "391": [
+  "kurdish",
+  "sunnism"
+ ],
+ "436": [
+  "tibetan",
+  "buddhism"
+ ],
+ "172": [
+  "tibetan",
+  "buddhism"
+ ],
+ "437": [
+  "tunisian",
+  "sunnism"
+ ],
+ "173": [
+  "japanese",
+  "buddhism"
+ ],
+ "175": [
+  "gibraltarian",
+  "catholicism"
+ ],
+ "176": [
+  "maltese",
+  "catholicism"
+ ],
+ "177": [
+  "spanish",
+  "catholicism"
+ ],
+ "178": [
+  "moroccan",
+  "sunnism"
+ ],
+ "179": [
+  "turkish_cypriot",
+  "sunnism"
+ ],
+ "438": [
+  "iraqi_arab",
+  "shiism"
+ ],
+ "439": [
+  "tunisian",
+  "sunnism"
+ ],
+ "183": [
+  "levantine",
+  "sunnism"
+ ],
+ "166": [
+  "kashmiri",
+  "sunnism"
+ ],
+ "180": [
+  "greek_cypriot",
+  "orthodoxy"
+ ],
+ "440": [
+  "moroccan",
+  "sunnism"
+ ],
+ "181": [
+  "moroccan",
+  "sunnism"
+ ],
+ "182": [
+  "levantine",
+  "sunnism"
+ ],
+ "441": [
+  "han",
+  "buddhism"
+ ],
+ "351": [
+  "pashtun",
+  "sunnism"
+ ],
+ "185": [
+  "maronite",
+  "catholicism"
+ ],
+ "169": [
+  "sindhi",
+  "sunnism"
+ ],
+ "392": [
+  "jejuan",
+  "buddhism"
+ ],
+ "393": [
+  "bedouin",
+  "sunnism"
+ ],
+ "187": [
+  "iraqi_arab",
+  "shiism"
+ ],
+ "442": [
+  "han",
+  "buddhism"
+ ],
+ "188": [
+  "hebrew",
+  "judaism"
+ ],
+ "189": [
+  "druze",
+  "indigenous"
+ ],
+ "190": [
+  "hindustani",
+  "hinduism"
+ ],
+ "394": [
+  "riffian",
+  "sunnism"
+ ],
+ "443": [
+  "punjabi",
+  "sunnism"
+ ],
+ "191": [
+  "spanish",
+  "catholicism"
+ ],
+ "444": [
+  "libyan",
+  "sunnism"
+ ],
+ "192": [
+  "libyan",
+  "sunnism"
+ ],
+ "193": [
+  "libyan",
+  "sunnism"
+ ],
+ "194": [
+  "mexican",
+  "catholicism"
+ ],
+ "445": [
+  "mexican",
+  "catholicism"
+ ],
+ "195": [
+  "tuareg",
+  "sunnism"
+ ],
+ "186": [
+  "palestinian",
+  "sunnism"
+ ],
+ "446": [
+  "berber",
+  "sunnism"
+ ],
+ "196": [
+  "palestinian",
+  "sunnism"
+ ],
+ "197": [
+  "arab_khuzestani",
+  "shiism"
+ ],
+ "395": [
+  "bedouin",
+  "sunnism"
+ ],
+ "352": [
+  "baluch",
+  "sunnism"
+ ],
+ "199": [
+  "hebrew",
+  "judaism"
+ ],
+ "447": [
+  "egyptian",
+  "sunnism"
+ ],
+ "200": [
+  "egyptian",
+  "sunnism"
+ ],
+ "201": [
+  "palestinian",
+  "sunnism"
+ ],
+ "397": [
+  "hebrew",
+  "judaism"
+ ],
+ "448": [
+  "hindustani",
+  "hinduism"
+ ],
+ "202": [
+  "bedouin",
+  "sunnism"
+ ],
+ "203": [
+  "english",
+  "protestantism"
+ ],
+ "449": [
+  "hakka",
+  "buddhism"
+ ],
+ "450": [
+  "riffian",
+  "sunnism"
+ ],
+ "204": [
+  "southern_american",
+  "protestantism"
+ ],
+ "451": [
+  "toubou",
+  "sunnism"
+ ],
+ "396": [
+  "egyptian",
+  "sunnism"
+ ],
+ "452": [
+  "nepali",
+  "hinduism"
+ ],
+ "206": [
+  "baluch",
+  "sunnism"
+ ],
+ "207": [
+  "gulf_arab",
+  "sunnism"
+ ],
+ "453": [
+  "mexican",
+  "catholicism"
+ ],
+ "398": [
+  "najdi",
+  "sunnism"
+ ],
+ "209": [
+  "assamese",
+  "hinduism"
+ ],
+ "353": [
+  "sahrawi",
+  "sunnism"
+ ],
+ "454": [
+  "miao",
+  "indigenous"
+ ],
+ "350": [
+  "yi",
+  "indigenous"
+ ],
+ "399": [
+  "egyptian",
+  "sunnism"
+ ],
+ "205": [
+  "nepali",
+  "hinduism"
+ ],
+ "211": [
+  "okinawan",
+  "buddhism"
+ ],
+ "184": [
+  "cantonese",
+  "buddhism"
+ ],
+ "455": [
+  "burmese",
+  "buddhism"
+ ],
+ "212": [
+  "tibetan",
+  "buddhism"
+ ],
+ "213": [
+  "nepali",
+  "hinduism"
+ ],
+ "215": [
+  "sahrawi",
+  "sunnism"
+ ],
+ "456": [
+  "sahrawi",
+  "sunnism"
+ ],
+ "457": [
+  "nubian",
+  "sunnism"
+ ],
+ "354": [
+  "bengali",
+  "sunnism"
+ ],
+ "216": [
+  "bedouin",
+  "sunnism"
+ ],
+ "217": [
+  "creole",
+  "protestantism"
+ ],
+ "214": [
+  "mexican",
+  "catholicism"
+ ],
+ "218": [
+  "bengali_muslim",
+  "sunnism"
+ ],
+ "219": [
+  "gulf_arab",
+  "sunnism"
+ ],
+ "458": [
+  "omani",
+  "sunnism"
+ ],
+ "459": [
+  "hindustani",
+  "hinduism"
+ ],
+ "221": [
+  "gulf_arab",
+  "sunnism"
+ ],
+ "222": [
+  "gulf_arab",
+  "sunnism"
+ ],
+ "400": [
+  "hejazi",
+  "sunnism"
+ ],
+ "223": [
+  "taiwanese",
+  "buddhism"
+ ],
+ "460": [
+  "mexican",
+  "catholicism"
+ ],
+ "224": [
+  "tuareg",
+  "sunnism"
+ ],
+ "461": [
+  "gujarati",
+  "hinduism"
+ ],
+ "462": [
+  "hakka",
+  "buddhism"
+ ],
+ "355": [
+  "marathi",
+  "hinduism"
+ ],
+ "463": [
+  "shan",
+  "buddhism"
+ ],
+ "464": [
+  "bengali_muslim",
+  "sunnism"
+ ],
+ "220": [
+  "omani",
+  "sunnism"
+ ],
+ "225": [
+  "tuareg",
+  "sunnism"
+ ],
+ "226": [
+  "toubou",
+  "sunnism"
+ ],
+ "227": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "228": [
+  "cuban",
+  "catholicism"
+ ],
+ "229": [
+  "cantonese",
+  "buddhism"
+ ],
+ "465": [
+  "cuban",
+  "catholicism"
+ ],
+ "466": [
+  "odia",
+  "hinduism"
+ ],
+ "230": [
+  "lao",
+  "buddhism"
+ ],
+ "467": [
+  "nahua",
+  "indigenous"
+ ],
+ "356": [
+  "cantonese",
+  "buddhism"
+ ],
+ "232": [
+  "hawaiian",
+  "protestantism"
+ ],
+ "239": [
+  "fur",
+  "sunnism"
+ ],
+ "468": [
+  "nubian",
+  "sunnism"
+ ],
+ "469": [
+  "beja",
+  "sunnism"
+ ],
+ "233": [
+  "sudanese_arab",
+  "sunnism"
+ ],
+ "401": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "210": [
+  "burmese",
+  "buddhism"
+ ],
+ "470": [
+  "maya",
+  "indigenous"
+ ],
+ "471": [
+  "moorish",
+  "sunnism"
+ ],
+ "472": [
+  "cuban",
+  "catholicism"
+ ],
+ "236": [
+  "tagalog",
+  "catholicism"
+ ],
+ "473": [
+  "yemeni",
+  "sunnism"
+ ],
+ "402": [
+  "northern_thai",
+  "buddhism"
+ ],
+ "403": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "235": [
+  "moorish",
+  "sunnism"
+ ],
+ "474": [
+  "cantonese",
+  "buddhism"
+ ],
+ "238": [
+  "kreyol",
+  "catholicism"
+ ],
+ "475": [
+  "omani",
+  "sunnism"
+ ],
+ "240": [
+  "dominican",
+  "catholicism"
+ ],
+ "476": [
+  "telugu",
+  "hinduism"
+ ],
+ "237": [
+  "thai",
+  "buddhism"
+ ],
+ "242": [
+  "yemeni",
+  "sunnism"
+ ],
+ "234": [
+  "maya",
+  "indigenous"
+ ],
+ "404": [
+  "lao",
+  "buddhism"
+ ],
+ "477": [
+  "zapotec",
+  "indigenous"
+ ],
+ "478": [
+  "maya",
+  "indigenous"
+ ],
+ "243": [
+  "creole",
+  "protestantism"
+ ],
+ "244": [
+  "creole",
+  "protestantism"
+ ],
+ "245": [
+  "puerto_rican",
+  "catholicism"
+ ],
+ "479": [
+  "kannada",
+  "hinduism"
+ ],
+ "405": [
+  "isan",
+  "buddhism"
+ ],
+ "480": [
+  "omani",
+  "sunnism"
+ ],
+ "246": [
+  "tigrinya",
+  "orthodoxy"
+ ],
+ "247": [
+  "maya",
+  "catholicism"
+ ],
+ "248": [
+  "yemeni",
+  "sunnism"
+ ],
+ "481": [
+  "mon",
+  "buddhism"
+ ],
+ "249": [
+  "cape_verdean",
+  "catholicism"
+ ],
+ "482": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "251": [
+  "wolof",
+  "sunnism"
+ ],
+ "252": [
+  "honduran",
+  "catholicism"
+ ],
+ "407": [
+  "serer",
+  "catholicism"
+ ],
+ "357": [
+  "bambara",
+  "sunnism"
+ ],
+ "358": [
+  "songhai",
+  "sunnism"
+ ],
+ "359": [
+  "sara",
+  "sunnism"
+ ],
+ "406": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "253": [
+  "mossi",
+  "indigenous"
+ ],
+ "254": [
+  "nicaraguan",
+  "catholicism"
+ ],
+ "255": [
+  "amhara",
+  "orthodoxy"
+ ],
+ "256": [
+  "tigrayan",
+  "orthodoxy"
+ ],
+ "250": [
+  "vietnamese",
+  "buddhism"
+ ],
+ "408": [
+  "khmer",
+  "buddhism"
+ ],
+ "258": [
+  "salvadoran",
+  "catholicism"
+ ],
+ "257": [
+  "khmer",
+  "buddhism"
+ ],
+ "483": [
+  "sudanese_arab",
+  "sunnism"
+ ],
+ "409": [
+  "yemeni",
+  "sunnism"
+ ],
+ "259": [
+  "mandinka",
+  "sunnism"
+ ],
+ "260": [
+  "hausa",
+  "sunnism"
+ ],
+ "484": [
+  "tamil",
+  "hinduism"
+ ],
+ "485": [
+  "tamil",
+  "hinduism"
+ ],
+ "265": [
+  "visayan",
+  "catholicism"
+ ],
+ "410": [
+  "fulbe_cameroon",
+  "sunnism"
+ ],
+ "411": [
+  "khmer",
+  "buddhism"
+ ],
+ "412": [
+  "southern_thai",
+  "sunnism"
+ ],
+ "241": [
+  "malayali",
+  "hinduism"
+ ],
+ "262": [
+  "balanta",
+  "indigenous"
+ ],
+ "263": [
+  "mande",
+  "sunnism"
+ ],
+ "264": [
+  "somali",
+  "sunnism"
+ ],
+ "360": [
+  "venezuelan",
+  "catholicism"
+ ],
+ "413": [
+  "fulani",
+  "sunnism"
+ ],
+ "267": [
+  "colombian",
+  "catholicism"
+ ],
+ "268": [
+  "fon",
+  "indigenous"
+ ],
+ "486": [
+  "visayan",
+  "catholicism"
+ ],
+ "269": [
+  "dinka",
+  "indigenous"
+ ],
+ "487": [
+  "balanta",
+  "indigenous"
+ ],
+ "488": [
+  "somali",
+  "sunnism"
+ ],
+ "266": [
+  "venezuelan",
+  "catholicism"
+ ],
+ "361": [
+  "somali",
+  "sunnism"
+ ],
+ "271": [
+  "creole",
+  "protestantism"
+ ],
+ "272": [
+  "yoruba",
+  "indigenous"
+ ],
+ "273": [
+  "costarican",
+  "catholicism"
+ ],
+ "274": [
+  "fante",
+  "protestantism"
+ ],
+ "414": [
+  "dagomba",
+  "sunnism"
+ ],
+ "275": [
+  "ewe",
+  "indigenous"
+ ],
+ "276": [
+  "ogaden",
+  "sunnism"
+ ],
+ "277": [
+  "moro",
+  "sunnism"
+ ],
+ "278": [
+  "tiv",
+  "protestantism"
+ ],
+ "415": [
+  "khmer",
+  "buddhism"
+ ],
+ "279": [
+  "bantu",
+  "indigenous"
+ ],
+ "280": [
+  "baoule",
+  "indigenous"
+ ],
+ "270": [
+  "somali",
+  "sunnism"
+ ],
+ "416": [
+  "azande",
+  "indigenous"
+ ],
+ "281": [
+  "mende",
+  "sunnism"
+ ],
+ "282": [
+  "sinhalese",
+  "buddhism"
+ ],
+ "283": [
+  "panamanian",
+  "catholicism"
+ ],
+ "489": [
+  "mende",
+  "sunnism"
+ ],
+ "284": [
+  "creole",
+  "protestantism"
+ ],
+ "417": [
+  "ga",
+  "protestantism"
+ ],
+ "362": [
+  "amazonian",
+  "indigenous"
+ ],
+ "285": [
+  "mande",
+  "indigenous"
+ ],
+ "286": [
+  "creole",
+  "protestantism"
+ ],
+ "490": [
+  "colombian",
+  "catholicism"
+ ],
+ "491": [
+  "mande",
+  "indigenous"
+ ],
+ "287": [
+  "igbo",
+  "protestantism"
+ ],
+ "492": [
+  "kru",
+  "protestantism"
+ ],
+ "493": [
+  "iban",
+  "indigenous"
+ ],
+ "494": [
+  "ewe",
+  "indigenous"
+ ],
+ "363": [
+  "ambazonian",
+  "protestantism"
+ ],
+ "495": [
+  "fon",
+  "indigenous"
+ ],
+ "289": [
+  "edo",
+  "protestantism"
+ ],
+ "418": [
+  "akan",
+  "indigenous"
+ ],
+ "290": [
+  "malay",
+  "sunnism"
+ ],
+ "291": [
+  "yoruba",
+  "indigenous"
+ ],
+ "496": [
+  "chinese_malaysian",
+  "buddhism"
+ ],
+ "261": [
+  "bamileke",
+  "catholicism"
+ ],
+ "364": [
+  "amazonian",
+  "indigenous"
+ ],
+ "497": [
+  "malay",
+  "sunnism"
+ ],
+ "292": [
+  "creole",
+  "protestantism"
+ ],
+ "293": [
+  "minangkabau",
+  "sunnism"
+ ],
+ "294": [
+  "creole",
+  "protestantism"
+ ],
+ "498": [
+  "mongo",
+  "catholicism"
+ ],
+ "365": [
+  "afro_colombian",
+  "catholicism"
+ ],
+ "419": [
+  "somali",
+  "sunnism"
+ ],
+ "297": [
+  "amazonian",
+  "indigenous"
+ ],
+ "499": [
+  "mongo",
+  "catholicism"
+ ],
+ "299": [
+  "malay",
+  "sunnism"
+ ],
+ "500": [
+  "somali",
+  "sunnism"
+ ],
+ "288": [
+  "iban",
+  "indigenous"
+ ],
+ "295": [
+  "luba",
+  "catholicism"
+ ],
+ "300": [
+  "ambonese",
+  "protestantism"
+ ],
+ "301": [
+  "dayak",
+  "indigenous"
+ ],
+ "302": [
+  "banyankole",
+  "catholicism"
+ ],
+ "303": [
+  "fang",
+  "catholicism"
+ ],
+ "501": [
+  "kongo",
+  "catholicism"
+ ],
+ "502": [
+  "malay",
+  "sunnism"
+ ],
+ "503": [
+  "bantu",
+  "catholicism"
+ ],
+ "504": [
+  "bugis",
+  "sunnism"
+ ],
+ "306": [
+  "santomean",
+  "catholicism"
+ ],
+ "307": [
+  "han",
+  "buddhism"
+ ],
+ "308": [
+  "ecuadorian",
+  "catholicism"
+ ],
+ "296": [
+  "swahili",
+  "sunnism"
+ ],
+ "305": [
+  "bantu",
+  "catholicism"
+ ],
+ "366": [
+  "kikuyu",
+  "protestantism"
+ ],
+ "309": [
+  "quechua",
+  "catholicism"
+ ],
+ "310": [
+  "peruvian",
+  "catholicism"
+ ],
+ "311": [
+  "papuan",
+  "protestantism"
+ ],
+ "505": [
+  "amazonian",
+  "indigenous"
+ ],
+ "312": [
+  "brazilian",
+  "catholicism"
+ ],
+ "506": [
+  "sukuma",
+  "indigenous"
+ ],
+ "313": [
+  "swahili",
+  "sunnism"
+ ],
+ "507": [
+  "nordestino",
+  "catholicism"
+ ],
+ "314": [
+  "hutu",
+  "catholicism"
+ ],
+ "315": [
+  "papuan",
+  "protestantism"
+ ],
+ "508": [
+  "kongo",
+  "catholicism"
+ ],
+ "316": [
+  "hutu",
+  "catholicism"
+ ],
+ "367": [
+  "peruvian",
+  "catholicism"
+ ],
+ "509": [
+  "papuan",
+  "protestantism"
+ ],
+ "298": [
+  "kongo",
+  "catholicism"
+ ],
+ "510": [
+  "luba",
+  "catholicism"
+ ],
+ "368": [
+  "kongo",
+  "catholicism"
+ ],
+ "318": [
+  "javanese",
+  "sunnism"
+ ],
+ "319": [
+  "zanzibari",
+  "sunnism"
+ ],
+ "317": [
+  "papuan",
+  "protestantism"
+ ],
+ "231": [
+  "mbundu",
+  "catholicism"
+ ],
+ "321": [
+  "solomon_islander",
+  "protestantism"
+ ],
+ "511": [
+  "mbundu",
+  "catholicism"
+ ],
+ "512": [
+  "lunda",
+  "indigenous"
+ ],
+ "513": [
+  "brazilian",
+  "catholicism"
+ ],
+ "369": [
+  "makonde",
+  "sunnism"
+ ],
+ "370": [
+  "timorese",
+  "catholicism"
+ ],
+ "420": [
+  "bemba",
+  "indigenous"
+ ],
+ "323": [
+  "bantu",
+  "protestantism"
+ ],
+ "514": [
+  "amazonian",
+  "indigenous"
+ ],
+ "515": [
+  "quechua",
+  "catholicism"
+ ],
+ "325": [
+  "anglo_australian",
+  "protestantism"
+ ],
+ "372": [
+  "makua",
+  "indigenous"
+ ],
+ "516": [
+  "anglo_australian",
+  "protestantism"
+ ],
+ "322": [
+  "tonga",
+  "indigenous"
+ ],
+ "324": [
+  "quechua",
+  "catholicism"
+ ],
+ "327": [
+  "coastal_malagasy",
+  "indigenous"
+ ],
+ "517": [
+  "cambas",
+  "catholicism"
+ ],
+ "328": [
+  "ni_vanuatu",
+  "protestantism"
+ ],
+ "371": [
+  "ovimbundu",
+  "indigenous"
+ ],
+ "320": [
+  "lunda",
+  "indigenous"
+ ],
+ "373": [
+  "anglo_australian",
+  "protestantism"
+ ],
+ "329": [
+  "paulista",
+  "catholicism"
+ ],
+ "326": [
+  "makonde",
+  "sunnism"
+ ],
+ "330": [
+  "shona",
+  "indigenous"
+ ],
+ "518": [
+  "aymara",
+  "indigenous"
+ ],
+ "421": [
+  "ovambo",
+  "protestantism"
+ ],
+ "519": [
+  "afrikaner",
+  "protestantism"
+ ],
+ "374": [
+  "herero",
+  "protestantism"
+ ],
+ "333": [
+  "sotho",
+  "indigenous"
+ ],
+ "520": [
+  "quechua",
+  "catholicism"
+ ],
+ "521": [
+  "coastal_malagasy",
+  "indigenous"
+ ],
+ "334": [
+  "paraguayan",
+  "catholicism"
+ ],
+ "335": [
+  "kanak",
+  "indigenous"
+ ],
+ "375": [
+  "gaucho",
+  "catholicism"
+ ],
+ "422": [
+  "afrikaner",
+  "protestantism"
+ ],
+ "376": [
+  "afrikaner",
+  "protestantism"
+ ],
+ "332": [
+  "coloured",
+  "protestantism"
+ ],
+ "522": [
+  "gaucho",
+  "catholicism"
+ ],
+ "337": [
+  "swazi",
+  "protestantism"
+ ],
+ "523": [
+  "chilean",
+  "catholicism"
+ ],
+ "377": [
+  "zulu",
+  "protestantism"
+ ],
+ "338": [
+  "sotho",
+  "catholicism"
+ ],
+ "336": [
+  "gaucho",
+  "catholicism"
+ ],
+ "339": [
+  "uruguayan",
+  "catholicism"
+ ],
+ "524": [
+  "gaucho",
+  "catholicism"
+ ],
+ "340": [
+  "english",
+  "protestantism"
+ ],
+ "331": [
+  "mapuche",
+  "indigenous"
+ ],
+ "378": [
+  "mapuche",
+  "indigenous"
+ ],
+ "525": [
+  "chilean",
+  "catholicism"
+ ],
+ "341": [
+  "english",
+  "protestantism"
+ ]
+}

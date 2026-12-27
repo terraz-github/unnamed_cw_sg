@@ -1,0 +1,3360 @@
+{
+"_note": "US senators by state, 1945-2000, from memory: name, party, first year, year they left, faction slot. Used for the opening Senate and as the bench of plausible names. Where a state has no plausible name for a year, the game makes one up.",
+"states": {
+"AL": [
+[
+"Lister Hill",
+"D",
+1938,
+1969,
+"s"
+],
+[
+"John Bankhead",
+"D",
+1931,
+1946,
+"s"
+],
+[
+"John Sparkman",
+"D",
+1946,
+1979,
+"s"
+],
+[
+"Jim Allen",
+"D",
+1969,
+1978,
+"s"
+],
+[
+"Howell Heflin",
+"D",
+1979,
+1997,
+"s"
+],
+[
+"Jeremiah Denton",
+"R",
+1981,
+1987,
+"r"
+],
+[
+"Richard Shelby",
+"D",
+1987,
+1994,
+"s"
+],
+[
+"Richard Shelby",
+"R",
+1994,
+2002,
+"m"
+],
+[
+"Jeff Sessions",
+"R",
+1997,
+2002,
+"r"
+]
+],
+"AK": [
+[
+"Bob Bartlett",
+"D",
+1959,
+1968,
+"a"
+],
+[
+"Ernest Gruening",
+"D",
+1959,
+1969,
+"a"
+],
+[
+"Mike Gravel",
+"D",
+1969,
+1981,
+"a"
+],
+[
+"Ted Stevens",
+"R",
+1968,
+2002,
+"m"
+],
+[
+"Frank Murkowski",
+"R",
+1981,
+2002,
+"m"
+]
+],
+"AZ": [
+[
+"Carl Hayden",
+"D",
+1927,
+1969,
+"l"
+],
+[
+"Ernest McFarland",
+"D",
+1941,
+1953,
+"l"
+],
+[
+"Barry Goldwater",
+"R",
+1953,
+1965,
+"r"
+],
+[
+"Paul Fannin",
+"R",
+1965,
+1977,
+"r"
+],
+[
+"Barry Goldwater",
+"R",
+1969,
+1987,
+"r"
+],
+[
+"Dennis DeConcini",
+"D",
+1977,
+1995,
+"l"
+],
+[
+"John McCain",
+"R",
+1987,
+2002,
+"m"
+],
+[
+"Jon Kyl",
+"R",
+1995,
+2002,
+"r"
+]
+],
+"AR": [
+[
+"John McClellan",
+"D",
+1943,
+1977,
+"s"
+],
+[
+"J. William Fulbright",
+"D",
+1945,
+1974,
+"s"
+],
+[
+"Dale Bumpers",
+"D",
+1975,
+1999,
+"s"
+],
+[
+"Kaneaster Hodges",
+"D",
+1977,
+1979,
+"s"
+],
+[
+"David Pryor",
+"D",
+1979,
+1997,
+"s"
+],
+[
+"Tim Hutchinson",
+"R",
+1997,
+2002,
+"r"
+]
+],
+"CA": [
+[
+"Sheridan Downey",
+"D",
+1939,
+1950,
+"l"
+],
+[
+"William Knowland",
+"R",
+1945,
+1959,
+"r"
+],
+[
+"Richard Nixon",
+"R",
+1950,
+1953,
+"m"
+],
+[
+"Thomas Kuchel",
+"R",
+1953,
+1969,
+"b"
+],
+[
+"Clair Engle",
+"D",
+1959,
+1964,
+"l"
+],
+[
+"George Murphy",
+"R",
+1965,
+1971,
+"r"
+],
+[
+"Alan Cranston",
+"D",
+1969,
+1993,
+"a"
+],
+[
+"John Tunney",
+"D",
+1971,
+1977,
+"a"
+],
+[
+"S. I. Hayakawa",
+"R",
+1977,
+1983,
+"r"
+],
+[
+"Pete Wilson",
+"R",
+1983,
+1991,
+"m"
+],
+[
+"Dianne Feinstein",
+"D",
+1992,
+2002,
+"l"
+],
+[
+"Barbara Boxer",
+"D",
+1993,
+2002,
+"a"
+]
+],
+"CO": [
+[
+"Eugene Millikin",
+"R",
+1941,
+1957,
+"r"
+],
+[
+"Edwin Johnson",
+"D",
+1937,
+1955,
+"l"
+],
+[
+"John Carroll",
+"D",
+1957,
+1963,
+"l"
+],
+[
+"Gordon Allott",
+"R",
+1955,
+1973,
+"m"
+],
+[
+"Peter Dominick",
+"R",
+1963,
+1975,
+"r"
+],
+[
+"Floyd Haskell",
+"D",
+1973,
+1979,
+"a"
+],
+[
+"Gary Hart",
+"D",
+1975,
+1987,
+"a"
+],
+[
+"William Armstrong",
+"R",
+1979,
+1991,
+"r"
+],
+[
+"Timothy Wirth",
+"D",
+1987,
+1993,
+"a"
+],
+[
+"Hank Brown",
+"R",
+1991,
+1997,
+"r"
+],
+[
+"Ben Nighthorse Campbell",
+"D",
+1993,
+1995,
+"l"
+],
+[
+"Ben Nighthorse Campbell",
+"R",
+1995,
+2002,
+"m"
+],
+[
+"Wayne Allard",
+"R",
+1997,
+2002,
+"r"
+]
+],
+"CT": [
+[
+"Brien McMahon",
+"D",
+1945,
+1952,
+"l"
+],
+[
+"Thomas Hart",
+"R",
+1945,
+1946,
+"m"
+],
+[
+"Raymond Baldwin",
+"R",
+1946,
+1949,
+"b"
+],
+[
+"William Benton",
+"D",
+1949,
+1953,
+"a"
+],
+[
+"Prescott Bush",
+"R",
+1952,
+1963,
+"m"
+],
+[
+"William Purtell",
+"R",
+1952,
+1953,
+"m"
+],
+[
+"Thomas Dodd",
+"D",
+1959,
+1971,
+"l"
+],
+[
+"Abraham Ribicoff",
+"D",
+1963,
+1981,
+"l"
+],
+[
+"Lowell Weicker",
+"R",
+1971,
+1989,
+"b"
+],
+[
+"Christopher Dodd",
+"D",
+1981,
+2002,
+"l"
+],
+[
+"Joseph Lieberman",
+"D",
+1989,
+2002,
+"l"
+]
+],
+"DE": [
+[
+"C. Douglass Buck",
+"R",
+1943,
+1949,
+"m"
+],
+[
+"James Tunnell",
+"D",
+1941,
+1947,
+"l"
+],
+[
+"John Williams",
+"R",
+1947,
+1970,
+"r"
+],
+[
+"J. Allen Frear",
+"D",
+1949,
+1961,
+"l"
+],
+[
+"J. Caleb Boggs",
+"R",
+1961,
+1973,
+"m"
+],
+[
+"William Roth",
+"R",
+1971,
+2002,
+"m"
+],
+[
+"Joe Biden",
+"D",
+1973,
+2002,
+"l"
+]
+],
+"FL": [
+[
+"Claude Pepper",
+"D",
+1936,
+1951,
+"a"
+],
+[
+"Charles Andrews",
+"D",
+1936,
+1946,
+"s"
+],
+[
+"Spessard Holland",
+"D",
+1946,
+1971,
+"s"
+],
+[
+"George Smathers",
+"D",
+1951,
+1969,
+"s"
+],
+[
+"Edward Gurney",
+"R",
+1969,
+1975,
+"r"
+],
+[
+"Lawton Chiles",
+"D",
+1971,
+1989,
+"s"
+],
+[
+"Richard Stone",
+"D",
+1975,
+1981,
+"s"
+],
+[
+"Paula Hawkins",
+"R",
+1981,
+1987,
+"r"
+],
+[
+"Bob Graham",
+"D",
+1987,
+2002,
+"l"
+],
+[
+"Connie Mack III",
+"R",
+1989,
+2002,
+"r"
+]
+],
+"GA": [
+[
+"Walter George",
+"D",
+1922,
+1957,
+"s"
+],
+[
+"Richard Russell",
+"D",
+1933,
+1971,
+"s"
+],
+[
+"Herman Talmadge",
+"D",
+1957,
+1981,
+"s"
+],
+[
+"David Gambrell",
+"D",
+1971,
+1972,
+"s"
+],
+[
+"Sam Nunn",
+"D",
+1972,
+1997,
+"s"
+],
+[
+"Mack Mattingly",
+"R",
+1981,
+1987,
+"r"
+],
+[
+"Wyche Fowler",
+"D",
+1987,
+1993,
+"l"
+],
+[
+"Paul Coverdell",
+"R",
+1993,
+2002,
+"m"
+],
+[
+"Max Cleland",
+"D",
+1997,
+2002,
+"l"
+]
+],
+"HI": [
+[
+"Hiram Fong",
+"R",
+1959,
+1977,
+"b"
+],
+[
+"Oren Long",
+"D",
+1959,
+1963,
+"l"
+],
+[
+"Daniel Inouye",
+"D",
+1963,
+2002,
+"l"
+],
+[
+"Spark Matsunaga",
+"D",
+1977,
+1990,
+"l"
+],
+[
+"Daniel Akaka",
+"D",
+1990,
+2002,
+"l"
+]
+],
+"ID": [
+[
+"Glen Taylor",
+"D",
+1945,
+1951,
+"a"
+],
+[
+"Henry Dworshak",
+"R",
+1946,
+1962,
+"r"
+],
+[
+"Herman Welker",
+"R",
+1951,
+1957,
+"r"
+],
+[
+"Frank Church",
+"D",
+1957,
+1981,
+"a"
+],
+[
+"Len Jordan",
+"R",
+1962,
+1973,
+"r"
+],
+[
+"James McClure",
+"R",
+1973,
+1991,
+"r"
+],
+[
+"Steve Symms",
+"R",
+1981,
+1993,
+"r"
+],
+[
+"Larry Craig",
+"R",
+1991,
+2002,
+"r"
+],
+[
+"Dirk Kempthorne",
+"R",
+1993,
+1999,
+"m"
+],
+[
+"Mike Crapo",
+"R",
+1999,
+2002,
+"r"
+],
+[
+"John Thomas",
+"R",
+1940,
+1946,
+"r"
+]
+],
+"IL": [
+[
+"Scott Lucas",
+"D",
+1939,
+1951,
+"l"
+],
+[
+"C. Wayland Brooks",
+"R",
+1941,
+1949,
+"r"
+],
+[
+"Paul Douglas",
+"D",
+1949,
+1967,
+"a"
+],
+[
+"Everett Dirksen",
+"R",
+1951,
+1969,
+"m"
+],
+[
+"Charles Percy",
+"R",
+1967,
+1985,
+"b"
+],
+[
+"Ralph Smith",
+"R",
+1969,
+1970,
+"m"
+],
+[
+"Adlai Stevenson III",
+"D",
+1970,
+1981,
+"a"
+],
+[
+"Alan Dixon",
+"D",
+1981,
+1993,
+"l"
+],
+[
+"Paul Simon",
+"D",
+1985,
+1997,
+"a"
+],
+[
+"Carol Moseley Braun",
+"D",
+1993,
+1999,
+"a"
+],
+[
+"Dick Durbin",
+"D",
+1997,
+2002,
+"l"
+],
+[
+"Peter Fitzgerald",
+"R",
+1999,
+2002,
+"m"
+]
+],
+"IN": [
+[
+"Raymond Willis",
+"R",
+1941,
+1947,
+"r"
+],
+[
+"Homer Capehart",
+"R",
+1945,
+1963,
+"r"
+],
+[
+"William Jenner",
+"R",
+1947,
+1959,
+"r"
+],
+[
+"Vance Hartke",
+"D",
+1959,
+1977,
+"l"
+],
+[
+"Birch Bayh",
+"D",
+1963,
+1981,
+"a"
+],
+[
+"Richard Lugar",
+"R",
+1977,
+2002,
+"m"
+],
+[
+"Dan Quayle",
+"R",
+1981,
+1989,
+"r"
+],
+[
+"Dan Coats",
+"R",
+1989,
+1999,
+"r"
+],
+[
+"Evan Bayh",
+"D",
+1999,
+2002,
+"l"
+]
+],
+"IA": [
+[
+"George Wilson",
+"R",
+1943,
+1949,
+"m"
+],
+[
+"Bourke Hickenlooper",
+"R",
+1945,
+1969,
+"r"
+],
+[
+"Guy Gillette",
+"D",
+1949,
+1955,
+"l"
+],
+[
+"Thomas Martin",
+"R",
+1955,
+1961,
+"m"
+],
+[
+"Jack Miller",
+"R",
+1961,
+1973,
+"m"
+],
+[
+"Harold Hughes",
+"D",
+1969,
+1975,
+"a"
+],
+[
+"Dick Clark",
+"D",
+1973,
+1979,
+"a"
+],
+[
+"John Culver",
+"D",
+1975,
+1981,
+"a"
+],
+[
+"Roger Jepsen",
+"R",
+1979,
+1985,
+"r"
+],
+[
+"Chuck Grassley",
+"R",
+1981,
+2002,
+"m"
+],
+[
+"Tom Harkin",
+"D",
+1985,
+2002,
+"a"
+]
+],
+"KS": [
+[
+"Arthur Capper",
+"R",
+1919,
+1949,
+"b"
+],
+[
+"Clyde Reed",
+"R",
+1939,
+1949,
+"r"
+],
+[
+"Andrew Schoeppel",
+"R",
+1949,
+1962,
+"m"
+],
+[
+"Frank Carlson",
+"R",
+1950,
+1969,
+"m"
+],
+[
+"James Pearson",
+"R",
+1962,
+1978,
+"m"
+],
+[
+"Bob Dole",
+"R",
+1969,
+1996,
+"m"
+],
+[
+"Nancy Kassebaum",
+"R",
+1978,
+1997,
+"b"
+],
+[
+"Sam Brownback",
+"R",
+1996,
+2002,
+"r"
+],
+[
+"Pat Roberts",
+"R",
+1997,
+2002,
+"m"
+]
+],
+"KY": [
+[
+"Alben Barkley",
+"D",
+1927,
+1949,
+"l"
+],
+[
+"A. B. Chandler",
+"D",
+1939,
+1946,
+"s"
+],
+[
+"John Sherman Cooper",
+"R",
+1946,
+1973,
+"b"
+],
+[
+"Virgil Chapman",
+"D",
+1949,
+1951,
+"l"
+],
+[
+"Earle Clements",
+"D",
+1950,
+1957,
+"l"
+],
+[
+"Thruston Morton",
+"R",
+1957,
+1968,
+"m"
+],
+[
+"Marlow Cook",
+"R",
+1968,
+1974,
+"m"
+],
+[
+"Walter Huddleston",
+"D",
+1973,
+1985,
+"s"
+],
+[
+"Wendell Ford",
+"D",
+1974,
+1999,
+"s"
+],
+[
+"Mitch McConnell",
+"R",
+1985,
+2002,
+"r"
+],
+[
+"Jim Bunning",
+"R",
+1999,
+2002,
+"r"
+]
+],
+"LA": [
+[
+"Allen Ellender",
+"D",
+1937,
+1972,
+"s"
+],
+[
+"John Overton",
+"D",
+1933,
+1948,
+"s"
+],
+[
+"Russell Long",
+"D",
+1948,
+1987,
+"s"
+],
+[
+"J. Bennett Johnston",
+"D",
+1972,
+1997,
+"s"
+],
+[
+"John Breaux",
+"D",
+1987,
+2002,
+"s"
+],
+[
+"Mary Landrieu",
+"D",
+1997,
+2002,
+"l"
+]
+],
+"ME": [
+[
+"Wallace White",
+"R",
+1931,
+1949,
+"m"
+],
+[
+"Owen Brewster",
+"R",
+1941,
+1952,
+"r"
+],
+[
+"Margaret Chase Smith",
+"R",
+1949,
+1973,
+"b"
+],
+[
+"Frederick Payne",
+"R",
+1953,
+1959,
+"m"
+],
+[
+"Edmund Muskie",
+"D",
+1959,
+1980,
+"l"
+],
+[
+"William Hathaway",
+"D",
+1973,
+1979,
+"l"
+],
+[
+"William Cohen",
+"R",
+1979,
+1997,
+"b"
+],
+[
+"George Mitchell",
+"D",
+1980,
+1995,
+"l"
+],
+[
+"Olympia Snowe",
+"R",
+1995,
+2002,
+"b"
+],
+[
+"Susan Collins",
+"R",
+1997,
+2002,
+"b"
+]
+],
+"MD": [
+[
+"Millard Tydings",
+"D",
+1927,
+1951,
+"l"
+],
+[
+"George Radcliffe",
+"D",
+1935,
+1947,
+"l"
+],
+[
+"Herbert O'Conor",
+"D",
+1947,
+1953,
+"l"
+],
+[
+"John Marshall Butler",
+"R",
+1951,
+1963,
+"r"
+],
+[
+"J. Glenn Beall",
+"R",
+1953,
+1965,
+"m"
+],
+[
+"Daniel Brewster",
+"D",
+1963,
+1969,
+"l"
+],
+[
+"Joseph Tydings",
+"D",
+1965,
+1971,
+"a"
+],
+[
+"Charles Mathias",
+"R",
+1969,
+1987,
+"b"
+],
+[
+"J. Glenn Beall Jr.",
+"R",
+1971,
+1977,
+"m"
+],
+[
+"Paul Sarbanes",
+"D",
+1977,
+2002,
+"a"
+],
+[
+"Barbara Mikulski",
+"D",
+1987,
+2002,
+"a"
+]
+],
+"MA": [
+[
+"David Walsh",
+"D",
+1919,
+1947,
+"l"
+],
+[
+"Leverett Saltonstall",
+"R",
+1945,
+1967,
+"m"
+],
+[
+"Henry Cabot Lodge Jr.",
+"R",
+1947,
+1953,
+"b"
+],
+[
+"John F. Kennedy",
+"D",
+1953,
+1960,
+"l"
+],
+[
+"Benjamin Smith",
+"D",
+1960,
+1962,
+"l"
+],
+[
+"Edward Kennedy",
+"D",
+1962,
+2002,
+"a"
+],
+[
+"Edward Brooke",
+"R",
+1967,
+1979,
+"b"
+],
+[
+"Paul Tsongas",
+"D",
+1979,
+1985,
+"l"
+],
+[
+"John Kerry",
+"D",
+1985,
+2002,
+"a"
+]
+],
+"MI": [
+[
+"Arthur Vandenberg",
+"R",
+1928,
+1951,
+"m"
+],
+[
+"Homer Ferguson",
+"R",
+1943,
+1955,
+"r"
+],
+[
+"Blair Moody",
+"D",
+1951,
+1952,
+"l"
+],
+[
+"Charles Potter",
+"R",
+1952,
+1959,
+"m"
+],
+[
+"Patrick McNamara",
+"D",
+1955,
+1966,
+"l"
+],
+[
+"Philip Hart",
+"D",
+1959,
+1976,
+"a"
+],
+[
+"Robert Griffin",
+"R",
+1966,
+1979,
+"m"
+],
+[
+"Donald Riegle",
+"D",
+1977,
+1995,
+"a"
+],
+[
+"Carl Levin",
+"D",
+1979,
+2002,
+"l"
+],
+[
+"Spencer Abraham",
+"R",
+1995,
+2002,
+"r"
+]
+],
+"MN": [
+[
+"Joseph Ball",
+"R",
+1940,
+1949,
+"m"
+],
+[
+"Henrik Shipstead",
+"R",
+1923,
+1947,
+"r"
+],
+[
+"Edward Thye",
+"R",
+1947,
+1959,
+"m"
+],
+[
+"Hubert Humphrey",
+"D",
+1949,
+1964,
+"a"
+],
+[
+"Eugene McCarthy",
+"D",
+1959,
+1971,
+"a"
+],
+[
+"Walter Mondale",
+"D",
+1964,
+1976,
+"l"
+],
+[
+"Hubert Humphrey",
+"D",
+1971,
+1978,
+"a"
+],
+[
+"Wendell Anderson",
+"D",
+1976,
+1978,
+"l"
+],
+[
+"David Durenberger",
+"R",
+1978,
+1995,
+"b"
+],
+[
+"Rudy Boschwitz",
+"R",
+1978,
+1991,
+"m"
+],
+[
+"Paul Wellstone",
+"D",
+1991,
+2002,
+"a"
+],
+[
+"Rod Grams",
+"R",
+1995,
+2002,
+"r"
+]
+],
+"MS": [
+[
+"Theodore Bilbo",
+"D",
+1935,
+1947,
+"s"
+],
+[
+"James Eastland",
+"D",
+1941,
+1978,
+"s"
+],
+[
+"John Stennis",
+"D",
+1947,
+1989,
+"s"
+],
+[
+"Thad Cochran",
+"R",
+1978,
+2002,
+"m"
+],
+[
+"Trent Lott",
+"R",
+1989,
+2002,
+"r"
+]
+],
+"MO": [
+[
+"Forrest Donnell",
+"R",
+1945,
+1951,
+"r"
+],
+[
+"Frank Briggs",
+"D",
+1945,
+1947,
+"l"
+],
+[
+"James Kem",
+"R",
+1947,
+1953,
+"r"
+],
+[
+"Thomas Hennings",
+"D",
+1951,
+1960,
+"a"
+],
+[
+"Stuart Symington",
+"D",
+1953,
+1976,
+"l"
+],
+[
+"Edward Long",
+"D",
+1960,
+1968,
+"l"
+],
+[
+"Thomas Eagleton",
+"D",
+1968,
+1987,
+"a"
+],
+[
+"John Danforth",
+"R",
+1976,
+1995,
+"m"
+],
+[
+"Christopher Bond",
+"R",
+1987,
+2002,
+"m"
+],
+[
+"John Ashcroft",
+"R",
+1995,
+2002,
+"r"
+]
+],
+"MT": [
+[
+"Burton Wheeler",
+"D",
+1923,
+1947,
+"a"
+],
+[
+"James Murray",
+"D",
+1934,
+1961,
+"a"
+],
+[
+"Zales Ecton",
+"R",
+1947,
+1953,
+"r"
+],
+[
+"Mike Mansfield",
+"D",
+1953,
+1977,
+"l"
+],
+[
+"Lee Metcalf",
+"D",
+1961,
+1978,
+"a"
+],
+[
+"James Melcher",
+"D",
+1977,
+1989,
+"l"
+],
+[
+"Max Baucus",
+"D",
+1978,
+2002,
+"l"
+],
+[
+"Conrad Burns",
+"R",
+1989,
+2002,
+"r"
+]
+],
+"NE": [
+[
+"Hugh Butler",
+"R",
+1941,
+1954,
+"r"
+],
+[
+"Kenneth Wherry",
+"R",
+1943,
+1951,
+"r"
+],
+[
+"Dwight Griswold",
+"R",
+1952,
+1954,
+"m"
+],
+[
+"Roman Hruska",
+"R",
+1954,
+1976,
+"r"
+],
+[
+"Carl Curtis",
+"R",
+1954,
+1979,
+"r"
+],
+[
+"Edward Zorinsky",
+"D",
+1976,
+1987,
+"l"
+],
+[
+"Jim Exon",
+"D",
+1979,
+1997,
+"l"
+],
+[
+"David Karnes",
+"R",
+1987,
+1989,
+"r"
+],
+[
+"Bob Kerrey",
+"D",
+1989,
+2001,
+"l"
+],
+[
+"Chuck Hagel",
+"R",
+1997,
+2002,
+"m"
+]
+],
+"NV": [
+[
+"Pat McCarran",
+"D",
+1933,
+1954,
+"s"
+],
+[
+"Edward Carville",
+"D",
+1945,
+1947,
+"l"
+],
+[
+"George Malone",
+"R",
+1947,
+1959,
+"r"
+],
+[
+"Alan Bible",
+"D",
+1954,
+1974,
+"l"
+],
+[
+"Howard Cannon",
+"D",
+1959,
+1983,
+"l"
+],
+[
+"Paul Laxalt",
+"R",
+1974,
+1987,
+"r"
+],
+[
+"Chic Hecht",
+"R",
+1983,
+1989,
+"r"
+],
+[
+"Harry Reid",
+"D",
+1987,
+2002,
+"l"
+],
+[
+"Richard Bryan",
+"D",
+1989,
+2002,
+"l"
+]
+],
+"NH": [
+[
+"Charles Tobey",
+"R",
+1939,
+1953,
+"b"
+],
+[
+"Styles Bridges",
+"R",
+1937,
+1961,
+"r"
+],
+[
+"Robert Upton",
+"R",
+1953,
+1954,
+"m"
+],
+[
+"Norris Cotton",
+"R",
+1954,
+1975,
+"m"
+],
+[
+"Thomas McIntyre",
+"D",
+1962,
+1979,
+"l"
+],
+[
+"John Durkin",
+"D",
+1975,
+1980,
+"l"
+],
+[
+"Gordon Humphrey",
+"R",
+1979,
+1991,
+"r"
+],
+[
+"Warren Rudman",
+"R",
+1980,
+1993,
+"m"
+],
+[
+"Bob Smith",
+"R",
+1990,
+2002,
+"r"
+],
+[
+"Judd Gregg",
+"R",
+1993,
+2002,
+"m"
+]
+],
+"NJ": [
+[
+"Albert Hawkes",
+"R",
+1943,
+1949,
+"m"
+],
+[
+"H. Alexander Smith",
+"R",
+1944,
+1959,
+"b"
+],
+[
+"Robert Hendrickson",
+"R",
+1949,
+1955,
+"m"
+],
+[
+"Clifford Case",
+"R",
+1955,
+1979,
+"b"
+],
+[
+"Harrison Williams",
+"D",
+1959,
+1982,
+"l"
+],
+[
+"Bill Bradley",
+"D",
+1979,
+1997,
+"a"
+],
+[
+"Frank Lautenberg",
+"D",
+1982,
+2002,
+"a"
+],
+[
+"Robert Torricelli",
+"D",
+1997,
+2002,
+"l"
+]
+],
+"NM": [
+[
+"Carl Hatch",
+"D",
+1933,
+1949,
+"l"
+],
+[
+"Dennis Chavez",
+"D",
+1935,
+1962,
+"l"
+],
+[
+"Clinton Anderson",
+"D",
+1949,
+1973,
+"l"
+],
+[
+"Edwin Mechem",
+"R",
+1962,
+1964,
+"m"
+],
+[
+"Joseph Montoya",
+"D",
+1964,
+1977,
+"l"
+],
+[
+"Pete Domenici",
+"R",
+1973,
+2002,
+"m"
+],
+[
+"Harrison Schmitt",
+"R",
+1977,
+1983,
+"r"
+],
+[
+"Jeff Bingaman",
+"D",
+1983,
+2002,
+"l"
+]
+],
+"NY": [
+[
+"Robert Wagner",
+"D",
+1927,
+1949,
+"l"
+],
+[
+"James Mead",
+"D",
+1938,
+1947,
+"l"
+],
+[
+"Irving Ives",
+"R",
+1947,
+1959,
+"b"
+],
+[
+"Herbert Lehman",
+"D",
+1949,
+1957,
+"a"
+],
+[
+"Jacob Javits",
+"R",
+1957,
+1981,
+"b"
+],
+[
+"Kenneth Keating",
+"R",
+1959,
+1965,
+"b"
+],
+[
+"Robert Kennedy",
+"D",
+1965,
+1968,
+"a"
+],
+[
+"Charles Goodell",
+"R",
+1968,
+1971,
+"b"
+],
+[
+"James Buckley",
+"R",
+1971,
+1977,
+"r"
+],
+[
+"Daniel Patrick Moynihan",
+"D",
+1977,
+2002,
+"l"
+],
+[
+"Alfonse D'Amato",
+"R",
+1981,
+1999,
+"r"
+],
+[
+"Charles Schumer",
+"D",
+1999,
+2002,
+"l"
+]
+],
+"NC": [
+[
+"Josiah Bailey",
+"D",
+1931,
+1946,
+"s"
+],
+[
+"Clyde Hoey",
+"D",
+1945,
+1954,
+"s"
+],
+[
+"William Umstead",
+"D",
+1946,
+1948,
+"s"
+],
+[
+"Frank Graham",
+"D",
+1949,
+1950,
+"a"
+],
+[
+"Willis Smith",
+"D",
+1950,
+1953,
+"s"
+],
+[
+"Sam Ervin",
+"D",
+1954,
+1974,
+"s"
+],
+[
+"Kerr Scott",
+"D",
+1954,
+1958,
+"l"
+],
+[
+"B. Everett Jordan",
+"D",
+1958,
+1973,
+"s"
+],
+[
+"Jesse Helms",
+"R",
+1973,
+2002,
+"r"
+],
+[
+"Robert Morgan",
+"D",
+1975,
+1981,
+"s"
+],
+[
+"John East",
+"R",
+1981,
+1986,
+"r"
+],
+[
+"Terry Sanford",
+"D",
+1986,
+1993,
+"l"
+],
+[
+"Lauch Faircloth",
+"R",
+1993,
+1999,
+"r"
+],
+[
+"John Edwards",
+"D",
+1999,
+2002,
+"l"
+]
+],
+"ND": [
+[
+"William Langer",
+"R",
+1941,
+1959,
+"r"
+],
+[
+"Milton Young",
+"R",
+1945,
+1981,
+"m"
+],
+[
+"Quentin Burdick",
+"D",
+1960,
+1992,
+"a"
+],
+[
+"Mark Andrews",
+"R",
+1981,
+1987,
+"m"
+],
+[
+"Kent Conrad",
+"D",
+1987,
+2002,
+"l"
+],
+[
+"Byron Dorgan",
+"D",
+1992,
+2002,
+"l"
+]
+],
+"OH": [
+[
+"Robert Taft",
+"R",
+1939,
+1953,
+"r"
+],
+[
+"James Huffman",
+"D",
+1945,
+1946,
+"l"
+],
+[
+"John Bricker",
+"R",
+1947,
+1959,
+"r"
+],
+[
+"Thomas Burke",
+"D",
+1953,
+1954,
+"l"
+],
+[
+"George Bender",
+"R",
+1954,
+1957,
+"r"
+],
+[
+"Frank Lausche",
+"D",
+1957,
+1969,
+"l"
+],
+[
+"Stephen Young",
+"D",
+1959,
+1971,
+"a"
+],
+[
+"William Saxbe",
+"R",
+1969,
+1974,
+"m"
+],
+[
+"Robert Taft Jr.",
+"R",
+1971,
+1977,
+"r"
+],
+[
+"Howard Metzenbaum",
+"D",
+1974,
+1995,
+"a"
+],
+[
+"John Glenn",
+"D",
+1974,
+1999,
+"l"
+],
+[
+"Mike DeWine",
+"R",
+1995,
+2002,
+"m"
+],
+[
+"George Voinovich",
+"R",
+1999,
+2002,
+"m"
+]
+],
+"OK": [
+[
+"Elmer Thomas",
+"D",
+1927,
+1951,
+"l"
+],
+[
+"Edward Moore",
+"R",
+1943,
+1949,
+"r"
+],
+[
+"Robert Kerr",
+"D",
+1949,
+1963,
+"l"
+],
+[
+"Mike Monroney",
+"D",
+1951,
+1969,
+"l"
+],
+[
+"Fred Harris",
+"D",
+1964,
+1973,
+"a"
+],
+[
+"Henry Bellmon",
+"R",
+1969,
+1981,
+"m"
+],
+[
+"Dewey Bartlett",
+"R",
+1973,
+1979,
+"r"
+],
+[
+"David Boren",
+"D",
+1979,
+1994,
+"l"
+],
+[
+"Don Nickles",
+"R",
+1981,
+2002,
+"r"
+],
+[
+"James Inhofe",
+"R",
+1994,
+2002,
+"r"
+]
+],
+"OR": [
+[
+"Charles McNary",
+"R",
+1917,
+1944,
+"m"
+],
+[
+"Guy Cordon",
+"R",
+1944,
+1955,
+"r"
+],
+[
+"Rufus Holman",
+"R",
+1939,
+1945,
+"m"
+],
+[
+"Wayne Morse",
+"R",
+1945,
+1953,
+"b"
+],
+[
+"Wayne Morse",
+"D",
+1955,
+1969,
+"a"
+],
+[
+"Richard Neuberger",
+"D",
+1955,
+1960,
+"a"
+],
+[
+"Maurine Neuberger",
+"D",
+1960,
+1967,
+"a"
+],
+[
+"Mark Hatfield",
+"R",
+1967,
+1997,
+"b"
+],
+[
+"Bob Packwood",
+"R",
+1969,
+1995,
+"b"
+],
+[
+"Ron Wyden",
+"D",
+1996,
+2002,
+"a"
+],
+[
+"Gordon Smith",
+"R",
+1997,
+2002,
+"m"
+]
+],
+"PA": [
+[
+"Joseph Guffey",
+"D",
+1935,
+1947,
+"l"
+],
+[
+"James Davis",
+"R",
+1935,
+1945,
+"m"
+],
+[
+"Francis Myers",
+"D",
+1945,
+1951,
+"l"
+],
+[
+"Edward Martin",
+"R",
+1947,
+1959,
+"m"
+],
+[
+"James Duff",
+"R",
+1951,
+1957,
+"b"
+],
+[
+"Joseph Clark",
+"D",
+1957,
+1969,
+"a"
+],
+[
+"Hugh Scott",
+"R",
+1959,
+1977,
+"b"
+],
+[
+"Richard Schweiker",
+"R",
+1969,
+1981,
+"b"
+],
+[
+"John Heinz",
+"R",
+1977,
+1991,
+"b"
+],
+[
+"Arlen Specter",
+"R",
+1981,
+2002,
+"b"
+],
+[
+"Harris Wofford",
+"D",
+1991,
+1995,
+"a"
+],
+[
+"Rick Santorum",
+"R",
+1995,
+2002,
+"r"
+]
+],
+"RI": [
+[
+"Peter Gerry",
+"D",
+1935,
+1947,
+"l"
+],
+[
+"Theodore Green",
+"D",
+1937,
+1961,
+"l"
+],
+[
+"J. Howard McGrath",
+"D",
+1947,
+1949,
+"l"
+],
+[
+"Edward Leahy",
+"D",
+1949,
+1950,
+"l"
+],
+[
+"John Pastore",
+"D",
+1950,
+1976,
+"l"
+],
+[
+"Claiborne Pell",
+"D",
+1961,
+1997,
+"a"
+],
+[
+"John Chafee",
+"R",
+1976,
+1999,
+"b"
+],
+[
+"Jack Reed",
+"D",
+1997,
+2002,
+"l"
+],
+[
+"Lincoln Chafee",
+"R",
+1999,
+2002,
+"b"
+]
+],
+"SC": [
+[
+"Burnet Maybank",
+"D",
+1941,
+1954,
+"s"
+],
+[
+"Olin Johnston",
+"D",
+1945,
+1965,
+"s"
+],
+[
+"Strom Thurmond",
+"D",
+1954,
+1964,
+"s"
+],
+[
+"Strom Thurmond",
+"R",
+1964,
+2002,
+"r"
+],
+[
+"Donald Russell",
+"D",
+1965,
+1966,
+"s"
+],
+[
+"Ernest Hollings",
+"D",
+1966,
+2002,
+"s"
+]
+],
+"SD": [
+[
+"Chan Gurney",
+"R",
+1939,
+1951,
+"r"
+],
+[
+"Harlan Bushfield",
+"R",
+1943,
+1948,
+"r"
+],
+[
+"Karl Mundt",
+"R",
+1948,
+1973,
+"r"
+],
+[
+"Francis Case",
+"R",
+1951,
+1962,
+"r"
+],
+[
+"George McGovern",
+"D",
+1963,
+1981,
+"a"
+],
+[
+"James Abourezk",
+"D",
+1973,
+1979,
+"a"
+],
+[
+"Larry Pressler",
+"R",
+1979,
+1997,
+"m"
+],
+[
+"James Abdnor",
+"R",
+1981,
+1987,
+"r"
+],
+[
+"Tom Daschle",
+"D",
+1987,
+2002,
+"l"
+],
+[
+"Tim Johnson",
+"D",
+1997,
+2002,
+"l"
+]
+],
+"TN": [
+[
+"Kenneth McKellar",
+"D",
+1917,
+1953,
+"s"
+],
+[
+"Tom Stewart",
+"D",
+1939,
+1949,
+"s"
+],
+[
+"Estes Kefauver",
+"D",
+1949,
+1963,
+"a"
+],
+[
+"Albert Gore Sr.",
+"D",
+1953,
+1971,
+"s"
+],
+[
+"Ross Bass",
+"D",
+1964,
+1967,
+"s"
+],
+[
+"Howard Baker",
+"R",
+1967,
+1985,
+"m"
+],
+[
+"Bill Brock",
+"R",
+1971,
+1977,
+"r"
+],
+[
+"Jim Sasser",
+"D",
+1977,
+1995,
+"l"
+],
+[
+"Al Gore",
+"D",
+1985,
+1993,
+"s"
+],
+[
+"Fred Thompson",
+"R",
+1994,
+2002,
+"m"
+],
+[
+"Bill Frist",
+"R",
+1995,
+2002,
+"m"
+]
+],
+"TX": [
+[
+"Tom Connally",
+"D",
+1929,
+1953,
+"s"
+],
+[
+"W. Lee O'Daniel",
+"D",
+1941,
+1949,
+"s"
+],
+[
+"Lyndon B. Johnson",
+"D",
+1949,
+1961,
+"s"
+],
+[
+"Price Daniel",
+"D",
+1953,
+1957,
+"s"
+],
+[
+"Ralph Yarborough",
+"D",
+1957,
+1971,
+"a"
+],
+[
+"John Tower",
+"R",
+1961,
+1985,
+"r"
+],
+[
+"Lloyd Bentsen",
+"D",
+1971,
+1993,
+"s"
+],
+[
+"Phil Gramm",
+"R",
+1985,
+2002,
+"r"
+],
+[
+"Kay Bailey Hutchison",
+"R",
+1993,
+2002,
+"m"
+]
+],
+"UT": [
+[
+"Elbert Thomas",
+"D",
+1933,
+1951,
+"l"
+],
+[
+"Abe Murdock",
+"D",
+1941,
+1947,
+"l"
+],
+[
+"Arthur Watkins",
+"R",
+1947,
+1959,
+"r"
+],
+[
+"Wallace Bennett",
+"R",
+1951,
+1974,
+"r"
+],
+[
+"Frank Moss",
+"D",
+1959,
+1977,
+"l"
+],
+[
+"Jake Garn",
+"R",
+1974,
+1993,
+"r"
+],
+[
+"Orrin Hatch",
+"R",
+1977,
+2002,
+"r"
+],
+[
+"Bob Bennett",
+"R",
+1993,
+2002,
+"m"
+]
+],
+"VT": [
+[
+"Warren Austin",
+"R",
+1931,
+1946,
+"m"
+],
+[
+"George Aiken",
+"R",
+1941,
+1975,
+"b"
+],
+[
+"Ralph Flanders",
+"R",
+1946,
+1959,
+"b"
+],
+[
+"Winston Prouty",
+"R",
+1959,
+1971,
+"m"
+],
+[
+"Robert Stafford",
+"R",
+1971,
+1989,
+"b"
+],
+[
+"Patrick Leahy",
+"D",
+1975,
+2002,
+"a"
+],
+[
+"Jim Jeffords",
+"R",
+1989,
+2002,
+"b"
+]
+],
+"VA": [
+[
+"Harry Byrd",
+"D",
+1933,
+1965,
+"s"
+],
+[
+"Carter Glass",
+"D",
+1920,
+1946,
+"s"
+],
+[
+"Willis Robertson",
+"D",
+1946,
+1967,
+"s"
+],
+[
+"Harry Byrd Jr.",
+"D",
+1965,
+1983,
+"s"
+],
+[
+"William Spong",
+"D",
+1966,
+1973,
+"l"
+],
+[
+"William Scott",
+"R",
+1973,
+1979,
+"r"
+],
+[
+"John Warner",
+"R",
+1979,
+2002,
+"m"
+],
+[
+"Paul Trible",
+"R",
+1983,
+1989,
+"m"
+],
+[
+"Charles Robb",
+"D",
+1989,
+2002,
+"l"
+]
+],
+"WA": [
+[
+"Warren Magnuson",
+"D",
+1944,
+1981,
+"l"
+],
+[
+"Hugh Mitchell",
+"D",
+1945,
+1946,
+"l"
+],
+[
+"Harry Cain",
+"R",
+1946,
+1953,
+"r"
+],
+[
+"Henry Jackson",
+"D",
+1953,
+1983,
+"l"
+],
+[
+"Slade Gorton",
+"R",
+1981,
+1987,
+"m"
+],
+[
+"Slade Gorton",
+"R",
+1989,
+2002,
+"m"
+],
+[
+"Daniel Evans",
+"R",
+1983,
+1989,
+"b"
+],
+[
+"Brock Adams",
+"D",
+1987,
+1993,
+"l"
+],
+[
+"Patty Murray",
+"D",
+1993,
+2002,
+"a"
+]
+],
+"WV": [
+[
+"Harley Kilgore",
+"D",
+1941,
+1956,
+"l"
+],
+[
+"Chapman Revercomb",
+"R",
+1943,
+1949,
+"r"
+],
+[
+"Matthew Neely",
+"D",
+1949,
+1958,
+"l"
+],
+[
+"Chapman Revercomb",
+"R",
+1956,
+1959,
+"r"
+],
+[
+"Jennings Randolph",
+"D",
+1958,
+1985,
+"l"
+],
+[
+"Robert Byrd",
+"D",
+1959,
+2002,
+"s"
+],
+[
+"John Rockefeller",
+"D",
+1985,
+2002,
+"a"
+]
+],
+"WI": [
+[
+"Alexander Wiley",
+"R",
+1939,
+1963,
+"m"
+],
+[
+"Robert La Follette Jr.",
+"R",
+1925,
+1947,
+"b"
+],
+[
+"Joseph McCarthy",
+"R",
+1947,
+1957,
+"r"
+],
+[
+"William Proxmire",
+"D",
+1957,
+1989,
+"a"
+],
+[
+"Gaylord Nelson",
+"D",
+1963,
+1981,
+"a"
+],
+[
+"Robert Kasten",
+"R",
+1981,
+1993,
+"r"
+],
+[
+"Herb Kohl",
+"D",
+1989,
+2002,
+"l"
+],
+[
+"Russ Feingold",
+"D",
+1993,
+2002,
+"a"
+]
+],
+"WY": [
+[
+"Joseph O'Mahoney",
+"D",
+1934,
+1961,
+"l"
+],
+[
+"Edward Robertson",
+"R",
+1943,
+1949,
+"r"
+],
+[
+"Lester Hunt",
+"D",
+1949,
+1954,
+"l"
+],
+[
+"Frank Barrett",
+"R",
+1953,
+1959,
+"r"
+],
+[
+"Gale McGee",
+"D",
+1959,
+1977,
+"a"
+],
+[
+"Milward Simpson",
+"R",
+1962,
+1967,
+"r"
+],
+[
+"Clifford Hansen",
+"R",
+1967,
+1979,
+"r"
+],
+[
+"Malcolm Wallop",
+"R",
+1977,
+1995,
+"r"
+],
+[
+"Alan Simpson",
+"R",
+1979,
+1997,
+"m"
+],
+[
+"Craig Thomas",
+"R",
+1995,
+2002,
+"m"
+]
+]
+}
+}
